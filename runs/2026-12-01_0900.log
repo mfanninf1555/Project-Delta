@@ -1,0 +1,58 @@
+[2026-12-01T14:07:59Z] host check OK: grok-bot-vm-429005534, machine-id be992e2c..., repo /home/box/project-delta/repo
+[2026-12-01T14:07:59Z] safeguards OK: location/identity, 180 ledger lines + protected files valid, protected paths match last Overseer commit 67ed38f
+[2026-12-01T14:08:00Z] pre-run integrity OK: ledger lines=180, team files match replay
+[2026-12-01T14:08:25Z] corporate actions booked: 2
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-DELL (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-EXPD (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-LITE (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-MRK (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-MRVL (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-MU (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-ROST (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-OKTA (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-CRL (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-CRWD (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-PANW (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-NTAP (execute_slot/date not this run)
+[2026-12-01T14:08:25Z] DEFERRED  team3 team3-20261201-M2-HST (execute_slot/date not this run)
+[2026-12-01T14:08:34Z] reconcile: sum(team values)=948,890.55 + unallocated=0.00 vs master=948,890.55 diff=0.0
+[2026-12-01T14:08:34Z] approved=0 rejected=0 deferred=13 new_lines=2
+
+SUMMARY {
+  "run_id": "2026-12-01_0900",
+  "slot": "0900",
+  "dry_run": false,
+  "now_et": "2026-12-01T09:07:59.033430-05:00",
+  "hostname": "grok-bot-vm-429005534",
+  "early_close": false,
+  "reconciliation": {
+    "team_sum": 948890.55,
+    "unallocated_cash": 0.0,
+    "master_total": 948890.55,
+    "diff": 0.0,
+    "ok": true
+  },
+  "status": "ok",
+  "session_date": "2026-12-01",
+  "approved": 0,
+  "rejected": 0,
+  "deferred": 13,
+  "corporate_actions": 2,
+  "new_ledger_lines": 2,
+  "total_value": 948890.55,
+  "team_values": {
+    "team1": 206251.01,
+    "team2": 264942.18,
+    "team3": 239244.09,
+    "team4": 238453.27
+  },
+  "team_cash": {
+    "team1": 14608.82,
+    "team2": 15624.08,
+    "team3": 10452.98,
+    "team4": 98381.04
+  },
+  "sp500tr": 16500.529296875,
+  "decisions": [],
+  "prices_json_tickers": 95
+}
