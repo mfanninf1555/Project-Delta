@@ -1,0 +1,226 @@
+[2026-12-01T21:36:34Z] host check OK: grok-bot-vm-429005534, machine-id be992e2c..., repo /home/box/project-delta/repo
+[2026-12-01T21:36:35Z] safeguards OK: location/identity, 195 ledger lines + protected files valid, protected paths match last Overseer commit f6e2410
+[2026-12-01T21:36:35Z] pre-run integrity OK: ledger lines=195, team files match replay
+[2026-12-01T21:37:02Z] corporate actions booked: 0
+[2026-12-01T21:37:02Z] APPROVED  team3 team3-20261201-M3-VRTX: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M3-NFLX: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-AMCR: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-GEN: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-EXE: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-TMUS: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-UHS: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-CVS: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-LYB: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-VLO: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-ELV: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M1-CNC: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M4-BMY: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M4-ROST: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M4-GOOGL: ok
+[2026-12-01T21:37:08Z] APPROVED  team3 team3-20261201-M4-MAR: ok
+[2026-12-01T21:37:09Z] APPROVED  team3 team3-20261201-M4-PM: ok
+[2026-12-01T21:37:09Z] APPROVED  team3 team3-20261201-M4-HAS: ok
+[2026-12-01T21:37:11Z] reconcile: sum(team values)=954,418.51 + unallocated=0.00 vs master=954,418.52 diff=-0.0
+[2026-12-01T21:37:11Z] approved=18 rejected=0 deferred=0 new_lines=18
+
+SUMMARY {
+  "run_id": "2026-12-01_1630",
+  "slot": "1630",
+  "dry_run": false,
+  "now_et": "2026-12-01T16:36:34.737481-05:00",
+  "hostname": "grok-bot-vm-429005534",
+  "early_close": false,
+  "reconciliation": {
+    "team_sum": 954418.51,
+    "unallocated_cash": 0.0,
+    "master_total": 954418.52,
+    "diff": -0.0,
+    "ok": true
+  },
+  "status": "ok",
+  "session_date": "2026-12-01",
+  "approved": 18,
+  "rejected": 0,
+  "deferred": 0,
+  "corporate_actions": 0,
+  "new_ledger_lines": 18,
+  "total_value": 954418.51,
+  "team_values": {
+    "team1": 208782.08,
+    "team2": 262955.98,
+    "team3": 241314.62,
+    "team4": 241365.83
+  },
+  "team_cash": {
+    "team1": 14608.82,
+    "team2": 15624.08,
+    "team3": 9758.51,
+    "team4": 98381.04
+  },
+  "sp500tr": 16635.779296875,
+  "decisions": [
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M3-VRTX",
+      "status": "approved",
+      "reasons": [],
+      "shares": 6.0,
+      "decision_price": 519.72998046875,
+      "amount": 3118.38
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M3-NFLX",
+      "status": "approved",
+      "reasons": [],
+      "shares": 51.0,
+      "decision_price": 61.02000045776367,
+      "amount": 3112.02
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-AMCR",
+      "status": "approved",
+      "reasons": [],
+      "shares": 55.0,
+      "decision_price": 44.900001525878906,
+      "amount": 2469.5
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-GEN",
+      "status": "approved",
+      "reasons": [],
+      "shares": 101.0,
+      "decision_price": 30.450000762939453,
+      "amount": 3075.45
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-EXE",
+      "status": "approved",
+      "reasons": [],
+      "shares": 26.0,
+      "decision_price": 87.77999877929688,
+      "amount": 2282.28
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-TMUS",
+      "status": "approved",
+      "reasons": [],
+      "shares": 15.0,
+      "decision_price": 170.30999755859375,
+      "amount": 2554.65
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-UHS",
+      "status": "approved",
+      "reasons": [],
+      "shares": 13.0,
+      "decision_price": 176.57000732421875,
+      "amount": 2295.41
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-CVS",
+      "status": "approved",
+      "reasons": [],
+      "shares": 30.0,
+      "decision_price": 81.0,
+      "amount": 2430.0
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-LYB",
+      "status": "approved",
+      "reasons": [],
+      "shares": 43.0,
+      "decision_price": 56.970001220703125,
+      "amount": 2449.71
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-VLO",
+      "status": "approved",
+      "reasons": [],
+      "shares": 6.0,
+      "decision_price": 351.42999267578125,
+      "amount": 2108.58
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-ELV",
+      "status": "approved",
+      "reasons": [],
+      "shares": 6.0,
+      "decision_price": 376.6499938964844,
+      "amount": 2259.9
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M1-CNC",
+      "status": "approved",
+      "reasons": [],
+      "shares": 38.0,
+      "decision_price": 63.83000183105469,
+      "amount": 2425.54
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-BMY",
+      "status": "approved",
+      "reasons": [],
+      "shares": 50.0,
+      "decision_price": 61.66999816894531,
+      "amount": 3083.5
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-ROST",
+      "status": "approved",
+      "reasons": [],
+      "shares": 13.0,
+      "decision_price": 212.77999877929688,
+      "amount": 2766.14
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-GOOGL",
+      "status": "approved",
+      "reasons": [],
+      "shares": 9.0,
+      "decision_price": 299.9750061035156,
+      "amount": 2699.78
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-MAR",
+      "status": "approved",
+      "reasons": [],
+      "shares": 7.0,
+      "decision_price": 427.6400146484375,
+      "amount": 2993.48
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-PM",
+      "status": "approved",
+      "reasons": [],
+      "shares": 17.0,
+      "decision_price": 179.74000549316406,
+      "amount": 3055.58
+    },
+    {
+      "team": "team3",
+      "proposal_id": "team3-20261201-M4-HAS",
+      "status": "approved",
+      "reasons": [],
+      "shares": 28.0,
+      "decision_price": 110.69999694824219,
+      "amount": 3099.6
+    }
+  ],
+  "prices_json_tickers": 94
+}
