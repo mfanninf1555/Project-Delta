@@ -6,8 +6,8 @@
     "avg_cost": 1630.84,
     "last_price": 1332.5,
     "market_value": 13325.0,
-    "price_source": "Yahoo Finance ASML official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/ASML/history/)",
-    "weight": 0.050674
+    "price_source": "Yahoo Finance ASML official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/ASML/history/)",
+    "weight": 0.050642
   },
   {
     "ticker": "BRK-B",
@@ -16,8 +16,8 @@
     "avg_cost": 539.82,
     "last_price": 573.719970703125,
     "market_value": 26391.12,
-    "price_source": "Yahoo Finance BRK-B official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/BRK-B/history/)",
-    "weight": 0.100363
+    "price_source": "Yahoo Finance BRK-B official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/BRK-B/history/)",
+    "weight": 0.100301
   },
   {
     "ticker": "CB",
@@ -26,8 +26,8 @@
     "avg_cost": 356.435,
     "last_price": 373.6700134277344,
     "market_value": 20925.52,
-    "price_source": "Yahoo Finance CB official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/CB/history/)",
-    "weight": 0.079578
+    "price_source": "Yahoo Finance CB official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/CB/history/)",
+    "weight": 0.079528
   },
   {
     "ticker": "COST",
@@ -36,8 +36,8 @@
     "avg_cost": 994.61,
     "last_price": 1077.06005859375,
     "market_value": 22618.26,
-    "price_source": "Yahoo Finance COST official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/COST/history/)",
-    "weight": 0.086015
+    "price_source": "Yahoo Finance COST official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/COST/history/)",
+    "weight": 0.085962
   },
   {
     "ticker": "IDXX",
@@ -46,8 +46,8 @@
     "avg_cost": 557.93,
     "last_price": 709.8400268554688,
     "market_value": 31232.96,
-    "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/IDXX/history/)",
-    "weight": 0.118776
+    "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/IDXX/history/)",
+    "weight": 0.118702
   },
   {
     "ticker": "MCD",
@@ -56,8 +56,8 @@
     "avg_cost": 246.52,
     "last_price": 271.82000732421875,
     "market_value": 23104.7,
-    "price_source": "Yahoo Finance MCD official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/MCD/history/)",
-    "weight": 0.087865
+    "price_source": "Yahoo Finance MCD official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/MCD/history/)",
+    "weight": 0.08781
   },
   {
     "ticker": "MRSH",
@@ -66,8 +66,8 @@
     "avg_cost": 191.26,
     "last_price": 211.05999755859375,
     "market_value": 13718.9,
-    "price_source": "Yahoo Finance MRSH official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/MRSH/history/)",
-    "weight": 0.052172
+    "price_source": "Yahoo Finance MRSH official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/MRSH/history/)",
+    "weight": 0.052139
   },
   {
     "ticker": "MSFT",
@@ -76,8 +76,8 @@
     "avg_cost": 531.87,
     "last_price": 475.4599914550781,
     "market_value": 16641.1,
-    "price_source": "Yahoo Finance MSFT official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/MSFT/history/)",
-    "weight": 0.063285
+    "price_source": "Yahoo Finance MSFT official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/MSFT/history/)",
+    "weight": 0.063245
   },
   {
     "ticker": "PG",
@@ -86,8 +86,8 @@
     "avg_cost": 159.32,
     "last_price": 172.02000427246094,
     "market_value": 22362.6,
-    "price_source": "Yahoo Finance PG official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/PG/history/)",
-    "weight": 0.085043
+    "price_source": "Yahoo Finance PG official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/PG/history/)",
+    "weight": 0.08499
   },
   {
     "ticker": "RMD",
@@ -96,8 +96,8 @@
     "avg_cost": 245.5,
     "last_price": 235.1199951171875,
     "market_value": 19044.72,
-    "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/RMD/history/)",
-    "weight": 0.072426
+    "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/RMD/history/)",
+    "weight": 0.07238
   },
   {
     "ticker": "SPGI",
@@ -106,8 +106,8 @@
     "avg_cost": 438.12,
     "last_price": 460.4599914550781,
     "market_value": 18418.4,
-    "price_source": "Yahoo Finance SPGI official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/SPGI/history/)",
-    "weight": 0.070044
+    "price_source": "Yahoo Finance SPGI official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/SPGI/history/)",
+    "weight": 0.07
   },
   {
     "ticker": "V",
@@ -116,7 +116,7 @@
     "avg_cost": 406.57,
     "last_price": 424.9700012207031,
     "market_value": 19548.62,
-    "price_source": "Yahoo Finance V official close (daily Close, session 2026-12-01) @ 2026-12-01 close 16:00 ET (https://finance.yahoo.com/quote/V/history/)",
-    "weight": 0.074342
+    "price_source": "Yahoo Finance V official close (daily Close, session 2026-12-01) @ 2026-12-01 close (https://finance.yahoo.com/quote/V/history/)",
+    "weight": 0.074295
   }
 ]
