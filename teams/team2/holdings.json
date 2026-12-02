@@ -4,119 +4,119 @@
     "shares": 10.0,
     "cost_basis": 16308.4,
     "avg_cost": 1630.84,
-    "last_price": 1318.77001953125,
-    "market_value": 13187.7,
-    "price_source": "Yahoo Finance ASML latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/ASML/history/)",
-    "weight": 0.049699
+    "last_price": 1311.449951171875,
+    "market_value": 13114.5,
+    "price_source": "Yahoo Finance ASML official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/ASML/history/)",
+    "weight": 0.049327
   },
   {
     "ticker": "BRK-B",
     "shares": 46.0,
     "cost_basis": 24831.72,
     "avg_cost": 539.82,
-    "last_price": 573.7000122070312,
-    "market_value": 26390.2,
-    "price_source": "Yahoo Finance BRK-B latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/BRK-B/history/)",
-    "weight": 0.099453
+    "last_price": 575.9600219726562,
+    "market_value": 26494.16,
+    "price_source": "Yahoo Finance BRK-B official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/BRK-B/history/)",
+    "weight": 0.099652
   },
   {
     "ticker": "CB",
     "shares": 56.0,
     "cost_basis": 19960.36,
     "avg_cost": 356.435,
-    "last_price": 376.56500244140625,
-    "market_value": 21087.64,
-    "price_source": "Yahoo Finance CB latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/CB/history/)",
-    "weight": 0.07947
+    "last_price": 376.8299865722656,
+    "market_value": 21102.48,
+    "price_source": "Yahoo Finance CB official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/CB/history/)",
+    "weight": 0.079373
   },
   {
     "ticker": "COST",
     "shares": 21.0,
     "cost_basis": 20886.81,
     "avg_cost": 994.61,
-    "last_price": 1088.7125244140625,
-    "market_value": 22862.96,
-    "price_source": "Yahoo Finance COST latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/COST/history/)",
-    "weight": 0.08616
+    "last_price": 1090.2900390625,
+    "market_value": 22896.09,
+    "price_source": "Yahoo Finance COST official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/COST/history/)",
+    "weight": 0.086119
   },
   {
     "ticker": "IDXX",
     "shares": 44.0,
     "cost_basis": 24548.92,
     "avg_cost": 557.93,
-    "last_price": 720.5700073242188,
-    "market_value": 31705.08,
-    "price_source": "Yahoo Finance IDXX latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/IDXX/history/)",
-    "weight": 0.119482
+    "last_price": 720.9199829101562,
+    "market_value": 31720.48,
+    "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/IDXX/history/)",
+    "weight": 0.11931
   },
   {
     "ticker": "MCD",
     "shares": 85.0,
     "cost_basis": 20954.2,
     "avg_cost": 246.52,
-    "last_price": 276.760009765625,
-    "market_value": 23524.6,
-    "price_source": "Yahoo Finance MCD latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/MCD/history/)",
-    "weight": 0.088654
+    "last_price": 278.6000061035156,
+    "market_value": 23681.0,
+    "price_source": "Yahoo Finance MCD official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/MCD/history/)",
+    "weight": 0.089071
   },
   {
     "ticker": "MRSH",
     "shares": 65.0,
     "cost_basis": 12431.9,
     "avg_cost": 191.26,
-    "last_price": 213.64500427246094,
-    "market_value": 13886.93,
-    "price_source": "Yahoo Finance MRSH latest regular-session quote (1m bar close) @ 2026-12-02T12:35-0500 ET (https://finance.yahoo.com/quote/MRSH/history/)",
-    "weight": 0.052334
+    "last_price": 214.41000366210938,
+    "market_value": 13936.65,
+    "price_source": "Yahoo Finance MRSH official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/MRSH/history/)",
+    "weight": 0.05242
   },
   {
     "ticker": "MSFT",
     "shares": 35.0,
     "cost_basis": 18615.45,
     "avg_cost": 531.87,
-    "last_price": 474.4949951171875,
-    "market_value": 16607.32,
-    "price_source": "Yahoo Finance MSFT latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/MSFT/history/)",
-    "weight": 0.062586
+    "last_price": 476.5400085449219,
+    "market_value": 16678.9,
+    "price_source": "Yahoo Finance MSFT official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/MSFT/history/)",
+    "weight": 0.062734
   },
   {
     "ticker": "PG",
     "shares": 130.0,
     "cost_basis": 20711.6,
     "avg_cost": 159.32,
-    "last_price": 173.88499450683594,
-    "market_value": 22605.05,
-    "price_source": "Yahoo Finance PG latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/PG/history/)",
-    "weight": 0.085188
+    "last_price": 174.32000732421875,
+    "market_value": 22661.6,
+    "price_source": "Yahoo Finance PG official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/PG/history/)",
+    "weight": 0.085237
   },
   {
     "ticker": "RMD",
     "shares": 81.0,
     "cost_basis": 19885.5,
     "avg_cost": 245.5,
-    "last_price": 235.89500427246094,
-    "market_value": 19107.5,
-    "price_source": "Yahoo Finance RMD latest regular-session quote (1m bar close) @ 2026-12-02T12:34-0500 ET (https://finance.yahoo.com/quote/RMD/history/)",
-    "weight": 0.072008
+    "last_price": 236.41000366210938,
+    "market_value": 19149.21,
+    "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/RMD/history/)",
+    "weight": 0.072026
   },
   {
     "ticker": "SPGI",
     "shares": 40.0,
     "cost_basis": 17524.8,
     "avg_cost": 438.12,
-    "last_price": 468.19000244140625,
-    "market_value": 18727.6,
-    "price_source": "Yahoo Finance SPGI latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/SPGI/history/)",
-    "weight": 0.070576
+    "last_price": 468.0,
+    "market_value": 18720.0,
+    "price_source": "Yahoo Finance SPGI official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/SPGI/history/)",
+    "weight": 0.070411
   },
   {
     "ticker": "V",
     "shares": 46.0,
     "cost_basis": 18702.22,
     "avg_cost": 406.57,
-    "last_price": 432.0254821777344,
-    "market_value": 19873.17,
-    "price_source": "Yahoo Finance V latest regular-session quote (1m bar close) @ 2026-12-02T12:36-0500 ET (https://finance.yahoo.com/quote/V/history/)",
-    "weight": 0.074893
+    "last_price": 433.1099853515625,
+    "market_value": 19923.06,
+    "price_source": "Yahoo Finance V official close (daily Close, session 2026-12-02) @ 2026-12-02 close 16:00 ET (https://finance.yahoo.com/quote/V/history/)",
+    "weight": 0.074936
   }
 ]
