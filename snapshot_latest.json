@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-07T21:37:28Z",
-  "run_id": "2026-12-07_1630",
-  "run_slot": "1630",
-  "session_date": "2026-12-07",
+  "as_of": "2026-12-08T14:08:54Z",
+  "run_id": "2026-12-08_0900",
+  "run_slot": "0900",
+  "session_date": "2026-12-08",
   "early_close": false,
   "inception_date": "2026-10-20",
-  "total_value": 940904.54,
-  "cash": 103950.08,
+  "total_value": 940917.15,
+  "cash": 103962.62,
   "unallocated_cash": 0.0,
   "positions": [
     {
@@ -17,8 +17,8 @@
       "avg_cost": 262.63,
       "last_price": 255.25999450683594,
       "market_value": 31652.24,
-      "price_source": "Yahoo Finance AMZN official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/AMZN/history/)",
-      "weight": 0.159345
+      "price_source": "Yahoo Finance AMZN official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/AMZN/history/)",
+      "weight": 0.159337
     },
     {
       "team": "team1",
@@ -28,8 +28,8 @@
       "avg_cost": 146.69093,
       "last_price": 94.98999786376953,
       "market_value": 20422.85,
-      "price_source": "Yahoo Finance CRDO official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CRDO/history/)",
-      "weight": 0.102814
+      "price_source": "Yahoo Finance CRDO official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CRDO/history/)",
+      "weight": 0.102808
     },
     {
       "team": "team1",
@@ -39,8 +39,8 @@
       "avg_cost": 157.13,
       "last_price": 180.58999633789062,
       "market_value": 30700.3,
-      "price_source": "Yahoo Finance DASH official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/DASH/history/)",
-      "weight": 0.154553
+      "price_source": "Yahoo Finance DASH official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/DASH/history/)",
+      "weight": 0.154545
     },
     {
       "team": "team1",
@@ -50,8 +50,8 @@
       "avg_cost": 256.43,
       "last_price": 174.63999938964844,
       "market_value": 16940.08,
-      "price_source": "Yahoo Finance DDOG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/DDOG/history/)",
-      "weight": 0.08528
+      "price_source": "Yahoo Finance DDOG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/DDOG/history/)",
+      "weight": 0.085276
     },
     {
       "team": "team1",
@@ -61,8 +61,8 @@
       "avg_cost": 340.275,
       "last_price": 287.75,
       "market_value": 13812.0,
-      "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/GOOGL/history/)",
-      "weight": 0.069533
+      "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/GOOGL/history/)",
+      "weight": 0.069529
     },
     {
       "team": "team1",
@@ -72,8 +72,8 @@
       "avg_cost": 428.515075,
       "last_price": 419.3299865722656,
       "market_value": 28095.11,
-      "price_source": "Yahoo Finance ISRG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ISRG/history/)",
-      "weight": 0.141438
+      "price_source": "Yahoo Finance ISRG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ISRG/history/)",
+      "weight": 0.14143
     },
     {
       "team": "team1",
@@ -83,8 +83,8 @@
       "avg_cost": 149.54,
       "last_price": 83.48999786376953,
       "market_value": 11271.15,
-      "price_source": "Yahoo Finance NOW official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NOW/history/)",
-      "weight": 0.056742
+      "price_source": "Yahoo Finance NOW official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NOW/history/)",
+      "weight": 0.056739
     },
     {
       "team": "team1",
@@ -94,8 +94,8 @@
       "avg_cost": 409.613223,
       "last_price": 340.79998779296875,
       "market_value": 41236.8,
-      "price_source": "Yahoo Finance TSM official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/TSM/history/)",
-      "weight": 0.207596
+      "price_source": "Yahoo Finance TSM official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/TSM/history/)",
+      "weight": 0.207585
     },
     {
       "team": "team2",
@@ -105,7 +105,7 @@
       "avg_cost": 1630.84,
       "last_price": 1333.5699462890625,
       "market_value": 13335.7,
-      "price_source": "Yahoo Finance ASML official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ASML/history/)",
+      "price_source": "Yahoo Finance ASML official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ASML/history/)",
       "weight": 0.049948
     },
     {
@@ -116,7 +116,7 @@
       "avg_cost": 539.82,
       "last_price": 576.280029296875,
       "market_value": 26508.88,
-      "price_source": "Yahoo Finance BRK-B official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/BRK-B/history/)",
+      "price_source": "Yahoo Finance BRK-B official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/BRK-B/history/)",
       "weight": 0.099288
     },
     {
@@ -127,7 +127,7 @@
       "avg_cost": 356.435,
       "last_price": 378.4599914550781,
       "market_value": 21193.76,
-      "price_source": "Yahoo Finance CB official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CB/history/)",
+      "price_source": "Yahoo Finance CB official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CB/history/)",
       "weight": 0.07938
     },
     {
@@ -138,7 +138,7 @@
       "avg_cost": 994.61,
       "last_price": 1096.72998046875,
       "market_value": 23031.33,
-      "price_source": "Yahoo Finance COST official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/COST/history/)",
+      "price_source": "Yahoo Finance COST official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/COST/history/)",
       "weight": 0.086263
     },
     {
@@ -149,7 +149,7 @@
       "avg_cost": 557.93,
       "last_price": 718.3800048828125,
       "market_value": 31608.72,
-      "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/IDXX/history/)",
+      "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/IDXX/history/)",
       "weight": 0.118389
     },
     {
@@ -160,7 +160,7 @@
       "avg_cost": 246.52,
       "last_price": 284.07000732421875,
       "market_value": 24145.95,
-      "price_source": "Yahoo Finance MCD official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MCD/history/)",
+      "price_source": "Yahoo Finance MCD official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MCD/history/)",
       "weight": 0.090437
     },
     {
@@ -171,7 +171,7 @@
       "avg_cost": 191.26,
       "last_price": 215.99000549316406,
       "market_value": 14039.35,
-      "price_source": "Yahoo Finance MRSH official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MRSH/history/)",
+      "price_source": "Yahoo Finance MRSH official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MRSH/history/)",
       "weight": 0.052584
     },
     {
@@ -182,7 +182,7 @@
       "avg_cost": 531.87,
       "last_price": 458.57000732421875,
       "market_value": 16049.95,
-      "price_source": "Yahoo Finance MSFT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MSFT/history/)",
+      "price_source": "Yahoo Finance MSFT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MSFT/history/)",
       "weight": 0.060114
     },
     {
@@ -193,7 +193,7 @@
       "avg_cost": 159.32,
       "last_price": 176.77000427246094,
       "market_value": 22980.1,
-      "price_source": "Yahoo Finance PG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PG/history/)",
+      "price_source": "Yahoo Finance PG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PG/history/)",
       "weight": 0.086071
     },
     {
@@ -204,7 +204,7 @@
       "avg_cost": 245.5,
       "last_price": 238.91000366210938,
       "market_value": 19351.71,
-      "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/RMD/history/)",
+      "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/RMD/history/)",
       "weight": 0.072481
     },
     {
@@ -215,7 +215,7 @@
       "avg_cost": 438.12,
       "last_price": 475.3299865722656,
       "market_value": 19013.2,
-      "price_source": "Yahoo Finance SPGI official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SPGI/history/)",
+      "price_source": "Yahoo Finance SPGI official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SPGI/history/)",
       "weight": 0.071213
     },
     {
@@ -226,7 +226,7 @@
       "avg_cost": 406.57,
       "last_price": 433.55999755859375,
       "market_value": 19943.76,
-      "price_source": "Yahoo Finance V official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/V/history/)",
+      "price_source": "Yahoo Finance V official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/V/history/)",
       "weight": 0.074698
     },
     {
@@ -237,7 +237,7 @@
       "avg_cost": 249.91,
       "last_price": 267.8999938964844,
       "market_value": 3214.8,
-      "price_source": "Yahoo Finance ALL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ALL/history/)",
+      "price_source": "Yahoo Finance ALL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ALL/history/)",
       "weight": 0.013349
     },
     {
@@ -248,7 +248,7 @@
       "avg_cost": 49.895029,
       "last_price": 44.369998931884766,
       "market_value": 7676.01,
-      "price_source": "Yahoo Finance APA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/APA/history/)",
+      "price_source": "Yahoo Finance APA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/APA/history/)",
       "weight": 0.031874
     },
     {
@@ -259,7 +259,7 @@
       "avg_cost": 272.46,
       "last_price": 389.0400085449219,
       "market_value": 4279.44,
-      "price_source": "Yahoo Finance APP official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/APP/history/)",
+      "price_source": "Yahoo Finance APP official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/APP/history/)",
       "weight": 0.01777
     },
     {
@@ -270,7 +270,7 @@
       "avg_cost": 27.06,
       "last_price": 28.420000076293945,
       "market_value": 2529.38,
-      "price_source": "Yahoo Finance CCL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CCL/history/)",
+      "price_source": "Yahoo Finance CCL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CCL/history/)",
       "weight": 0.010503
     },
     {
@@ -281,7 +281,7 @@
       "avg_cost": 117.93,
       "last_price": 117.76000213623047,
       "market_value": 5416.96,
-      "price_source": "Yahoo Finance CF official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CF/history/)",
+      "price_source": "Yahoo Finance CF official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CF/history/)",
       "weight": 0.022493
     },
     {
@@ -292,7 +292,7 @@
       "avg_cost": 306.6,
       "last_price": 269.6300048828125,
       "market_value": 2157.04,
-      "price_source": "Yahoo Finance CI official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CI/history/)",
+      "price_source": "Yahoo Finance CI official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CI/history/)",
       "weight": 0.008957
     },
     {
@@ -303,7 +303,7 @@
       "avg_cost": 22.36,
       "last_price": 25.15999984741211,
       "market_value": 2767.6,
-      "price_source": "Yahoo Finance CMCSA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CMCSA/history/)",
+      "price_source": "Yahoo Finance CMCSA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CMCSA/history/)",
       "weight": 0.011492
     },
     {
@@ -314,7 +314,7 @@
       "avg_cost": 67.614337,
       "last_price": 62.650001525878906,
       "market_value": 5199.95,
-      "price_source": "Yahoo Finance CNC official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CNC/history/)",
+      "price_source": "Yahoo Finance CNC official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CNC/history/)",
       "weight": 0.021592
     },
     {
@@ -325,7 +325,7 @@
       "avg_cost": 352.67,
       "last_price": 344.0,
       "market_value": 3096.0,
-      "price_source": "Yahoo Finance CRL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CRL/history/)",
+      "price_source": "Yahoo Finance CRL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CRL/history/)",
       "weight": 0.012856
     },
     {
@@ -336,7 +336,7 @@
       "avg_cost": 232.69,
       "last_price": 245.47000122070312,
       "market_value": 3191.11,
-      "price_source": "Yahoo Finance CRWD official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CRWD/history/)",
+      "price_source": "Yahoo Finance CRWD official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CRWD/history/)",
       "weight": 0.013251
     },
     {
@@ -347,7 +347,7 @@
       "avg_cost": 68.18,
       "last_price": 63.880001068115234,
       "market_value": 2299.68,
-      "price_source": "Yahoo Finance CTSH official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CTSH/history/)",
+      "price_source": "Yahoo Finance CTSH official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CTSH/history/)",
       "weight": 0.009549
     },
     {
@@ -358,7 +358,7 @@
       "avg_cost": 81.0,
       "last_price": 83.7699966430664,
       "market_value": 2513.1,
-      "price_source": "Yahoo Finance CVS official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CVS/history/)",
+      "price_source": "Yahoo Finance CVS official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CVS/history/)",
       "weight": 0.010435
     },
     {
@@ -369,7 +369,7 @@
       "avg_cost": 76.66,
       "last_price": 80.61000061035156,
       "market_value": 2579.52,
-      "price_source": "Yahoo Finance DAL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/DAL/history/)",
+      "price_source": "Yahoo Finance DAL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/DAL/history/)",
       "weight": 0.010711
     },
     {
@@ -380,7 +380,7 @@
       "avg_cost": 86.015714,
       "last_price": 75.98999786376953,
       "market_value": 4787.37,
-      "price_source": "Yahoo Finance DECK official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/DECK/history/)",
+      "price_source": "Yahoo Finance DECK official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/DECK/history/)",
       "weight": 0.019879
     },
     {
@@ -391,7 +391,7 @@
       "avg_cost": 140.17,
       "last_price": 149.0,
       "market_value": 2533.0,
-      "price_source": "Yahoo Finance DHI official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/DHI/history/)",
+      "price_source": "Yahoo Finance DHI official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/DHI/history/)",
       "weight": 0.010518
     },
     {
@@ -402,7 +402,7 @@
       "avg_cost": 111.98,
       "last_price": 121.1500015258789,
       "market_value": 3392.2,
-      "price_source": "Yahoo Finance ED official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ED/history/)",
+      "price_source": "Yahoo Finance ED official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ED/history/)",
       "weight": 0.014086
     },
     {
@@ -413,7 +413,7 @@
       "avg_cost": 376.65,
       "last_price": 384.3299865722656,
       "market_value": 2305.98,
-      "price_source": "Yahoo Finance ELV official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ELV/history/)",
+      "price_source": "Yahoo Finance ELV official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ELV/history/)",
       "weight": 0.009575
     },
     {
@@ -424,7 +424,7 @@
       "avg_cost": 157.91,
       "last_price": 149.61000061035156,
       "market_value": 5086.74,
-      "price_source": "Yahoo Finance EOG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/EOG/history/)",
+      "price_source": "Yahoo Finance EOG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/EOG/history/)",
       "weight": 0.021122
     },
     {
@@ -435,7 +435,7 @@
       "avg_cost": 54.82,
       "last_price": 50.22999954223633,
       "market_value": 2210.12,
-      "price_source": "Yahoo Finance EQT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/EQT/history/)",
+      "price_source": "Yahoo Finance EQT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/EQT/history/)",
       "weight": 0.009177
     },
     {
@@ -446,7 +446,7 @@
       "avg_cost": 298.76,
       "last_price": 309.1499938964844,
       "market_value": 5564.7,
-      "price_source": "Yahoo Finance FDX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/FDX/history/)",
+      "price_source": "Yahoo Finance FDX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/FDX/history/)",
       "weight": 0.023107
     },
     {
@@ -457,7 +457,7 @@
       "avg_cost": 170.93,
       "last_price": 168.38999938964844,
       "market_value": 3031.02,
-      "price_source": "Yahoo Finance FTNT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/FTNT/history/)",
+      "price_source": "Yahoo Finance FTNT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/FTNT/history/)",
       "weight": 0.012586
     },
     {
@@ -468,7 +468,7 @@
       "avg_cost": 82.304643,
       "last_price": 84.3499984741211,
       "market_value": 2361.8,
-      "price_source": "Yahoo Finance GM official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/GM/history/)",
+      "price_source": "Yahoo Finance GM official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/GM/history/)",
       "weight": 0.009807
     },
     {
@@ -479,7 +479,7 @@
       "avg_cost": 340.274444,
       "last_price": 287.75,
       "market_value": 2589.75,
-      "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/GOOGL/history/)",
+      "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/GOOGL/history/)",
       "weight": 0.010754
     },
     {
@@ -490,7 +490,7 @@
       "avg_cost": 274.29,
       "last_price": 286.69000244140625,
       "market_value": 3153.59,
-      "price_source": "Yahoo Finance GRMN official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/GRMN/history/)",
+      "price_source": "Yahoo Finance GRMN official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/GRMN/history/)",
       "weight": 0.013095
     },
     {
@@ -501,7 +501,7 @@
       "avg_cost": 110.7,
       "last_price": 114.04000091552734,
       "market_value": 3193.12,
-      "price_source": "Yahoo Finance HAS official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/HAS/history/)",
+      "price_source": "Yahoo Finance HAS official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/HAS/history/)",
       "weight": 0.013259
     },
     {
@@ -512,7 +512,7 @@
       "avg_cost": 359.29,
       "last_price": 370.1300048828125,
       "market_value": 2961.04,
-      "price_source": "Yahoo Finance HLT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/HLT/history/)",
+      "price_source": "Yahoo Finance HLT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/HLT/history/)",
       "weight": 0.012295
     },
     {
@@ -521,9 +521,9 @@
       "shares": 14.0,
       "cost_basis": 2986.48,
       "avg_cost": 213.32,
-      "last_price": 230.2449951171875,
-      "market_value": 3223.43,
-      "price_source": "Yahoo Finance HON official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/HON/history/)",
+      "last_price": 230.25,
+      "market_value": 3223.5,
+      "price_source": "Yahoo Finance HON official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/HON/history/)",
       "weight": 0.013385
     },
     {
@@ -534,8 +534,8 @@
       "avg_cost": 55.09,
       "last_price": 43.970001220703125,
       "market_value": 2462.32,
-      "price_source": "Yahoo Finance HPE official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/HPE/history/)",
-      "weight": 0.010225
+      "price_source": "Yahoo Finance HPE official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/HPE/history/)",
+      "weight": 0.010224
     },
     {
       "team": "team3",
@@ -545,7 +545,7 @@
       "avg_cost": 25.17752,
       "last_price": 25.850000381469727,
       "market_value": 6462.5,
-      "price_source": "Yahoo Finance HST official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/HST/history/)",
+      "price_source": "Yahoo Finance HST official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/HST/history/)",
       "weight": 0.026835
     },
     {
@@ -556,7 +556,7 @@
       "avg_cost": 557.93,
       "last_price": 718.3800048828125,
       "market_value": 3591.9,
-      "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/IDXX/history/)",
+      "price_source": "Yahoo Finance IDXX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/IDXX/history/)",
       "weight": 0.014915
     },
     {
@@ -567,7 +567,7 @@
       "avg_cost": 267.93,
       "last_price": 212.25,
       "market_value": 2334.75,
-      "price_source": "Yahoo Finance ILMN official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/ILMN/history/)",
+      "price_source": "Yahoo Finance ILMN official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/ILMN/history/)",
       "weight": 0.009695
     },
     {
@@ -578,7 +578,7 @@
       "avg_cost": 93.49,
       "last_price": 96.33999633789062,
       "market_value": 3179.22,
-      "price_source": "Yahoo Finance KO official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/KO/history/)",
+      "price_source": "Yahoo Finance KO official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/KO/history/)",
       "weight": 0.013201
     },
     {
@@ -589,7 +589,7 @@
       "avg_cost": 1283.66,
       "last_price": 1428.5400390625,
       "market_value": 2857.08,
-      "price_source": "Yahoo Finance LLY official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/LLY/history/)",
+      "price_source": "Yahoo Finance LLY official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/LLY/history/)",
       "weight": 0.011864
     },
     {
@@ -600,7 +600,7 @@
       "avg_cost": 56.97,
       "last_price": 53.380001068115234,
       "market_value": 2295.34,
-      "price_source": "Yahoo Finance LYB official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/LYB/history/)",
+      "price_source": "Yahoo Finance LYB official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/LYB/history/)",
       "weight": 0.009531
     },
     {
@@ -611,7 +611,7 @@
       "avg_cost": 427.64,
       "last_price": 425.82000732421875,
       "market_value": 2980.74,
-      "price_source": "Yahoo Finance MAR official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MAR/history/)",
+      "price_source": "Yahoo Finance MAR official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MAR/history/)",
       "weight": 0.012377
     },
     {
@@ -622,7 +622,7 @@
       "avg_cost": 694.25,
       "last_price": 650.5999755859375,
       "market_value": 2602.4,
-      "price_source": "Yahoo Finance META official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/META/history/)",
+      "price_source": "Yahoo Finance META official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/META/history/)",
       "weight": 0.010806
     },
     {
@@ -633,7 +633,7 @@
       "avg_cost": 47.04,
       "last_price": 45.189998626708984,
       "market_value": 2982.54,
-      "price_source": "Yahoo Finance MNST official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MNST/history/)",
+      "price_source": "Yahoo Finance MNST official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MNST/history/)",
       "weight": 0.012385
     },
     {
@@ -644,7 +644,7 @@
       "avg_cost": 74.64,
       "last_price": 79.22000122070312,
       "market_value": 3248.02,
-      "price_source": "Yahoo Finance MO official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MO/history/)",
+      "price_source": "Yahoo Finance MO official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MO/history/)",
       "weight": 0.013487
     },
     {
@@ -655,7 +655,7 @@
       "avg_cost": 475.04,
       "last_price": 370.29998779296875,
       "market_value": 2221.8,
-      "price_source": "Yahoo Finance MPC official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MPC/history/)",
+      "price_source": "Yahoo Finance MPC official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MPC/history/)",
       "weight": 0.009226
     },
     {
@@ -666,7 +666,7 @@
       "avg_cost": 242.08,
       "last_price": 258.3900146484375,
       "market_value": 3359.07,
-      "price_source": "Yahoo Finance MRNA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MRNA/history/)",
+      "price_source": "Yahoo Finance MRNA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MRNA/history/)",
       "weight": 0.013948
     },
     {
@@ -677,7 +677,7 @@
       "avg_cost": 896.07,
       "last_price": 678.1199951171875,
       "market_value": 4068.72,
-      "price_source": "Yahoo Finance MU official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/MU/history/)",
+      "price_source": "Yahoo Finance MU official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/MU/history/)",
       "weight": 0.016895
     },
     {
@@ -688,8 +688,8 @@
       "avg_cost": 116.81,
       "last_price": 112.5199966430664,
       "market_value": 5175.92,
-      "price_source": "Yahoo Finance NEM official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NEM/history/)",
-      "weight": 0.021493
+      "price_source": "Yahoo Finance NEM official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NEM/history/)",
+      "weight": 0.021492
     },
     {
       "team": "team3",
@@ -699,7 +699,7 @@
       "avg_cost": 61.02,
       "last_price": 58.97999954223633,
       "market_value": 3007.98,
-      "price_source": "Yahoo Finance NFLX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NFLX/history/)",
+      "price_source": "Yahoo Finance NFLX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NFLX/history/)",
       "weight": 0.01249
     },
     {
@@ -710,7 +710,7 @@
       "avg_cost": 173.395,
       "last_price": 172.50999450683594,
       "market_value": 3105.18,
-      "price_source": "Yahoo Finance NTAP official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NTAP/history/)",
+      "price_source": "Yahoo Finance NTAP official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NTAP/history/)",
       "weight": 0.012894
     },
     {
@@ -721,7 +721,7 @@
       "avg_cost": 261.5,
       "last_price": 266.55999755859375,
       "market_value": 6130.88,
-      "price_source": "Yahoo Finance NUE official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NUE/history/)",
+      "price_source": "Yahoo Finance NUE official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NUE/history/)",
       "weight": 0.025458
     },
     {
@@ -732,7 +732,7 @@
       "avg_cost": 216.47,
       "last_price": 130.8699951171875,
       "market_value": 1832.18,
-      "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NVDA/history/)",
+      "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NVDA/history/)",
       "weight": 0.007608
     },
     {
@@ -743,7 +743,7 @@
       "avg_cost": 206.61,
       "last_price": 208.74000549316406,
       "market_value": 2922.36,
-      "price_source": "Yahoo Finance OKTA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/OKTA/history/)",
+      "price_source": "Yahoo Finance OKTA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/OKTA/history/)",
       "weight": 0.012135
     },
     {
@@ -754,7 +754,7 @@
       "avg_cost": 62.92,
       "last_price": 54.560001373291016,
       "market_value": 2127.84,
-      "price_source": "Yahoo Finance OXY official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/OXY/history/)",
+      "price_source": "Yahoo Finance OXY official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/OXY/history/)",
       "weight": 0.008836
     },
     {
@@ -765,7 +765,7 @@
       "avg_cost": 395.9,
       "last_price": 455.1400146484375,
       "market_value": 3185.98,
-      "price_source": "Yahoo Finance PANW official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PANW/history/)",
+      "price_source": "Yahoo Finance PANW official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PANW/history/)",
       "weight": 0.013229
     },
     {
@@ -776,7 +776,7 @@
       "avg_cost": 114.53,
       "last_price": 128.2100067138672,
       "market_value": 2692.41,
-      "price_source": "Yahoo Finance PHM official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PHM/history/)",
+      "price_source": "Yahoo Finance PHM official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PHM/history/)",
       "weight": 0.01118
     },
     {
@@ -787,7 +787,7 @@
       "avg_cost": 192.6,
       "last_price": 177.55999755859375,
       "market_value": 2840.96,
-      "price_source": "Yahoo Finance PLTR official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PLTR/history/)",
+      "price_source": "Yahoo Finance PLTR official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PLTR/history/)",
       "weight": 0.011797
     },
     {
@@ -798,7 +798,7 @@
       "avg_cost": 179.74,
       "last_price": 188.94000244140625,
       "market_value": 3211.98,
-      "price_source": "Yahoo Finance PM official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PM/history/)",
+      "price_source": "Yahoo Finance PM official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PM/history/)",
       "weight": 0.013337
     },
     {
@@ -809,7 +809,7 @@
       "avg_cost": 291.03,
       "last_price": 250.14999389648438,
       "market_value": 2501.5,
-      "price_source": "Yahoo Finance PSX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/PSX/history/)",
+      "price_source": "Yahoo Finance PSX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/PSX/history/)",
       "weight": 0.010387
     },
     {
@@ -820,7 +820,7 @@
       "avg_cost": 155.65,
       "last_price": 96.56999969482422,
       "market_value": 1834.83,
-      "price_source": "Yahoo Finance RDDT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/RDDT/history/)",
+      "price_source": "Yahoo Finance RDDT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/RDDT/history/)",
       "weight": 0.007619
     },
     {
@@ -831,7 +831,7 @@
       "avg_cost": 245.5,
       "last_price": 238.91000366210938,
       "market_value": 2866.92,
-      "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/RMD/history/)",
+      "price_source": "Yahoo Finance RMD official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/RMD/history/)",
       "weight": 0.011905
     },
     {
@@ -842,7 +842,7 @@
       "avg_cost": 366.42,
       "last_price": 357.17999267578125,
       "market_value": 2857.44,
-      "price_source": "Yahoo Finance SNA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SNA/history/)",
+      "price_source": "Yahoo Finance SNA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SNA/history/)",
       "weight": 0.011865
     },
     {
@@ -853,7 +853,7 @@
       "avg_cost": 152.52875,
       "last_price": 90.83000183105469,
       "market_value": 2906.56,
-      "price_source": "Yahoo Finance SNDK official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SNDK/history/)",
+      "price_source": "Yahoo Finance SNDK official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SNDK/history/)",
       "weight": 0.012069
     },
     {
@@ -864,7 +864,7 @@
       "avg_cost": 206.99,
       "last_price": 230.74000549316406,
       "market_value": 3461.1,
-      "price_source": "Yahoo Finance SPG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SPG/history/)",
+      "price_source": "Yahoo Finance SPG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SPG/history/)",
       "weight": 0.014372
     },
     {
@@ -875,7 +875,7 @@
       "avg_cost": 169.77,
       "last_price": 160.74000549316406,
       "market_value": 2893.32,
-      "price_source": "Yahoo Finance STT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/STT/history/)",
+      "price_source": "Yahoo Finance STT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/STT/history/)",
       "weight": 0.012014
     },
     {
@@ -886,7 +886,7 @@
       "avg_cost": 132.74,
       "last_price": 146.41000366210938,
       "market_value": 2635.38,
-      "price_source": "Yahoo Finance STZ official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/STZ/history/)",
+      "price_source": "Yahoo Finance STZ official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/STZ/history/)",
       "weight": 0.010943
     },
     {
@@ -897,7 +897,7 @@
       "avg_cost": 94.09,
       "last_price": 109.94000244140625,
       "market_value": 2858.44,
-      "price_source": "Yahoo Finance SWK official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SWK/history/)",
+      "price_source": "Yahoo Finance SWK official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SWK/history/)",
       "weight": 0.011869
     },
     {
@@ -908,7 +908,7 @@
       "avg_cost": 23.42,
       "last_price": 22.979999542236328,
       "market_value": 2389.92,
-      "price_source": "Yahoo Finance T official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/T/history/)",
+      "price_source": "Yahoo Finance T official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/T/history/)",
       "weight": 0.009924
     },
     {
@@ -919,7 +919,7 @@
       "avg_cost": 154.0,
       "last_price": 178.6999969482422,
       "market_value": 7148.0,
-      "price_source": "Yahoo Finance TGT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/TGT/history/)",
+      "price_source": "Yahoo Finance TGT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/TGT/history/)",
       "weight": 0.029681
     },
     {
@@ -930,7 +930,7 @@
       "avg_cost": 342.17,
       "last_price": 273.2900085449219,
       "market_value": 2459.61,
-      "price_source": "Yahoo Finance TPL official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/TPL/history/)",
+      "price_source": "Yahoo Finance TPL official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/TPL/history/)",
       "weight": 0.010213
     },
     {
@@ -941,7 +941,7 @@
       "avg_cost": 292.65,
       "last_price": 309.3800048828125,
       "market_value": 3093.8,
-      "price_source": "Yahoo Finance TRGP official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/TRGP/history/)",
+      "price_source": "Yahoo Finance TRGP official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/TRGP/history/)",
       "weight": 0.012847
     },
     {
@@ -952,7 +952,7 @@
       "avg_cost": 395.73,
       "last_price": 408.7300109863281,
       "market_value": 2861.11,
-      "price_source": "Yahoo Finance TRV official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/TRV/history/)",
+      "price_source": "Yahoo Finance TRV official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/TRV/history/)",
       "weight": 0.01188
     },
     {
@@ -963,8 +963,8 @@
       "avg_cost": 395.578462,
       "last_price": 350.92999267578125,
       "market_value": 4562.09,
-      "price_source": "Yahoo Finance VLO official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/VLO/history/)",
-      "weight": 0.018944
+      "price_source": "Yahoo Finance VLO official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/VLO/history/)",
+      "weight": 0.018943
     },
     {
       "team": "team3",
@@ -974,7 +974,7 @@
       "avg_cost": 306.53,
       "last_price": 326.4100036621094,
       "market_value": 3264.1,
-      "price_source": "Yahoo Finance VRSN official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/VRSN/history/)",
+      "price_source": "Yahoo Finance VRSN official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/VRSN/history/)",
       "weight": 0.013554
     },
     {
@@ -985,7 +985,7 @@
       "avg_cost": 18.65,
       "last_price": 20.5,
       "market_value": 3505.5,
-      "price_source": "Yahoo Finance VTRS official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/VTRS/history/)",
+      "price_source": "Yahoo Finance VTRS official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/VTRS/history/)",
       "weight": 0.014556
     },
     {
@@ -996,7 +996,7 @@
       "avg_cost": 44.54,
       "last_price": 48.720001220703125,
       "market_value": 2679.6,
-      "price_source": "Yahoo Finance VZ official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/VZ/history/)",
+      "price_source": "Yahoo Finance VZ official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/VZ/history/)",
       "weight": 0.011127
     },
     {
@@ -1007,7 +1007,7 @@
       "avg_cost": 334.37,
       "last_price": 310.2200012207031,
       "market_value": 16131.44,
-      "price_source": "Yahoo Finance AVGO official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/AVGO/history/)",
+      "price_source": "Yahoo Finance AVGO official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/AVGO/history/)",
       "weight": 0.068805
     },
     {
@@ -1018,7 +1018,7 @@
       "avg_cost": 262.98,
       "last_price": 243.22999572753906,
       "market_value": 18242.25,
-      "price_source": "Yahoo Finance CEG official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/CEG/history/)",
+      "price_source": "Yahoo Finance CEG official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/CEG/history/)",
       "weight": 0.077809
     },
     {
@@ -1029,7 +1029,7 @@
       "avg_cost": 534.0,
       "last_price": 575.0900268554688,
       "market_value": 21278.33,
-      "price_source": "Yahoo Finance NOC official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NOC/history/)",
+      "price_source": "Yahoo Finance NOC official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NOC/history/)",
       "weight": 0.090758
     },
     {
@@ -1040,7 +1040,7 @@
       "avg_cost": 151.72,
       "last_price": 130.8699951171875,
       "market_value": 21200.94,
-      "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/NVDA/history/)",
+      "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/NVDA/history/)",
       "weight": 0.090428
     },
     {
@@ -1051,7 +1051,7 @@
       "avg_cost": 193.34,
       "last_price": 203.16000366210938,
       "market_value": 31489.8,
-      "price_source": "Yahoo Finance RTX official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/RTX/history/)",
+      "price_source": "Yahoo Finance RTX official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/RTX/history/)",
       "weight": 0.134313
     },
     {
@@ -1062,7 +1062,7 @@
       "avg_cost": 25.41,
       "last_price": 25.18000030517578,
       "market_value": 18885.0,
-      "price_source": "Yahoo Finance SCHP official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/SCHP/history/)",
+      "price_source": "Yahoo Finance SCHP official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/SCHP/history/)",
       "weight": 0.08055
     },
     {
@@ -1073,7 +1073,7 @@
       "avg_cost": 210.034737,
       "last_price": 174.77000427246094,
       "market_value": 13282.52,
-      "price_source": "Yahoo Finance VRT official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/VRT/history/)",
+      "price_source": "Yahoo Finance VRT official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/VRT/history/)",
       "weight": 0.056654
     },
     {
@@ -1084,15 +1084,15 @@
       "avg_cost": 55.72,
       "last_price": 56.25,
       "market_value": 20137.5,
-      "price_source": "Yahoo Finance XLF official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/XLF/history/)",
+      "price_source": "Yahoo Finance XLF official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/XLF/history/)",
       "weight": 0.085892
     }
   ],
   "teams": {
     "team1": {
-      "cash": 4509.02,
+      "cash": 4519.58,
       "holdings_value": 194130.53,
-      "value": 198639.55,
+      "value": 198650.11,
       "names": 8
     },
     "team2": {
@@ -1102,9 +1102,9 @@
       "names": 12
     },
     "team3": {
-      "cash": 9850.53,
-      "holdings_value": 230973.74,
-      "value": 240824.27,
+      "cash": 9852.51,
+      "holdings_value": 230973.81,
+      "value": 240826.32,
       "names": 70
     },
     "team4": {
@@ -1115,9 +1115,9 @@
     }
   },
   "sp500_price": 7222.5400390625,
-  "sp500_price_source": "Yahoo Finance ^GSPC official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/%5EGSPC/history/)",
+  "sp500_price_source": "Yahoo Finance ^GSPC official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/%5EGSPC/history/)",
   "sp500_total_return": 16234.919921875,
-  "sp500_total_return_source": "Yahoo Finance ^SP500TR official close (daily Close, session 2026-12-07) @ 2026-12-07 close 16:00 ET (https://finance.yahoo.com/quote/%5ESP500TR/history/)",
+  "sp500_total_return_source": "Yahoo Finance ^SP500TR official close (daily Close, session 2026-12-07) @ 2026-12-07 close (https://finance.yahoo.com/quote/%5ESP500TR/history/)",
   "amendments_referenced": [
     1,
     2,
@@ -1130,11 +1130,11 @@
   ],
   "amendment_notes": [],
   "reconciliation": {
-    "team_sum": 940904.54,
+    "team_sum": 940917.15,
     "unallocated_cash": 0.0,
-    "master_total": 940904.54,
-    "diff": -0.0,
+    "master_total": 940917.15,
+    "diff": 0.0,
     "ok": true
   },
-  "ledger_lines": 226
+  "ledger_lines": 228
 }
