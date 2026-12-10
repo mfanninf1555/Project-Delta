@@ -6,8 +6,8 @@
     "avg_cost": 334.37,
     "last_price": 316.3699951171875,
     "market_value": 16451.24,
-    "price_source": "Yahoo Finance AVGO official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/AVGO/history/)",
-    "weight": 0.069638
+    "price_source": "Yahoo Finance AVGO official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/AVGO/history/)",
+    "weight": 0.06961
   },
   {
     "ticker": "CEG",
@@ -16,8 +16,8 @@
     "avg_cost": 262.98,
     "last_price": 242.32000732421875,
     "market_value": 18174.0,
-    "price_source": "Yahoo Finance CEG official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/CEG/history/)",
-    "weight": 0.076931
+    "price_source": "Yahoo Finance CEG official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/CEG/history/)",
+    "weight": 0.076899
   },
   {
     "ticker": "NOC",
@@ -26,8 +26,8 @@
     "avg_cost": 534.0,
     "last_price": 572.1300048828125,
     "market_value": 21168.81,
-    "price_source": "Yahoo Finance NOC official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/NOC/history/)",
-    "weight": 0.089608
+    "price_source": "Yahoo Finance NOC official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/NOC/history/)",
+    "weight": 0.089571
   },
   {
     "ticker": "NVDA",
@@ -36,8 +36,8 @@
     "avg_cost": 147.5666,
     "last_price": 132.82000732421875,
     "market_value": 26564.0,
-    "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/NVDA/history/)",
-    "weight": 0.112446
+    "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/NVDA/history/)",
+    "weight": 0.1124
   },
   {
     "ticker": "RTX",
@@ -46,8 +46,8 @@
     "avg_cost": 193.34,
     "last_price": 205.6199951171875,
     "market_value": 31871.1,
-    "price_source": "Yahoo Finance RTX official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/RTX/history/)",
-    "weight": 0.134911
+    "price_source": "Yahoo Finance RTX official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/RTX/history/)",
+    "weight": 0.134855
   },
   {
     "ticker": "SCHP",
@@ -56,8 +56,8 @@
     "avg_cost": 25.41,
     "last_price": 25.280000686645508,
     "market_value": 18960.0,
-    "price_source": "Yahoo Finance SCHP official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/SCHP/history/)",
-    "weight": 0.080258
+    "price_source": "Yahoo Finance SCHP official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/SCHP/history/)",
+    "weight": 0.080225
   },
   {
     "ticker": "VRT",
@@ -66,8 +66,8 @@
     "avg_cost": 210.034737,
     "last_price": 185.02999877929688,
     "market_value": 14062.28,
-    "price_source": "Yahoo Finance VRT official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/VRT/history/)",
-    "weight": 0.059526
+    "price_source": "Yahoo Finance VRT official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/VRT/history/)",
+    "weight": 0.059501
   },
   {
     "ticker": "XLF",
@@ -76,7 +76,7 @@
     "avg_cost": 55.72,
     "last_price": 56.20000076293945,
     "market_value": 20119.6,
-    "price_source": "Yahoo Finance XLF official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/XLF/history/)",
-    "weight": 0.085166
+    "price_source": "Yahoo Finance XLF official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/XLF/history/)",
+    "weight": 0.085132
   }
 ]

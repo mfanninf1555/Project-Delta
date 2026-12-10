@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-09T21:43:58Z",
-  "run_id": "2026-12-09_1630",
-  "run_slot": "1630",
+  "as_of": "2026-12-10T14:06:17Z",
+  "run_id": "2026-12-10_0900",
+  "run_slot": "0900",
   "inception_date": "2026-10-20",
   "benchmark": "S&P 500 total return (^SP500TR)",
   "benchmark_baseline": {
@@ -13,26 +13,26 @@
   },
   "benchmark_current": {
     "level": 16315.2998046875,
-    "source": "Yahoo Finance ^SP500TR official close (daily Close, session 2026-12-09) @ 2026-12-09 close 16:00 ET (https://finance.yahoo.com/quote/%5ESP500TR/history/)"
+    "source": "Yahoo Finance ^SP500TR official close (daily Close, session 2026-12-09) @ 2026-12-09 close (https://finance.yahoo.com/quote/%5ESP500TR/history/)"
   },
   "method": "Time-weighted return: a value index is chain-linked between end-of-day (16:30 ET) valuation points, index_t = index_(t-1) * V_t / (V_(t-1) + external_flows); intra-day runs extend the index from the last EOD point. Teams have no external flows after Day 0 (Amendment 7), dividends/trades are internal. Period return = index_now / index_ref - 1 where ref = last EOD point before the period start (1d: previous session close; MTD/QTD/YTD: prior month/quarter/year end, or inception if later). 1y/3y/5y/10y are annualized and null until that much history exists; since_inception is always reported (cumulative). Benchmark uses ^SP500TR levels at the same reference points. See CONVENTIONS.md.",
   "note": null,
   "account": {
     "starting_value": 1000000.0,
-    "current_value": 942263.03,
+    "current_value": 942369.3,
     "returns": {
-      "1d": -0.00070306,
-      "mtd": -0.00687503,
-      "qtd": -0.05773698,
-      "ytd": -0.05773698,
+      "1d": 0.00011278,
+      "mtd": -0.00676302,
+      "qtd": -0.05763071,
+      "ytd": -0.05763071,
       "1y": null,
       "3y": null,
       "5y": null,
       "10y": null,
-      "since_inception": -0.05773698
+      "since_inception": -0.05763071
     },
     "benchmark_returns": {
-      "1d": 0.00014834,
+      "1d": 0.0,
       "mtd": -0.01122567,
       "qtd": -0.05721392,
       "ytd": -0.05721392,
@@ -43,38 +43,38 @@
       "since_inception": -0.05721392
     },
     "excess": {
-      "1d": -0.0008514,
-      "mtd": 0.00435064,
-      "qtd": -0.00052306,
-      "ytd": -0.00052306,
+      "1d": 0.00011278,
+      "mtd": 0.00446265,
+      "qtd": -0.00041679,
+      "ytd": -0.00041679,
       "1y": null,
       "3y": null,
       "5y": null,
       "10y": null,
-      "since_inception": -0.00052306
+      "since_inception": -0.00041679
     },
     "period_details": {
       "1d": {
-        "from_date": "2026-12-08",
-        "to": "2026-12-09T21:43:58Z",
+        "from_date": "2026-12-09",
+        "to": "2026-12-10T14:06:17Z",
         "basis": "period",
         "annualized": false
       },
       "mtd": {
         "from_date": "2026-11-30",
-        "to": "2026-12-09T21:43:58Z",
+        "to": "2026-12-10T14:06:17Z",
         "basis": "period",
         "annualized": false
       },
       "qtd": {
         "from_date": "2026-10-20",
-        "to": "2026-12-09T21:43:58Z",
+        "to": "2026-12-10T14:06:17Z",
         "basis": "since_inception (period began before inception)",
         "annualized": false
       },
       "ytd": {
         "from_date": "2026-10-20",
-        "to": "2026-12-09T21:43:58Z",
+        "to": "2026-12-10T14:06:17Z",
         "basis": "since_inception (period began before inception)",
         "annualized": false
       },
@@ -84,7 +84,7 @@
       "10y": null,
       "since_inception": {
         "from_date": "2026-10-20",
-        "to": "2026-12-09T21:43:58Z",
+        "to": "2026-12-10T14:06:17Z",
         "basis": "since_inception",
         "annualized": false
       }
@@ -100,7 +100,7 @@
       "starting_value": 250000.0,
       "current_value": 197830.2,
       "returns": {
-        "1d": -0.0040165,
+        "1d": 0.0,
         "mtd": -0.04082797,
         "qtd": -0.2086792,
         "ytd": -0.2086792,
@@ -111,7 +111,7 @@
         "since_inception": -0.2086792
       },
       "benchmark_returns": {
-        "1d": 0.00014834,
+        "1d": 0.0,
         "mtd": -0.01122567,
         "qtd": -0.05721392,
         "ytd": -0.05721392,
@@ -122,7 +122,7 @@
         "since_inception": -0.05721392
       },
       "excess": {
-        "1d": -0.00416485,
+        "1d": 0.0,
         "mtd": -0.0296023,
         "qtd": -0.15146528,
         "ytd": -0.15146528,
@@ -134,26 +134,26 @@
       },
       "period_details": {
         "1d": {
-          "from_date": "2026-12-08",
-          "to": "2026-12-09T21:43:58Z",
+          "from_date": "2026-12-09",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "mtd": {
           "from_date": "2026-11-30",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "qtd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
         "ytd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
@@ -163,7 +163,7 @@
         "10y": null,
         "since_inception": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception",
           "annualized": false
         }
@@ -178,7 +178,7 @@
       "starting_value": 250000.0,
       "current_value": 265715.01,
       "returns": {
-        "1d": -0.00821522,
+        "1d": 0.0,
         "mtd": 0.00291781,
         "qtd": 0.06286004,
         "ytd": 0.06286004,
@@ -189,7 +189,7 @@
         "since_inception": 0.06286004
       },
       "benchmark_returns": {
-        "1d": 0.00014834,
+        "1d": 0.0,
         "mtd": -0.01122567,
         "qtd": -0.05721392,
         "ytd": -0.05721392,
@@ -200,7 +200,7 @@
         "since_inception": -0.05721392
       },
       "excess": {
-        "1d": -0.00836357,
+        "1d": 0.0,
         "mtd": 0.01414348,
         "qtd": 0.12007396,
         "ytd": 0.12007396,
@@ -212,26 +212,26 @@
       },
       "period_details": {
         "1d": {
-          "from_date": "2026-12-08",
-          "to": "2026-12-09T21:43:58Z",
+          "from_date": "2026-12-09",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "mtd": {
           "from_date": "2026-11-30",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "qtd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
         "ytd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
@@ -241,7 +241,7 @@
         "10y": null,
         "since_inception": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception",
           "annualized": false
         }
@@ -254,20 +254,20 @@
     },
     "team3": {
       "starting_value": 250000.0,
-      "current_value": 242479.07,
+      "current_value": 242488.59,
       "returns": {
-        "1d": 0.00255875,
-        "mtd": 0.01357666,
-        "qtd": -0.03008376,
-        "ytd": -0.03008376,
+        "1d": 3.926e-05,
+        "mtd": 0.01361646,
+        "qtd": -0.03004568,
+        "ytd": -0.03004568,
         "1y": null,
         "3y": null,
         "5y": null,
         "10y": null,
-        "since_inception": -0.03008376
+        "since_inception": -0.03004568
       },
       "benchmark_returns": {
-        "1d": 0.00014834,
+        "1d": 0.0,
         "mtd": -0.01122567,
         "qtd": -0.05721392,
         "ytd": -0.05721392,
@@ -278,38 +278,38 @@
         "since_inception": -0.05721392
       },
       "excess": {
-        "1d": 0.00241041,
-        "mtd": 0.02480233,
-        "qtd": 0.02713016,
-        "ytd": 0.02713016,
+        "1d": 3.926e-05,
+        "mtd": 0.02484213,
+        "qtd": 0.02716824,
+        "ytd": 0.02716824,
         "1y": null,
         "3y": null,
         "5y": null,
         "10y": null,
-        "since_inception": 0.02713016
+        "since_inception": 0.02716824
       },
       "period_details": {
         "1d": {
-          "from_date": "2026-12-08",
-          "to": "2026-12-09T21:43:58Z",
+          "from_date": "2026-12-09",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "mtd": {
           "from_date": "2026-11-30",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "qtd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
         "ytd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
@@ -319,7 +319,7 @@
         "10y": null,
         "since_inception": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception",
           "annualized": false
         }
@@ -332,20 +332,20 @@
     },
     "team4": {
       "starting_value": 250000.0,
-      "current_value": 236238.75,
+      "current_value": 236335.5,
       "returns": {
-        "1d": 0.00732124,
-        "mtd": -0.00890717,
-        "qtd": -0.055045,
-        "ytd": -0.055045,
+        "1d": 0.00040954,
+        "mtd": -0.00850128,
+        "qtd": -0.054658,
+        "ytd": -0.054658,
         "1y": null,
         "3y": null,
         "5y": null,
         "10y": null,
-        "since_inception": -0.055045
+        "since_inception": -0.054658
       },
       "benchmark_returns": {
-        "1d": 0.00014834,
+        "1d": 0.0,
         "mtd": -0.01122567,
         "qtd": -0.05721392,
         "ytd": -0.05721392,
@@ -356,38 +356,38 @@
         "since_inception": -0.05721392
       },
       "excess": {
-        "1d": 0.0071729,
-        "mtd": 0.0023185,
-        "qtd": 0.00216892,
-        "ytd": 0.00216892,
+        "1d": 0.00040954,
+        "mtd": 0.00272439,
+        "qtd": 0.00255592,
+        "ytd": 0.00255592,
         "1y": null,
         "3y": null,
         "5y": null,
         "10y": null,
-        "since_inception": 0.00216892
+        "since_inception": 0.00255592
       },
       "period_details": {
         "1d": {
-          "from_date": "2026-12-08",
-          "to": "2026-12-09T21:43:58Z",
+          "from_date": "2026-12-09",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "mtd": {
           "from_date": "2026-11-30",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "period",
           "annualized": false
         },
         "qtd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
         "ytd": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception (period began before inception)",
           "annualized": false
         },
@@ -397,7 +397,7 @@
         "10y": null,
         "since_inception": {
           "from_date": "2026-10-20",
-          "to": "2026-12-09T21:43:58Z",
+          "to": "2026-12-10T14:06:17Z",
           "basis": "since_inception",
           "annualized": false
         }
