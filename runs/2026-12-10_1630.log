@@ -62,5 +62,7 @@ SUMMARY {
       "amount": 10124.0
     }
   ],
-  "prices_json_tickers": 94
+  "prices_json_tickers": 94,
+  "log": "/home/box/project-delta/repo/runs/2026-12-10_1630.log",
+  "commit": "8e8dd894f4a29e67daee374d6c2d902b2a8f34da"
 }
