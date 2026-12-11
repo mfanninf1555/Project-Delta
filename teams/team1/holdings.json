@@ -6,8 +6,8 @@
     "avg_cost": 262.63,
     "last_price": 249.88999938964844,
     "market_value": 30986.36,
-    "price_source": "Yahoo Finance AMZN official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/AMZN/history/)",
-    "weight": 0.163986
+    "price_source": "Yahoo Finance AMZN official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/AMZN/history/)",
+    "weight": 0.163875
   },
   {
     "ticker": "CRDO",
@@ -16,8 +16,8 @@
     "avg_cost": 146.69093,
     "last_price": 86.77999877929688,
     "market_value": 18657.7,
-    "price_source": "Yahoo Finance CRDO official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/CRDO/history/)",
-    "weight": 0.09874
+    "price_source": "Yahoo Finance CRDO official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/CRDO/history/)",
+    "weight": 0.098673
   },
   {
     "ticker": "DASH",
@@ -26,8 +26,8 @@
     "avg_cost": 157.13,
     "last_price": 166.3800048828125,
     "market_value": 28284.6,
-    "price_source": "Yahoo Finance DASH official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/DASH/history/)",
-    "weight": 0.149688
+    "price_source": "Yahoo Finance DASH official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/DASH/history/)",
+    "weight": 0.149586
   },
   {
     "ticker": "DDOG",
@@ -36,8 +36,8 @@
     "avg_cost": 256.43,
     "last_price": 174.41000366210938,
     "market_value": 16917.77,
-    "price_source": "Yahoo Finance DDOG official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/DDOG/history/)",
-    "weight": 0.089532
+    "price_source": "Yahoo Finance DDOG official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/DDOG/history/)",
+    "weight": 0.089471
   },
   {
     "ticker": "GOOGL",
@@ -46,8 +46,8 @@
     "avg_cost": 340.275,
     "last_price": 271.9800109863281,
     "market_value": 13055.04,
-    "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/GOOGL/history/)",
-    "weight": 0.06909
+    "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/GOOGL/history/)",
+    "weight": 0.069043
   },
   {
     "ticker": "ISRG",
@@ -56,8 +56,8 @@
     "avg_cost": 428.515075,
     "last_price": 395.6400146484375,
     "market_value": 26507.88,
-    "price_source": "Yahoo Finance ISRG official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/ISRG/history/)",
-    "weight": 0.140285
+    "price_source": "Yahoo Finance ISRG official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/ISRG/history/)",
+    "weight": 0.14019
   },
   {
     "ticker": "NOW",
@@ -66,8 +66,8 @@
     "avg_cost": 149.54,
     "last_price": 79.94999694824219,
     "market_value": 10793.25,
-    "price_source": "Yahoo Finance NOW official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/NOW/history/)",
-    "weight": 0.05712
+    "price_source": "Yahoo Finance NOW official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/NOW/history/)",
+    "weight": 0.057081
   },
   {
     "ticker": "TSM",
@@ -76,7 +76,7 @@
     "avg_cost": 404.945469,
     "last_price": 324.260009765625,
     "market_value": 41505.28,
-    "price_source": "Yahoo Finance TSM official close (daily Close, session 2026-12-10) @ 2026-12-10 close 16:00 ET (https://finance.yahoo.com/quote/TSM/history/)",
-    "weight": 0.219654
+    "price_source": "Yahoo Finance TSM official close (daily Close, session 2026-12-10) @ 2026-12-10 close (https://finance.yahoo.com/quote/TSM/history/)",
+    "weight": 0.219505
   }
 ]
