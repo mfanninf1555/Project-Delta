@@ -41,5 +41,7 @@ SUMMARY {
   },
   "sp500tr": 15702.740234375,
   "decisions": [],
-  "prices_json_tickers": 93
+  "prices_json_tickers": 93,
+  "log": "/home/box/project-delta/repo/runs/2026-12-14_1630.log",
+  "commit": "a45f0926f1f49943e30be037021dcf5b97fdc8b8"
 }
