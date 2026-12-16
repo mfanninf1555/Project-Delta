@@ -1,0 +1,45 @@
+[2026-12-16T21:43:15Z] host check OK: grok-bot-vm-429005534, machine-id be992e2c..., repo /home/box/project-delta/repo
+[2026-12-16T21:43:16Z] safeguards OK: location/identity, 243 ledger lines + protected files valid, protected paths match last Overseer commit 16fa21b
+[2026-12-16T21:43:17Z] pre-run integrity OK: ledger lines=243, team files match replay
+[2026-12-16T21:43:47Z] corporate actions booked: 0
+[2026-12-16T21:43:56Z] reconcile: sum(team values)=911,617.41 + unallocated=0.00 vs master=911,617.41 diff=0.0
+[2026-12-16T21:43:56Z] approved=0 rejected=0 deferred=0 new_lines=0
+
+SUMMARY {
+  "run_id": "2026-12-16_1630",
+  "slot": "1630",
+  "dry_run": false,
+  "now_et": "2026-12-16T16:43:15.092397-05:00",
+  "hostname": "grok-bot-vm-429005534",
+  "early_close": false,
+  "reconciliation": {
+    "team_sum": 911617.41,
+    "unallocated_cash": 0.0,
+    "master_total": 911617.41,
+    "diff": 0.0,
+    "ok": true
+  },
+  "status": "ok",
+  "session_date": "2026-12-16",
+  "approved": 0,
+  "rejected": 0,
+  "deferred": 0,
+  "corporate_actions": 0,
+  "new_ledger_lines": 0,
+  "total_value": 911617.41,
+  "team_values": {
+    "team1": 192363.29,
+    "team2": 257199.97,
+    "team3": 230322.96,
+    "team4": 231731.19
+  },
+  "team_cash": {
+    "team1": 9086.39,
+    "team2": 15845.25,
+    "team3": 9935.52,
+    "team4": 75785.22
+  },
+  "sp500tr": 15682.0400390625,
+  "decisions": [],
+  "prices_json_tickers": 93
+}
