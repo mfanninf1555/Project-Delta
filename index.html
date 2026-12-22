@@ -89,6 +89,74 @@
     table.stack tfoot tr:first-child td{border-top:0}
     table.stack .asof{display:inline;margin-left:4px}
   }
+
+  /* ---------- Research tab (Amendment 10) ---------- */
+  .pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .pill{border-radius:999px;padding:4px 12px;font-size:13px;background:var(--panel2)}
+  .pill[aria-selected="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+  .pill .cnt{color:var(--muted);font-weight:400;margin-left:4px}
+  .rs-layout{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:14px;align-items:start}
+  .rs-list{display:flex;flex-direction:column;gap:8px;max-height:80vh;overflow-y:auto;padding-right:2px}
+  .rs-item{display:block;text-align:left;width:100%;padding:8px 10px;background:var(--panel2);border:1px solid var(--border);border-radius:8px;color:var(--text)}
+  .rs-item[aria-current="true"]{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+  .rs-item .t{font-weight:600;overflow-wrap:anywhere}
+  .rs-item .m{font-size:12px;color:var(--muted);margin-top:2px}
+  .rs-item .s{font-size:12px;margin-top:4px;color:var(--text);opacity:.85;overflow-wrap:anywhere}
+  .rs-item .q{font-size:12px;margin-top:4px;font-variant-numeric:tabular-nums}
+  .rs-viewer{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:14px;min-width:0;min-height:200px}
+  .rs-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:flex-start;border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:10px}
+  .rs-head h2{margin:0;overflow-wrap:anywhere}
+  .rs-actions{display:flex;gap:6px;flex-wrap:wrap}
+  .rs-actions button,.rs-actions a.btn{font-size:12px;padding:4px 10px;border:1px solid var(--border);border-radius:6px;background:var(--panel2);color:var(--text);text-decoration:none}
+  .rs-back{display:none}
+  .rbadge{display:inline-block;font-size:11px;padding:0 6px;border-radius:10px;border:1px solid var(--border);margin:0 4px 0 0;vertical-align:1px;font-weight:400;color:var(--muted);white-space:nowrap}
+  .rbadge.kind-dcf{color:var(--accent);border-color:var(--accent)}
+  .rbadge.tk{color:var(--text);font-weight:600}
+  .rbadge.below{color:var(--pos);border-color:var(--pos)}
+  .rbadge.above{color:var(--warn);border-color:var(--warn)}
+  .rbadge.v-buy{color:var(--pos);border-color:var(--pos);font-weight:600}
+  .rbadge.v-watch{color:var(--warn);border-color:var(--warn);font-weight:600}
+  .rbadge.v-pass{color:var(--neg);border-color:var(--neg);font-weight:600}
+  .md{overflow-wrap:anywhere;line-height:1.55}
+  .md h1{font-size:1.35rem;margin:14px 0 8px} .md h2{font-size:1.15rem;margin:14px 0 8px} .md h3{font-size:1.02rem;margin:12px 0 6px}
+  .md h4,.md h5,.md h6{font-size:.95rem;margin:10px 0 6px}
+  .md > :first-child{margin-top:0}
+  .md p{margin:6px 0}
+  .md ul,.md ol{margin:6px 0;padding-left:24px}
+  .md li{margin:2px 0}
+  .md code{background:var(--panel2);border:1px solid var(--border);border-radius:4px;padding:0 4px;font-size:.9em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .md pre{background:var(--panel2);border:1px solid var(--border);border-radius:6px;padding:8px 10px;overflow-x:auto}
+  .md pre code{border:0;padding:0;background:none}
+  .md blockquote{margin:8px 0;padding:2px 12px;border-left:3px solid var(--border);color:var(--muted)}
+  .md hr{border:0;border-top:1px solid var(--border);margin:14px 0}
+  .md table{width:auto;max-width:100%;margin:6px 0}
+  .md th,.md td{text-align:left;white-space:normal;vertical-align:top;min-width:60px}
+  .md a{word-break:break-all}
+  .dcf h3{font-size:1rem;margin:16px 0 6px}
+  .dcf .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}
+  .dcf .kv{width:auto;max-width:100%}
+  .dcf .kv td:first-child{color:var(--muted);text-align:left}
+  .dcf .kv td{text-align:left;white-space:normal}
+  .dcf table.cmp{width:auto;min-width:100%}
+  .dcf table.cmp th,.dcf table.cmp td{padding:5px 8px}
+  .dcf tr.sel td{background:rgba(88,166,255,.10)}
+  .dcf button.co{padding:1px 8px;font-weight:600;font-size:12px}
+  .dcf .co-detail{border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin-top:12px;background:var(--panel2)}
+  .dcf .co-detail h3{margin-top:0}
+  .dcf details{margin-top:8px}
+  .dcf details summary{cursor:pointer;color:var(--accent)}
+  .jt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;overflow-wrap:anywhere}
+  .jt details{margin-left:14px}
+  .jt details summary{cursor:pointer}
+  .jt .k{color:var(--accent)} .jt .s{color:var(--pos)} .jt .n{color:var(--warn)}
+  pre.raw{background:var(--panel2);border:1px solid var(--border);border-radius:6px;padding:8px 10px;overflow:auto;max-height:70vh;font-size:12px;white-space:pre}
+  @media (max-width:860px){
+    .rs-layout{grid-template-columns:minmax(0,1fr)}
+    .rs-list{max-height:none}
+    .rs-layout.has-doc .rs-listpane{display:none}
+    .rs-layout:not(.has-doc) .rs-viewer{display:none}
+    .rs-back{display:inline-block}
+  }
 </style>
 </head>
 <body>
@@ -113,6 +181,7 @@
     <a href="#overview" role="tab" id="tabbtn-overview" aria-selected="true">Overview</a>
     <a href="#realized" role="tab" id="tabbtn-realized" aria-selected="false">Realized Positions</a>
     <a href="#dividends" role="tab" id="tabbtn-dividends" aria-selected="false">Dividends</a>
+    <a href="#research" role="tab" id="tabbtn-research" aria-selected="false">Research</a>
   </nav>
 
   <div id="tab-overview" role="tabpanel">
@@ -158,10 +227,26 @@
     </section>
   </div>
 
+  <div id="tab-research" role="tabpanel" hidden>
+    <section class="panel">
+      <h2>Team Research</h2>
+      <div class="muted small" id="researchMeta" style="margin-bottom:8px">Research memos and models published by Teams 1&ndash;5 (Amendment 10, display-only). Read from research/index.json.</div>
+      <div class="pills" id="researchPills" role="tablist" aria-label="Teams"></div>
+      <div class="tab-controls">
+        <label>Search <input type="search" id="researchQ" placeholder="ticker, title, keyword" size="22" autocomplete="off" style="background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:5px 8px;font:inherit"></label>
+        <span class="muted small" id="researchCount"></span>
+      </div>
+      <div class="rs-layout" id="researchLayout">
+        <div class="rs-listpane"><div class="rs-list" id="researchList"></div></div>
+        <div class="rs-viewer" id="researchViewer"></div>
+      </div>
+    </section>
+  </div>
+
   <footer>
     <div id="priceStatus">Live prices: not yet fetched.</div>
     <div id="committedStatus"></div>
-    <div>Data comes from the JSON files committed to this repository (snapshot_latest.json, performance.json, prices.json, teams/team1&ndash;5, ledger.jsonl). Live quotes are best-effort and display-only: your browser asks Yahoo Finance directly or through a public CORS proxy, and a live quote older than the staleness limit is dropped. Live values never feed the ledger. Price order: live (fresh) &rarr; committed (newest of holdings last_price / prices.json) &rarr; cost basis (flagged).</div>
+    <div>Data comes from the JSON files committed to this repository (snapshot_latest.json, performance.json, prices.json, teams/team1&ndash;5, ledger.jsonl, research/index.json and the published research files). Live quotes are best-effort and display-only: your browser asks Yahoo Finance directly or through a public CORS proxy, and a live quote older than the staleness limit is dropped. Live values never feed the ledger. Price order: live (fresh) &rarr; committed (newest of holdings last_price / prices.json) &rarr; cost basis (flagged).</div>
     <div>Note: GitHub Pages caches files for up to 10 minutes (max-age=600), so a new commit can take up to ~10 minutes to appear here.</div>
   </footer>
 </div>
@@ -947,8 +1032,584 @@
   }
   function renderLedgerTabs(){ renderRealized(); renderDividends(); }
 
-  // ---------- tabs (hash-linkable: #overview, #realized, #dividends) ----------
-  var TABS = ["overview","realized","dividends"];
+  // ---------- Research tab (Amendment 10, display-only) ----------
+  // Manifest: research/index.json {updated_at, teams:{team1..team5:[items]}}. Documents are loaded on demand and cached until the next Refresh.
+  var research = { index:null, status:null, cache:{}, texts:{}, token:0 };
+  var rv = { team:"", q:"", doc:"", co:"" };
+  function safeResearchPath(p){
+    p = String(p || "");
+    return /^research\/team[1-5]\/[^\/\\]+\.(md|json)$/i.test(p) && p.indexOf("..") < 0 ? p : null;
+  }
+  function researchItems(){
+    var out = [];
+    if (!research.index || !research.index.teams || typeof research.index.teams !== "object") return out;
+    TEAMS.forEach(function(t){
+      var arr = research.index.teams[t];
+      if (!Array.isArray(arr)) return;
+      arr.forEach(function(it){
+        if (!it || typeof it !== "object") return;
+        var path = safeResearchPath(it.path) || safeResearchPath("research/" + t + "/" + (it.filename || ""));
+        if (!path) return;
+        var fmt = String(it.format || (/\.json$/i.test(path) ? "json" : "md")).toLowerCase();
+        out.push({ id:String(it.id || (t + "/" + path.split("/").pop())), team:t, path:path, filename:path.split("/").pop(), format:fmt,
+          kind:String(it.kind || "memo"), title:String(it.title || it.filename || path.split("/").pop()), ticker:it.ticker ? String(it.ticker).toUpperCase() : "",
+          date:it.date ? String(it.date) : "", author:it.author ? String(it.author) : "", summary:it.summary ? String(it.summary) : "",
+          updated_at:it.updated_at || null, dcf:(it.dcf && typeof it.dcf === "object") ? it.dcf : null });
+      });
+    });
+    return out;
+  }
+  function findResearchItem(id){
+    var items = researchItems(), i;
+    for (i=0;i<items.length;i++) if (items[i].id === id) return items[i];
+    for (i=0;i<items.length;i++) if (items[i].path === id || items[i].filename === id) return items[i];
+    return null;
+  }
+  function loadResearchDoc(item){
+    var key = item.path;
+    if (research.cache[key]) return research.cache[key];
+    var p = fetchWithTimeout(siteUrl(item.path), FETCH_TIMEOUT).then(function(r){
+      if (r.status === 404) return {ok:false, msg:"file not found (HTTP 404)"};
+      if (!r.ok) return {ok:false, msg:"HTTP " + r.status};
+      return r.text().then(function(txt){
+        if (item.format === "json"){
+          try { return {ok:true, json:JSON.parse(txt), text:txt}; }
+          catch(e){ return {ok:false, msg:"invalid JSON (" + (e && e.message || e) + ")"}; }
+        }
+        return {ok:true, text:txt};
+      });
+    }).catch(function(e){ return {ok:false, msg:"fetch failed (" + (e && e.name === "AbortError" ? "timeout" : (e && e.message || e)) + ")"}; });
+    research.cache[key] = p;
+    p.then(function(res){ if (!res.ok) delete research.cache[key]; });   // allow retry on failure
+    return p;
+  }
+
+  // ----- safe Markdown renderer: every piece of source text is HTML-escaped before any markup is added -----
+  function mdSafeUrl(u){
+    u = String(u || "").trim();
+    return /^https?:\/\/[^\s"'<>]+$/i.test(u) ? u : null;
+  }
+  function mdInline(s){
+    var codes = [];
+    s = esc(s).replace(/\u0000/g, "");
+    s = s.replace(/(`+)([\s\S]*?)\1/g, function(m, t, c){ codes.push("<code>" + c.trim() + "</code>"); return "\u0000" + (codes.length-1) + "\u0000"; });
+    s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^)]*&quot;)?\)/g, function(m, alt, url){ var u = mdSafeUrl(url); return u ? '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + (alt || u) + "</a>" : alt; });
+    s = s.replace(/\[([^\]]+)\]\(\s*(?:&lt;)?((?:[^\s()]|\([^\s()]*\))*?)(?:&gt;)?(?:\s+&quot;[^)]*&quot;)?\s*\)/g, function(m, text, url){
+      var u = mdSafeUrl(url);
+      return u ? '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + text + "</a>" : text;   // unsafe scheme: keep the link text only
+    });
+    s = s.replace(/(^|[\s(>])(https?:\/\/[^\s<]*[^\s<.,;:)\]!?])/g, function(m, pre, url){
+      var u = mdSafeUrl(url); return u ? pre + '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + url + "</a>" : m;
+    });
+    s = s.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>").replace(/__([^_]+?)__/g, "<strong>$1</strong>");
+    s = s.replace(/(^|[^*\w])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>").replace(/(^|[^_\w])_([^_\n]+?)_(?![\w_])/g, "$1<em>$2</em>");
+    s = s.replace(/~~([^~]+?)~~/g, "<del>$1</del>");
+    s = s.replace(/\u0000(\d+)\u0000/g, function(m, i){ return codes[+i]; });
+    return s;
+  }
+  function mdSplitRow(line){
+    line = line.trim().replace(/^\|/, "").replace(/\|$/, "");
+    var cells = [], cur = "", inCode = false;
+    for (var i=0;i<line.length;i++){
+      var c = line[i];
+      if (c === "\\" && line[i+1] === "|"){ cur += "|"; i++; continue; }
+      if (c === "`") inCode = !inCode;
+      if (c === "|" && !inCode){ cells.push(cur.trim()); cur = ""; } else cur += c;
+    }
+    cells.push(cur.trim());
+    return cells;
+  }
+  function mdIsTableSep(line){ return /^\s*\|?\s*:?-{1,}:?\s*(\|\s*:?-{1,}:?\s*)*\|?\s*$/.test(line) && line.indexOf("-") >= 0; }
+  function renderMarkdown(src){
+    var lines = String(src || "").replace(/\r\n?/g, "\n").split("\n"), out = [], i = 0;
+    function isBlockStart(l, next){
+      return /^\s*$/.test(l) || /^ {0,3}(#{1,6})\s/.test(l) || /^ {0,3}(`{3,}|~{3,})/.test(l) || /^ {0,3}([-*_])\s*(\1\s*){2,}$/.test(l) ||
+        /^ {0,3}>/.test(l) || /^\s*([-*+]|\d{1,9}[.)])\s+/.test(l) || (l.indexOf("|") >= 0 && next != null && mdIsTableSep(next));
+    }
+    while (i < lines.length){
+      var l = lines[i], m;
+      if (/^\s*$/.test(l)){ i++; continue; }
+      if ((m = /^ {0,3}(`{3,}|~{3,})/.exec(l))){
+        var fence = m[1][0], buf = []; i++;
+        while (i < lines.length && !new RegExp("^ {0,3}" + fence + "{3,}\\s*$").test(lines[i])){ buf.push(lines[i]); i++; }
+        i++;
+        out.push("<pre><code>" + esc(buf.join("\n")) + "</code></pre>");
+        continue;
+      }
+      if ((m = /^ {0,3}(#{1,6})\s+(.*?)\s*#*\s*$/.exec(l))){ var h = m[1].length; out.push("<h" + h + ">" + mdInline(m[2]) + "</h" + h + ">"); i++; continue; }
+      if (/^ {0,3}([-*_])\s*(\1\s*){2,}$/.test(l)){ out.push("<hr>"); i++; continue; }
+      if (/^ {0,3}>/.test(l)){
+        var q = [];
+        while (i < lines.length && (/^ {0,3}>/.test(lines[i]) || (q.length && !/^\s*$/.test(lines[i]) && !isBlockStart(lines[i], lines[i+1])))){ q.push(lines[i].replace(/^ {0,3}>\s?/, "")); i++; }
+        out.push("<blockquote>" + renderMarkdown(q.join("\n")) + "</blockquote>");
+        continue;
+      }
+      if (l.indexOf("|") >= 0 && i + 1 < lines.length && mdIsTableSep(lines[i+1])){
+        var head = mdSplitRow(l), aligns = mdSplitRow(lines[i+1]).map(function(c){ c = c.trim(); return /^:-+:$/.test(c) ? "center" : /-+:$/.test(c) ? "right" : "left"; });
+        i += 2;
+        var rows = [];
+        while (i < lines.length && !/^\s*$/.test(lines[i]) && lines[i].indexOf("|") >= 0){ rows.push(mdSplitRow(lines[i])); i++; }
+        var t = '<div class="scroll"><table><thead><tr>' + head.map(function(c, k){ return '<th style="text-align:' + (aligns[k] || "left") + '">' + mdInline(c) + "</th>"; }).join("") + "</tr></thead><tbody>";
+        rows.forEach(function(r){ t += "<tr>" + head.map(function(_, k){ return '<td style="text-align:' + (aligns[k] || "left") + '">' + mdInline(r[k] == null ? "" : r[k]) + "</td>"; }).join("") + "</tr>"; });
+        out.push(t + "</tbody></table></div>");
+        continue;
+      }
+      if (/^(\s*)([-*+]|\d{1,9}[.)])\s+(.*)$/.test(l)){
+        var res = mdList(lines, i); out.push(res.html); i = res.next; continue;
+      }
+      var para = [l]; i++;
+      while (i < lines.length && !isBlockStart(lines[i], lines[i+1])){ para.push(lines[i]); i++; }
+      out.push("<p>" + para.map(function(x){ return mdInline(x.trim()); }).join("<br>") + "</p>");
+    }
+    return '<div class="md">' + out.join("\n") + "</div>";
+  }
+  // Lists; items indented 2+ spaces beyond the list marker become nested content.
+  function mdList(lines, start){
+    var first = /^(\s*)([-*+]|\d{1,9}[.)])\s+/.exec(lines[start]);
+    var baseIndent = first[1].length, ordered = /\d/.test(first[2]);
+    var items = [], i = start, cur = null;
+    var itemRe = /^(\s*)([-*+]|\d{1,9}[.)])\s+(.*)$/;
+    while (i < lines.length){
+      var l = lines[i];
+      if (/^\s*$/.test(l)){
+        var j = i + 1; while (j < lines.length && /^\s*$/.test(lines[j])) j++;
+        if (j < lines.length && itemRe.test(lines[j]) && lines[j].search(/\S/) >= baseIndent && lines[j].search(/\S/) <= baseIndent + 1){ i = j; continue; }
+        if (j < lines.length && cur && lines[j].search(/\S/) >= baseIndent + 2){ cur.sub.push(""); i = j; continue; }
+        break;
+      }
+      var m = itemRe.exec(l), ind = l.search(/\S/);
+      if (m && ind < baseIndent) break;
+      if (m && ind <= baseIndent + 1){
+        if (/\d/.test(m[2]) !== ordered && ind === baseIndent) break;
+        if (cur) items.push(cur);
+        cur = { text:[m[3]], sub:[] };
+        i++; continue;
+      }
+      if (!m && ind <= baseIndent) break;
+      if (!cur) break;
+      if (ind <= baseIndent + 1){ cur.text.push(l.trim()); i++; continue; }   // lazy continuation
+      cur.sub.push(l.replace(new RegExp("^ {0," + (baseIndent + 2) + "}"), ""));
+      i++;
+    }
+    if (cur) items.push(cur);
+    var tag = ordered ? "ol" : "ul";
+    var startN = ordered ? parseInt(first[2], 10) : 1;
+    var html = "<" + tag + (ordered && startN !== 1 ? ' start="' + startN + '"' : "") + ">";
+    items.forEach(function(it){
+      var body = "<p style=\"margin:0\">" + it.text.map(mdInline).join("<br>") + "</p>";
+      if (it.sub.length){
+        var subHtml = renderMarkdown(it.sub.join("\n")).replace(/^<div class="md">/, "").replace(/<\/div>$/, "");
+        body = "<p style=\"margin:0\">" + mdInline(it.text[0]) + "</p>" + subHtml;
+      }
+      html += "<li>" + body + "</li>";
+    });
+    return { html: html + "</" + tag + ">", next: i };
+  }
+
+  // ----- formatting helpers for research JSON -----
+  function isObj(v){ return !!v && typeof v === "object" && !Array.isArray(v); }
+  function rNum(v, dp){ var n = num(v); if (n === null) return DASH; dp = dp == null ? 2 : dp; return n.toLocaleString("en-US", {minimumFractionDigits:dp, maximumFractionDigits:dp}); }
+  function rFrac(v){ var n = num(v); if (n === null) return DASH; if (Math.abs(n*100) < 0.05) n = 0; return (n > 0 ? "+" : "") + (n*100).toFixed(1) + "%"; }   // fraction -> signed %
+  function rFracU(v){ var n = num(v); return n === null ? DASH : (n*100).toFixed(2).replace(/\.?0+$/, "") + "%"; }                                       // fraction -> unsigned %
+  function rPctU(v){ var n = num(v); return n === null ? (typeof v === "string" && v ? esc(v) : DASH) : rNum(n, 2).replace(/\.?0+$/, "") + "%"; }          // percent units
+  function rPctS(v){ var n = num(v); if (n === null) return DASH; if (Math.abs(n) < 0.05) n = 0; return (n > 0 ? "+" : "") + n.toFixed(1) + "%"; }           // percent units, signed
+  function rcls(v, scale){ var n = num(v); if (n === null) return ""; n = n * (scale || 1); return Math.abs(n) < 0.05 ? "" : (n > 0 ? "pos" : "neg"); }
+  function humanKey(k){
+    if (/^(shares_outstanding|econ_shares)_m$/.test(String(k))) return "Shares (m)"; return String(k).replace(/_m$/, " ($m)").replace(/_bn$/, " ($bn)").replace(/_pct$/, " (%)").replace(/_/g, " ").replace(/\b\w/g, function(c){ return c.toUpperCase(); }).replace(/\bWma\b/g, "WMA").replace(/\bFcff\b/gi, "FCFF").replace(/\bWacc\b/gi, "WACC").replace(/\bPct\b/g, "%").replace(/\(\$(M|Bn|m|bn)\)/g, function(_, u){ return "($" + u.toLowerCase() + ")"; }); }
+  function screenBadge(status, price, wma){
+    var s = status ? String(status) : "";
+    var below = s ? /AT_OR_BELOW/i.test(s) : (num(price) !== null && num(wma) !== null ? num(price) <= num(wma) : null);
+    if (below === null && !s) return "";
+    var label;
+    if (/AT_OR_BELOW/i.test(s)) label = "At or below 200WMA";
+    else if (/WATCH/i.test(s)) label = "Watch: 0-5% above 200WMA";
+    else if (/ABOVE/i.test(s)) label = "Above 200WMA";
+    else if (s) label = s.replace(/_/g, " ");
+    else label = below ? "At or below 200WMA" : "Above 200WMA";
+    return '<span class="rbadge ' + (below ? "below" : "above") + '">' + esc(label) + "</span>";
+  }
+  function verdictBadge(v){
+    if (v == null || v === "") return DASH;
+    var s = String(v), c = /^buy/i.test(s) ? "v-buy" : /^watch/i.test(s) ? "v-watch" : /^(pass|sell|avoid)/i.test(s) ? "v-pass" : "";
+    return '<span class="rbadge ' + c + '">' + esc(s) + "</span>";
+  }
+  function kpi(label, value, sub, cls){ return '<div class="card"><div class="label">' + esc(label) + '</div><div class="value ' + (cls || "") + '">' + value + '</div>' + (sub ? '<div class="sub">' + sub + "</div>" : "") + "</div>"; }
+  function scalarHtml(v){
+    if (v == null) return '<span class="muted">null</span>';
+    if (typeof v === "number") return esc(v.toLocaleString("en-US", {maximumFractionDigits:6}));
+    if (typeof v === "boolean") return String(v);
+    if (typeof v === "string"){ var u = mdSafeUrl(v); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(v) + "</a>" : esc(v); }
+    return esc(JSON.stringify(v));
+  }
+  function compactValue(v){
+    if (Array.isArray(v)){
+      if (v.every(function(x){ return x == null || typeof x !== "object"; })) return "[" + v.map(scalarHtml).join(", ") + "]";
+      if (v.every(function(x){ return Array.isArray(x) && x.length === 2 && (x[0] == null || typeof x[0] !== "object") && (x[1] == null || typeof x[1] !== "object"); }))
+        return v.map(function(p){ return "yr " + scalarHtml(p[0]) + ": " + (typeof p[1] === "number" && Math.abs(p[1]) <= 1 && p[1] !== 0 ? rFracU(p[1]) : scalarHtml(p[1])); }).join("; ");
+      return '<div class="jt">' + jsonTree(v, 1) + "</div>";
+    }
+    if (v != null && typeof v === "object") return '<div class="jt">' + jsonTree(v, 1) + "</div>";
+    return scalarHtml(v);
+  }
+  function kvTable(obj, fmtMap, skip){
+    if (!isObj(obj)) return "";
+    var rows = "";
+    Object.keys(obj).forEach(function(k){
+      if (skip && skip.indexOf(k) >= 0) return;
+      var v = obj[k], f = fmtMap && fmtMap[k];
+      rows += "<tr><td>" + esc(humanKey(k)) + "</td><td>" + (f && (v == null || typeof v !== "object") ? f(v) : compactValue(v)) + "</td></tr>";
+    });
+    return rows ? '<table class="kv"><tbody>' + rows + "</tbody></table>" : '<div class="empty">None.</div>';
+  }
+  function objectsTable(arr){
+    if (!Array.isArray(arr) || !arr.length || !arr.every(isObj)) return "";
+    var keys = [];
+    arr.forEach(function(o){ Object.keys(o).forEach(function(k){ if (keys.indexOf(k) < 0) keys.push(k); }); });
+    var h = '<div class="scroll"><table><thead><tr>' + keys.map(function(k){ return "<th>" + esc(humanKey(k)) + "</th>"; }).join("") + "</tr></thead><tbody>";
+    arr.forEach(function(o){ h += "<tr>" + keys.map(function(k){ var v = o[k]; var pct = /_pct$/.test(k) && typeof v === "number"; return "<td>" + (v != null && typeof v === "object" ? compactValue(v) : (pct ? rPctU(v) : scalarHtml(v))) + "</td>"; }).join("") + "</tr>"; });
+    return h + "</tbody></table></div>";
+  }
+  // Generic JSON: collapsible key/value tree. Top two levels open.
+  function jsonTree(v, depth){
+    depth = depth || 0;
+    if (v == null || typeof v !== "object"){
+      if (typeof v === "string") return '<span class="s">"' + scalarHtml(v) + '"</span>';
+      return '<span class="n">' + scalarHtml(v) + "</span>";
+    }
+    var arr = Array.isArray(v), keys = arr ? v.map(function(_, i){ return i; }) : Object.keys(v);
+    if (!keys.length) return arr ? "[]" : "{}";
+    var label = arr ? "[" + keys.length + " item" + (keys.length === 1 ? "" : "s") + "]" : "{" + keys.length + "}";
+    var inner = keys.map(function(k){
+      return '<div><span class="k">' + (arr ? String(k) : esc(k)) + "</span>: " + jsonTree(v[k], depth + 1) + "</div>";
+    }).join("");
+    return '<details' + (depth < 2 ? " open" : "") + '><summary>' + label + "</summary>" + inner + "</details>";
+  }
+  function rawJsonHtml(v){ var s; try { s = JSON.stringify(v, null, 2); } catch(e){ s = String(v); } return '<pre class="raw">' + esc(s) + "</pre>"; }
+  function rawToggle(v){ return '<details class="rawwrap"><summary>Raw JSON</summary>' + rawJsonHtml(v) + "</details>"; }
+
+  // ----- DCF: recommended per-company schema (CONVENTIONS.md, Amendment 10) -----
+  function isSchemaDcf(j){ return isObj(j) && (isObj(j.market_data) || isObj(j.valuation) || isObj(j.decision) || Array.isArray(j.projections)) && (j.kind === "dcf" || !!j.ticker); }
+  function sensitivityHtml(s){
+    if (Array.isArray(s)) return objectsTable(s);
+    if (isObj(s)){
+      if (Array.isArray(s.rows) && s.rows.every(isObj)) return objectsTable(s.rows);
+      if (Array.isArray(s.table) && s.table.every(isObj)) return objectsTable(s.table);
+      return '<div class="jt">' + jsonTree(s, 1) + "</div>";
+    }
+    return "";
+  }
+  function money(v){ return num(v) !== null ? "$" + rNum(v) : scalarHtml(v); }
+  function renderSchemaDcf(j){
+    var md = isObj(j.market_data) ? j.market_data : {}, as = isObj(j.assumptions) ? j.assumptions : {}, va = isObj(j.valuation) ? j.valuation : {}, de = isObj(j.decision) ? j.decision : {};
+    var price = num(md.current_price), wma = num(md.wma200), iv = num(va.intrinsic_value_per_share);
+    var below = typeof md.below_200wma === "boolean" ? md.below_200wma : (price !== null && wma !== null ? price <= wma : null);
+    var mos = num(va.margin_of_safety_pct);
+    if (mos === null && iv !== null && price !== null && iv !== 0) mos = (1 - price / iv) * 100;
+    var h = '<div class="dcf">';
+    h += '<div class="muted small">' + [j.company ? esc(j.company) : "", j.industry ? esc(j.industry) : "", j.date ? "as of " + fmtDate(j.date) : "", j.author ? "by " + esc(j.author) : ""].filter(Boolean).join(" &middot; ") + "</div>";
+    if (j.summary) h += "<p>" + mdInline(String(j.summary)) + "</p>";
+    h += '<div class="kpis">';
+    h += kpi("Current price", price !== null ? "$" + rNum(price) : DASH, wma !== null && price !== null && wma ? "vs 200WMA " + rFrac(price / wma - 1) : "");
+    h += kpi("200-week MA", wma !== null ? "$" + rNum(wma) : DASH, below === null ? "" : '<span class="rbadge ' + (below ? "below" : "above") + '">' + (below ? "At or below 200WMA" : "Above 200WMA") + "</span>");
+    h += kpi("Intrinsic value / share", iv !== null ? "$" + rNum(iv) : DASH, iv !== null && price ? "upside " + rFrac(iv / price - 1) : "");
+    h += kpi("Margin of safety", mos !== null ? rPctS(mos) : DASH, "1 &minus; price / intrinsic value", rcls(mos));
+    h += kpi("Verdict", verdictBadge(de.verdict), num(de.target_weight_pct) !== null ? "target weight " + rPctU(de.target_weight_pct) : "");
+    h += "</div>";
+    h += "<h3>Market data</h3>" + kvTable(md, { current_price:money, wma200:money,
+      below_200wma:function(v){ return v === true ? "Yes" : v === false ? "No" : scalarHtml(v); }, market_cap_m:function(v){ return num(v) !== null ? "$" + rNum(v, 1) + "m" : scalarHtml(v); }, net_debt_m:function(v){ return num(v) !== null ? "$" + rNum(v, 1) + "m" : scalarHtml(v); }, shares_outstanding_m:function(v){ return num(v) !== null ? rNum(v, 1) + "m" : scalarHtml(v); } });
+    if (Object.keys(as).length) h += "<h3>Assumptions</h3>" + kvTable(as, { discount_rate_pct:rPctU, terminal_growth_pct:rPctU });
+    if (Array.isArray(j.projections) && j.projections.length) h += "<h3>Projections</h3>" + objectsTable(j.projections) + '<div class="muted small">Money amounts in $ millions.</div>';
+    if (Object.keys(va).length) h += "<h3>Valuation</h3>" + kvTable(va, { intrinsic_value_per_share:money, margin_of_safety_pct:function(v){ return '<span class="' + rcls(v) + '">' + rPctS(v) + "</span>"; } });
+    if (j.sensitivity != null) { var sh = sensitivityHtml(j.sensitivity); if (sh) h += "<h3>Sensitivity</h3>" + sh; }
+    if (Object.keys(de).length){
+      h += '<h3>Decision</h3><table class="kv"><tbody><tr><td>Verdict</td><td>' + verdictBadge(de.verdict) + "</td></tr>" +
+        (de.target_weight_pct != null ? "<tr><td>Target weight</td><td>" + rPctU(de.target_weight_pct) + "</td></tr>" : "") +
+        (de.rationale ? "<tr><td>Rationale</td><td>" + mdInline(String(de.rationale)) + "</td></tr>" : "") + "</tbody></table>";
+      var rest0 = {}; Object.keys(de).forEach(function(k){ if (["verdict","target_weight_pct","rationale"].indexOf(k) < 0) rest0[k] = de[k]; });
+      if (Object.keys(rest0).length) h += kvTable(rest0);
+    }
+    if (Array.isArray(j.sources) && j.sources.length){
+      h += "<h3>Sources</h3><ul>" + j.sources.map(function(s){
+        if (isObj(s)){ var u0 = s.url || s.href; return "<li>" + (s.title ? esc(s.title) + (u0 ? " &mdash; " : "") : "") + (u0 ? (mdSafeUrl(u0) ? '<a href="' + esc(u0) + '" target="_blank" rel="noopener noreferrer">' + esc(u0) + "</a>" : esc(u0)) : (s.title ? "" : esc(JSON.stringify(s)))) + "</li>"; }
+        var str = String(s), u = mdSafeUrl(str);
+        return "<li>" + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(str) + "</a>" : mdInline(str)) + "</li>";
+      }).join("") + "</ul>";
+    }
+    var known = ["kind","ticker","company","industry","date","author","title","summary","market_data","assumptions","projections","valuation","sensitivity","decision","sources"];
+    var rest = {}; Object.keys(j).forEach(function(k){ if (known.indexOf(k) < 0) rest[k] = j[k]; });
+    if (Object.keys(rest).length) h += '<details><summary>Other fields</summary><div class="jt">' + jsonTree(rest, 1) + "</div></details>";
+    h += rawToggle(j);
+    return h + "</div>";
+  }
+
+  // ----- DCF: Team 5 batch result files (heterogeneous shapes) -----
+  function batchCompanies(j){
+    var list = [], asOf = null;
+    function scen(o, name){ return isObj(o.scenarios) && isObj(o.scenarios[name]) ? o.scenarios[name] : null; }
+    function mk(tk, o){
+      var price = num(o.price); if (price === null) price = num(o.close);
+      var base = scen(o, "Base"), be = scen(o, "Bear"), bu = scen(o, "Bull");
+      var fv = num(o.fair_value); if (fv === null && base) fv = num(base.fair_value);
+      var mos = num(o.margin_of_safety); if (mos === null && base) mos = num(base.margin_of_safety);
+      var ex = num(o.exp_20y_annualized); if (ex === null && base) ex = num(base.exp_20y_annualized);
+      var up = num(o.upside); if (up === null && base) up = num(base.upside);
+      var bear = num(o.bear_fv), bull = num(o.bull_fv);
+      if (bear === null && be) bear = num(be.fair_value);
+      if (bull === null && bu) bull = num(bu.fair_value);
+      var pct = num(o.pct_vs_200wma); if (pct === null && price !== null && num(o.wma200)) pct = price / num(o.wma200) - 1;
+      return { ticker:String(tk || o.ticker || ""), price:price, wma200:num(o.wma200), pct:pct, screen:o.screen_status || null, status:o.status || null,
+        method:o.method || o.industry_method || null, sector:o.sector || null, fv:fv, mos:mos, upside:up, exp:ex, bear:bear, bull:bull, raw:o };
+    }
+    if (Array.isArray(j)){
+      if (!j.length || !j.every(function(o){ return isObj(o) && typeof o.ticker === "string" && (num(o.fair_value) !== null || isObj(o.scenarios)); })) return null;
+      j.forEach(function(o){ list.push(mk(o.ticker, o)); });
+    } else if (isObj(j)){
+      if (isSchemaDcf(j)) return null;
+      var keys = Object.keys(j).filter(function(k){ return /^[A-Z][A-Z0-9.\-]{0,9}$/.test(k) && isObj(j[k]) && (isObj(j[k].scenarios) || num(j[k].fair_value) !== null); });
+      if (!keys.length) return null;
+      asOf = typeof j.as_of === "string" ? j.as_of : null;
+      keys.forEach(function(k){ list.push(mk(k, j[k])); });
+    } else return null;
+    return { list:list, asOf:asOf };
+  }
+  function renderBatchDcf(j, b){
+    var sel = rv.co ? rv.co.toUpperCase() : "";
+    var h = '<div class="dcf">';
+    h += '<div class="muted small">Batch DCF results: ' + b.list.length + " compan" + (b.list.length === 1 ? "y" : "ies") + (b.asOf ? " &middot; as of " + esc(b.asOf) : "") + '. Rates and margins in these files are stored as fractions and shown as %. Click a ticker for full details.</div>';
+    h += '<div class="scroll"><table class="cmp stack"><thead><tr><th>Ticker</th><th>Screen</th><th>Price</th><th>200WMA</th><th>vs 200WMA</th><th>Fair value (base)</th><th>MoS</th><th>Bear FV</th><th>Bull FV</th><th>Exp. 20y ann.</th><th>Method / sector</th></tr></thead><tbody>';
+    b.list.forEach(function(c){
+      h += '<tr' + (sel === c.ticker.toUpperCase() ? ' class="sel"' : "") + '><td class="tk" data-label=""><button type="button" class="co" data-co="' + esc(c.ticker) + '">' + esc(c.ticker) + "</button></td>" +
+        "<td data-label=\"Screen\">" + (screenBadge(c.screen, c.price, c.wma200) || DASH) + (c.status ? '<div class="muted small">' + esc(c.status) + "</div>" : "") + "</td>" +
+        "<td data-label=\"Price\">" + (c.price !== null ? "$" + rNum(c.price) : DASH) + "</td><td data-label=\"200WMA\">" + (c.wma200 !== null ? "$" + rNum(c.wma200) : DASH) + "</td>" +
+        '<td data-label="vs 200WMA" class="' + rcls(c.pct, 100) + '">' + rFrac(c.pct) + "</td>" +
+        "<td data-label=\"Fair value (base)\">" + (c.fv !== null ? "$" + rNum(c.fv) : DASH) + '</td><td data-label="MoS" class="' + rcls(c.mos, 100) + '">' + rFrac(c.mos) + "</td>" +
+        "<td data-label=\"Bear FV\">" + (c.bear !== null ? "$" + rNum(c.bear) : DASH) + "</td><td data-label=\"Bull FV\">" + (c.bull !== null ? "$" + rNum(c.bull) : DASH) + "</td>" +
+        "<td data-label=\"Exp. 20y ann.\">" + rFracU(c.exp) + '</td><td data-label="Method / sector" style="text-align:left;white-space:normal;min-width:160px">' + esc(c.method || c.sector || "") + (c.method && c.sector ? '<div class="muted small">' + esc(c.sector) + "</div>" : "") + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+    var c = null; b.list.forEach(function(x){ if (x.ticker.toUpperCase() === sel) c = x; });
+    if (sel && !c) h += '<div class="team-warn">No company "' + esc(sel) + '" in this file.</div>';
+    if (c) h += companyDetail(c);
+    h += rawToggle(j);
+    return h + "</div>";
+  }
+  var FRAC_KEYS = /^(wacc|ke|g\d?|gT|g1_5|g\d+_\d+_end|terminal_g|sbc|dilution|margin_of_safety|upside|exp_20y_annualized|growth_shift|pct_vs_200wma|haircut_debt|growth|ebit_margin)$/;
+  function fmtByKey(k, v){
+    if (v === undefined) return DASH;
+    if (v == null) return '<span class="muted">null</span>';
+    if (typeof v === "number"){
+      if (k === "sbc" && Math.abs(v) > 1) return esc(v.toLocaleString("en-US", {maximumFractionDigits:4}));
+      if (FRAC_KEYS.test(k)) return /margin_of_safety|upside|growth_shift|pct_vs_200wma/.test(k) ? '<span class="' + rcls(v, 100) + '">' + rFrac(v) + "</span>" : rFracU(v);
+      if (/^(price|close|wma200|fair_value|bear_fv|bull_fv)$/.test(k)) return "$" + rNum(v);
+      if (/^(fy|year|first_positive_fcff_fy|n_weekly)$/.test(k)) return String(v);
+      return esc(v.toLocaleString("en-US", {maximumFractionDigits:4}));
+    }
+    return compactValue(v);
+  }
+  function kvFmt(obj, skip){
+    if (!isObj(obj)) return "";
+    var rows = "";
+    Object.keys(obj).forEach(function(k){
+      if (skip && skip.indexOf(k) >= 0) return;
+      rows += "<tr><td>" + esc(humanKey(k)) + "</td><td>" + fmtByKey(k, obj[k]) + "</td></tr>";
+    });
+    return rows ? '<table class="kv"><tbody>' + rows + "</tbody></table>" : "";
+  }
+  function companyDetail(c){
+    var o = c.raw;
+    var h = '<div class="co-detail" id="coDetail"><h3>' + esc(c.ticker) + ' <button type="button" class="co" data-co="" style="font-weight:400">close</button></h3>';
+    h += '<div class="kpis">';
+    h += kpi("Price", c.price !== null ? "$" + rNum(c.price) : DASH, c.wma200 !== null ? "200WMA $" + rNum(c.wma200) : "");
+    h += kpi("vs 200WMA", rFrac(c.pct), screenBadge(c.screen, c.price, c.wma200), rcls(c.pct, 100));
+    h += kpi("Fair value (base)", c.fv !== null ? "$" + rNum(c.fv) : DASH, c.upside !== null ? "upside " + rFrac(c.upside) : "");
+    h += kpi("Margin of safety", rFrac(c.mos), "1 &minus; price / fair value", rcls(c.mos, 100));
+    h += kpi("Exp. 20y annualized", rFracU(c.exp), c.bear !== null || c.bull !== null ? "bear FV " + (c.bear !== null ? "$" + rNum(c.bear) : DASH) + " &middot; bull FV " + (c.bull !== null ? "$" + rNum(c.bull) : DASH) : "");
+    h += "</div>";
+    if (isObj(o.scenarios)){
+      var names = Object.keys(o.scenarios), skeys = [];
+      names.forEach(function(n){ if (isObj(o.scenarios[n])) Object.keys(o.scenarios[n]).forEach(function(k){ if (k !== "assumptions" && k !== "path" && skeys.indexOf(k) < 0) skeys.push(k); }); });
+      h += '<h3 style="margin-top:10px">Scenarios</h3><div class="scroll"><table><thead><tr><th>Scenario</th>' + skeys.map(function(k){ return "<th>" + esc(humanKey(k)) + "</th>"; }).join("") + "</tr></thead><tbody>";
+      names.forEach(function(n){ var s = o.scenarios[n] || {}; h += "<tr><td>" + esc(n) + "</td>" + skeys.map(function(k){ return "<td>" + (s[k] === undefined ? DASH : fmtByKey(k, s[k])) + "</td>"; }).join("") + "</tr>"; });
+      h += "</tbody></table></div>";
+      names.forEach(function(n){
+        var s = o.scenarios[n]; if (!isObj(s)) return;
+        var inner = "";
+        if (isObj(s.assumptions)) inner += '<div class="muted small" style="margin-top:6px">Assumptions</div>' + kvFmt(s.assumptions);
+        if (Array.isArray(s.path) && s.path.length){
+          var pk = []; s.path.forEach(function(p){ if (isObj(p)) Object.keys(p).forEach(function(k){ if (pk.indexOf(k) < 0) pk.push(k); }); });
+          inner += '<div class="muted small" style="margin-top:6px">Projection path (' + s.path.length + ' years)</div><div class="scroll"><table><thead><tr>' + pk.map(function(k){ return "<th>" + esc(humanKey(k)) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+            s.path.map(function(p){ return "<tr>" + pk.map(function(k){ return "<td>" + (isObj(p) ? fmtByKey(k, p[k]) : scalarHtml(p)) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
+        }
+        if (inner) h += "<details" + (n === "Base" ? " open" : "") + "><summary>" + esc(n) + " scenario: assumptions" + (Array.isArray(s.path) ? " and projection path" : "") + "</summary>" + inner + "</details>";
+      });
+    }
+    if (isObj(o.inputs)) h += "<h3>Model inputs</h3>" + kvFmt(o.inputs);
+    var skip = ["ticker", "scenarios", "inputs", "note"];
+    var rest = {}; Object.keys(o).forEach(function(k){ if (skip.indexOf(k) < 0) rest[k] = o[k]; });
+    if (Object.keys(rest).length) h += "<h3>Details</h3>" + kvFmt(rest);
+    if (o.note) h += "<h3>Note</h3><p>" + mdInline(String(o.note)) + "</p>";
+    return h + "</div>";
+  }
+
+  function renderJsonDoc(item, j){
+    if (item.kind === "dcf" || isSchemaDcf(j)){
+      if (isSchemaDcf(j)) return { html:renderSchemaDcf(j), view:"schema" };
+      var b = batchCompanies(j);
+      if (b) return { html:renderBatchDcf(j, b), view:"batch" };
+    }
+    var h = '<div class="dcf">';
+    if (isObj(j)){
+      var rows = "";
+      Object.keys(j).forEach(function(k){
+        var v = j[k];
+        if (v == null || typeof v !== "object") rows += "<tr><td>" + esc(humanKey(k)) + "</td><td>" + (typeof v === "string" && v.length > 300 ? esc(v) : scalarHtml(v)) + "</td></tr>";
+      });
+      if (rows) h += '<table class="kv"><tbody>' + rows + "</tbody></table>";
+      Object.keys(j).forEach(function(k){
+        var v = j[k];
+        if (Array.isArray(v) && v.length && v.every(isObj)) h += "<h3>" + esc(humanKey(k)) + " (" + v.length + ")</h3>" + objectsTable(v);
+        else if (Array.isArray(v) || isObj(v)) h += "<h3>" + esc(humanKey(k)) + '</h3><div class="jt">' + jsonTree(v, 1) + "</div>";
+      });
+    } else if (Array.isArray(j) && j.length && j.every(isObj)) h += objectsTable(j);
+    else h += '<div class="jt">' + jsonTree(j, 0) + "</div>";
+    h += rawToggle(j);
+    return { html:h + "</div>", view:"generic" };
+  }
+
+  // ----- Research tab rendering -----
+  function researchHash(){
+    var q = new URLSearchParams();
+    if (rv.team) q.set("team", rv.team);
+    if (rv.q.trim()) q.set("q", rv.q.trim());
+    if (rv.doc) q.set("doc", rv.doc);
+    if (rv.doc && rv.co) q.set("co", rv.co);
+    return "#research" + (q.toString() ? "?" + q.toString() : "");
+  }
+  function writeResearchHash(push){
+    var h = researchHash();
+    if (location.hash === h) return;
+    if (push && window.history && history.pushState) history.pushState(null, "", h);
+    else if (window.history && history.replaceState) history.replaceState(null, "", h);
+  }
+  function readResearchHash(){
+    var hp = hashParts();
+    if (hp.tab !== "research") return;
+    if (!hp.q.toString()){ writeResearchHash(false); return; }   // plain "#research": keep current state
+    var team = hp.q.get("team") || "";
+    rv.team = TEAMS.indexOf(team) >= 0 ? team : "";
+    rv.q = hp.q.get("q") || hp.q.get("ticker") || "";
+    rv.doc = hp.q.get("doc") || "";
+    rv.co = hp.q.get("co") || "";
+    var inp = document.getElementById("researchQ"); if (inp && inp.value !== rv.q) inp.value = rv.q;
+  }
+  function researchMatch(it, q){
+    if (!q || !q.trim()) return true;
+    q = q.trim().toLowerCase();
+    var hay = [it.ticker, it.title, it.summary, it.filename, it.kind, it.author, it.team, teamLabel(it.team)].join(" ").toLowerCase();
+    if (hay.indexOf(q) >= 0) return true;
+    var tx = research.texts[it.path];   // batch DCF files: also match tickers inside an already-loaded document
+    if (!tx) return false;
+    tx = tx.toLowerCase();
+    return tx.indexOf('"ticker": "' + q + '"') >= 0 || tx.indexOf('"ticker":"' + q + '"') >= 0 || new RegExp('"' + q.replace(/[^a-z0-9.\\-]/g, "") + '"\\s*:\\s*\\{').test(tx);
+  }
+  function kindBadge(it){ return '<span class="rbadge' + (it.kind === "dcf" ? " kind-dcf" : "") + '">' + esc(it.kind) + "</span>"; }
+  function dcfQuick(d){
+    if (!d) return "";
+    var p = [];
+    if (num(d.current_price) !== null) p.push("price $" + rNum(d.current_price));
+    if (num(d.intrinsic_value) !== null) p.push("IV $" + rNum(d.intrinsic_value));
+    if (num(d.margin_of_safety_pct) !== null) p.push('MoS <span class="' + rcls(d.margin_of_safety_pct) + '">' + rPctS(d.margin_of_safety_pct) + "</span>");
+    if (typeof d.below_200wma === "boolean") p.push('<span class="rbadge ' + (d.below_200wma ? "below" : "above") + '">' + (d.below_200wma ? "&le; 200WMA" : "&gt; 200WMA") + "</span>");
+    if (d.verdict) p.push(verdictBadge(d.verdict));
+    return p.length ? '<div class="q">' + p.join(" &middot; ") + "</div>" : "";
+  }
+  function renderResearch(){
+    var pills = document.getElementById("researchPills"), list = document.getElementById("researchList"), meta = document.getElementById("researchMeta"), cnt = document.getElementById("researchCount");
+    if (!pills) return;
+    var st = research.status, items = researchItems(), msg = "";
+    if (!st) msg = "Loading research index&hellip;";
+    else if (!research.index) msg = st.status === "missing" ? "No research has been published yet (research/index.json not found)." : "research/index.json unavailable: " + esc(st.msg) + ".";
+    else msg = "Research memos and models published by Teams 1&ndash;5 (Amendment 10, display-only). Index updated " + (research.index.updated_at ? fmtTime(research.index.updated_at) : DASH) + " &middot; " + items.length + " document" + (items.length === 1 ? "" : "s") + "." + (st.stale ? " &#9888; research/index.json " + esc(st.msg) + " &mdash; showing the last good load." : "");
+    meta.innerHTML = msg;
+    var ph = '<button type="button" class="pill" data-team="" aria-selected="' + (!rv.team) + '">All teams<span class="cnt">' + items.length + "</span></button>";
+    TEAMS.forEach(function(t){ var n = items.filter(function(it){ return it.team === t; }).length; ph += '<button type="button" class="pill" data-team="' + t + '" aria-selected="' + (rv.team === t) + '" title="' + esc(TEAM_NAMES[t]) + '">' + esc(teamLabel(t)) + '<span class="cnt">' + n + "</span></button>"; });
+    pills.innerHTML = ph;
+    var shown = items.filter(function(it){ return (!rv.team || it.team === rv.team) && researchMatch(it, rv.q); });
+    cnt.textContent = research.index ? ("Showing " + shown.length + " of " + items.length) : "";
+    if (!shown.length) list.innerHTML = '<div class="empty">' + (research.index ? (rv.team || rv.q.trim() ? "No documents match." : "No research published yet.") : "") + "</div>";
+    else list.innerHTML = shown.map(function(it){
+      return '<button type="button" class="rs-item" data-doc="' + esc(it.id) + '" aria-current="' + (rv.doc === it.id) + '"><div class="t">' + esc(it.title) + '</div><div class="m">' +
+        '<span class="rbadge">' + esc(teamLabel(it.team)) + "</span>" + (it.ticker ? '<span class="rbadge tk">' + esc(it.ticker) + "</span>" : "") + kindBadge(it) + '<span class="rbadge">' + esc(it.format) + "</span>" +
+        (it.date ? fmtDate(it.date) : "") + (it.author ? " &middot; " + esc(it.author) : "") + "</div>" +
+        (it.summary ? '<div class="s">' + mdInline(it.summary) + "</div>" : "") + dcfQuick(it.dcf) + "</button>";
+    }).join("");
+    document.getElementById("researchLayout").className = "rs-layout" + (rv.doc ? " has-doc" : "");
+    renderResearchViewer();
+  }
+  function renderResearchViewer(){
+    var v = document.getElementById("researchViewer");
+    if (!rv.doc){ v.innerHTML = '<div class="empty">Select a document to view it.</div>'; return; }
+    if (!research.status){ v.innerHTML = '<div class="empty">Loading&hellip;</div>'; return; }
+    var it = findResearchItem(rv.doc);
+    if (!it){ v.innerHTML = '<div class="rs-head"><h2>Document not found</h2><div class="rs-actions"><button type="button" data-back="1">&larr; Back to list</button></div></div><div class="empty">No research document with id "' + esc(rv.doc) + '" is listed in research/index.json.</div>'; return; }
+    var head = '<div class="rs-head"><div><h2>' + esc(it.title) + '</h2><div class="muted small" style="margin-top:4px"><span class="rbadge">' + esc(teamLabel(it.team)) + "</span>" + (it.ticker ? '<span class="rbadge tk">' + esc(it.ticker) + "</span>" : "") + kindBadge(it) +
+      (it.date ? fmtDate(it.date) : "") + (it.author ? " &middot; " + esc(it.author) : "") + ' &middot; <a href="' + esc(it.path) + '" target="_blank" rel="noopener noreferrer">' + esc(it.path) + "</a></div></div>" +
+      '<div class="rs-actions"><button type="button" data-back="1">&larr; Back to list</button></div></div>';
+    v.innerHTML = head + '<div id="researchDocBody"><div class="empty">Loading ' + esc(it.filename) + "&hellip;</div></div>";
+    var tok = ++research.token, co = rv.co;
+    loadResearchDoc(it).then(function(res){
+      if (tok !== research.token || rv.doc !== it.id) return;
+      var body = document.getElementById("researchDocBody"); if (!body) return;
+      if (!res.ok){ body.innerHTML = '<div class="team-warn">&#9888; Could not load ' + esc(it.path) + ": " + esc(res.msg) + ".</div>"; return; }
+      research.texts[it.path] = res.text;
+      try {
+        if (it.format === "json") body.innerHTML = renderJsonDoc(it, res.json).html;
+        else body.innerHTML = renderMarkdown(res.text);
+      } catch(e){
+        body.innerHTML = '<div class="team-warn">&#9888; Could not render this document (' + esc(e && e.message || e) + ').</div>' + (it.format === "json" ? rawJsonHtml(res.json) : '<pre class="raw">' + esc(res.text) + "</pre>");
+      }
+      // re-run list matching now that document text is available (ticker search inside batch files)
+      if (rv.q.trim()) refreshResearchList();
+    });
+  }
+  function refreshResearchList(){
+    var list = document.getElementById("researchList"), cnt = document.getElementById("researchCount"), items = researchItems();
+    var shown = items.filter(function(it){ return (!rv.team || it.team === rv.team) && researchMatch(it, rv.q); });
+    cnt.textContent = research.index ? ("Showing " + shown.length + " of " + items.length) : "";
+    list.innerHTML = shown.length ? shown.map(function(it){
+      return '<button type="button" class="rs-item" data-doc="' + esc(it.id) + '" aria-current="' + (rv.doc === it.id) + '"><div class="t">' + esc(it.title) + '</div><div class="m">' +
+        '<span class="rbadge">' + esc(teamLabel(it.team)) + "</span>" + (it.ticker ? '<span class="rbadge tk">' + esc(it.ticker) + "</span>" : "") + kindBadge(it) + '<span class="rbadge">' + esc(it.format) + "</span>" +
+        (it.date ? fmtDate(it.date) : "") + (it.author ? " &middot; " + esc(it.author) : "") + "</div>" +
+        (it.summary ? '<div class="s">' + mdInline(it.summary) + "</div>" : "") + dcfQuick(it.dcf) + "</button>";
+    }).join("") : '<div class="empty">No documents match.</div>';
+  }
+  function bindResearch(){
+    document.getElementById("researchPills").addEventListener("click", function(e){
+      var b = e.target.closest ? e.target.closest("button[data-team]") : null; if (!b) return;
+      rv.team = b.getAttribute("data-team");
+      if (rv.doc){ var it = findResearchItem(rv.doc); if (rv.team && it && it.team !== rv.team){ rv.doc = ""; rv.co = ""; } }
+      writeResearchHash(false); renderResearch();
+    });
+    document.getElementById("researchQ").addEventListener("input", function(e){ rv.q = e.target.value; writeResearchHash(false); renderResearch(); });
+    document.getElementById("researchList").addEventListener("click", function(e){
+      var b = e.target.closest ? e.target.closest("button[data-doc]") : null; if (!b) return;
+      rv.doc = b.getAttribute("data-doc"); rv.co = "";
+      writeResearchHash(true); renderResearch();
+    });
+    document.getElementById("researchViewer").addEventListener("click", function(e){
+      var t = e.target.closest ? e.target.closest("button") : null; if (!t) return;
+      if (t.hasAttribute("data-back")){ rv.doc = ""; rv.co = ""; writeResearchHash(true); renderResearch(); return; }
+      if (t.hasAttribute("data-co")){
+        var co = t.getAttribute("data-co");
+        rv.co = (co && co.toUpperCase() !== rv.co.toUpperCase()) ? co : "";
+        writeResearchHash(false); renderResearchViewer();
+        var d = document.getElementById("coDetail"); if (d && rv.co && d.scrollIntoView) d.scrollIntoView({block:"nearest"});
+      }
+    });
+  }
+
+  // ---------- tabs (hash-linkable: #overview, #realized, #dividends, #research) ----------
+  var TABS = ["overview","realized","dividends","research"];
   function hashParts(){ var h = (location.hash || "").replace(/^#/, ""), i = h.indexOf("?"); return { tab: i < 0 ? h : h.slice(0, i), q: new URLSearchParams(i < 0 ? "" : h.slice(i+1)) }; }
   function currentTab(){ var t = hashParts().tab; return TABS.indexOf(t) >= 0 ? t : "overview"; }
   var CTRL = { realized:{ team:"realizedTeam", ticker:"realizedTicker" }, dividends:{ team:"divTeam", ticker:"divTicker" } };
@@ -993,6 +1654,8 @@
     });
     var ledgerIdx = jobs.length;
     jobs.push(loadJSON("ledger.jsonl", parseJSONL));
+    var researchIdx = jobs.length;
+    jobs.push(loadJSON("research/index.json"));
     return Promise.all(jobs).then(function(res){
       function note(r, optional){
         if (r.ok) return;
@@ -1024,13 +1687,18 @@
       note(lg);
       state.ledger = lg.data || null;
       if (state.ledger && state.ledger.bad.length) state.warnings.push("ledger.jsonl: " + state.ledger.bad.length + " malformed line(s) skipped (line " + state.ledger.bad.slice(0, 10).join(", ") + (state.ledger.bad.length > 10 ? ", …" : "") + ").");
+      var rs = res[researchIdx];
+      research.status = rs;
+      research.index = (rs.data && typeof rs.data === "object") ? rs.data : null;
       state.lastLoad = Date.now();
       render();
+      renderResearch();
     });
   }
   var timer = null, busy = false;
   function fullRefresh(force){
     if (busy) return Promise.resolve();
+    research.cache = {}; research.texts = {};   // research documents are re-fetched on Refresh
     busy = true;
     var btn = document.getElementById("refreshBtn"); btn.disabled = true;
     return loadAll().then(function(){ return refreshPrices(!!force); })
@@ -1053,8 +1721,10 @@
   document.addEventListener("DOMContentLoaded", function(){
     document.getElementById("refreshBtn").addEventListener("click", function(){ fullRefresh(true); });
     document.getElementById("autoChk").addEventListener("change", schedule);
-    readHashFilters(); showTab();
-    window.addEventListener("hashchange", function(){ readHashFilters(); showTab(); renderLedgerTabs(); });
+    readHashFilters(); readResearchHash(); showTab();
+    bindResearch();
+    window.addEventListener("hashchange", function(){ readHashFilters(); readResearchHash(); showTab(); renderLedgerTabs(); if (currentTab() === "research") renderResearch(); });
+    window.addEventListener("popstate", function(){ readHashFilters(); readResearchHash(); showTab(); renderLedgerTabs(); if (currentTab() === "research") renderResearch(); });
     var R = { realized:renderRealized, dividends:renderDividends };
     ["realized","dividends"].forEach(function(tab){
       var v = view[tab], c = CTRL[tab];

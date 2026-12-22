@@ -21,6 +21,8 @@ The dashboard is read-only. It never writes to the repository, never trades, and
 | `teams/teamN/holdings.json` | see below |
 | `prices.json` (optional) | see below |
 | `ledger.jsonl` | Realized Positions and Dividends tabs only (see below) |
+| `research/index.json` (optional) | Research tab manifest (Amendment 10): `updated_at`, `teams.team1..team5[]` with `id`, `path`, `format`, `kind`, `title`, `ticker`, `date`, `author`, `summary`, optional `dcf` quick stats |
+| `research/teamN/*.md`, `research/teamN/*.json` | Research documents, loaded on demand when opened (see Research tab) |
 
 ### Performance periods
 
@@ -132,9 +134,9 @@ Yahoo sends no CORS headers, and public proxies are unreliable, so the dependabl
 - **Zeros:** any dollar amount with |x| < $0.005 is shown as `$0.00`, and any percentage that rounds to 0.00% is shown as `0.00%`: no sign and neutral colour (never `-$0.00` or a red/green zero).
 - **Fetched vs used quotes:** the price-status line says how many quotes were fetched and how many are actually in use, e.g. "99 of 99 quotes fetched …; 0 of 99 fetched quotes in use (99 not newer than the committed marks, so committed prices are shown)". After the close, quotes stamped at the 4:00 PM bar are not newer than the committed `prices.json` marks, so they are fetched but not used.
 
-## Tabs: Overview, Realized Positions, Dividends
+## Tabs: Overview, Realized Positions, Dividends, Research
 
-The page has three tabs. The URL hash selects the tab, so each tab can be linked: `#overview` (default; the dashboard described above, unchanged), `#realized` and `#dividends`. Warnings, errors and the footer are shown on every tab.
+The page has four tabs. The URL hash selects the tab, so each tab can be linked: `#overview` (default; the dashboard described above, unchanged), `#realized`, `#dividends` and `#research`. Warnings, errors and the footer are shown on every tab.
 
 The two ledger tabs read **only** `ledger.jsonl` (fetched with a relative URL, like the other files). It is parsed line by line: blank lines are skipped, and a line that is not valid JSON is skipped and counted, with a yellow warning naming the line numbers. A 404 or failed fetch is reported in the red box like any other file, and the tabs say "ledger.jsonl unavailable". The last good copy from the session is kept on a later failure. The dashboard never writes the ledger.
 
@@ -189,6 +191,20 @@ A total row sums the total cash (and reinvested cost) for the filtered rows.
 - a `BUY` line for the same team and ticker has one of the flags above set to `true` **and** `dividend_event_date` equal to the dividend's `event_date`.
 
 A `BUY` near the dividend in time or amount is **never** treated as a reinvestment.
+
+## Research tab (Amendment 10)
+
+The Research tab lists the memos and models that Teams 1–5 publish under `research/`. It reads `research/index.json`, which is optional: if the file is missing or fails, the tab says so and no red error is shown. A malformed or unsafe `path` is skipped; only `research/team1..5/<file>.md|.json` is loaded. Each document is fetched on demand the first time it is opened, cached for the session, and fetched again after **Refresh**.
+
+- **Team pills:** All teams and Team 1–5, each with its document count. A **Search** box matches ticker, title, summary, filename, kind, author and team, case-insensitively. For batch DCF files that have already been opened, it also matches tickers inside the file.
+- **Document list:** title, team, ticker badge (if any), kind badge (`dcf` highlighted), format, date, author, summary, and DCF quick stats when the index item has a `dcf` block (price, intrinsic value, margin of safety, 200WMA status, verdict).
+- **Layout:** list and viewer side by side on wide screens. On screens up to 860 px the list and the viewer swap, and the viewer has a **Back to list** button. Opening or closing a document adds a history entry, so the browser Back button works.
+- **Hash:** `#research?team=team5&q=intu&doc=team5/<file>&co=INTU`. `doc` is the index `id`, and `co` is the selected company inside a batch DCF file.
+- **Markdown (`.md`):** rendered by a small built-in renderer. All source text is HTML-escaped first, so raw HTML is shown as text. Supported: headings, paragraphs, bold, italic, strikethrough, inline code, fenced code blocks, bullet and numbered lists (including nested lists), tables with alignment, blockquotes, horizontal rules, and links. Only `http://` and `https://` links become clickable (opened in a new tab with `rel="noopener noreferrer"`); links with any other scheme keep their text only. Bare `http(s)` URLs are linked. Images are not embedded; the alt text is shown, linked if the URL is safe.
+- **Team 5 DCF, recommended per-company schema (`CONVENTIONS.md`):** KPI cards for current price, 200-week MA with an at-or-below/above badge, intrinsic value per share, margin of safety and verdict (BUY / WATCH / PASS, with target weight). Below them are sections for `market_data`, `assumptions`, the `projections` table, `valuation`, `sensitivity` (array of rows or object), `decision` and `sources` (safe links only), plus a **Raw JSON** toggle. Percent fields in this schema are in percent units.
+- **Team 5 batch DCF files:** `dcf_results_2026-12-22.json` (array of 14 flat results), `dcf_batch2_results_2026-12-22.json` (array of 9 results with `inputs` and Bear/Base/Bull `scenarios`) and `dcf_orcl_unh_results_2026-12-22.json` (object keyed by ticker, with scenarios, assumptions and 20-year paths). Each shows a comparison table: ticker, 200WMA screen badge, price, 200WMA, % vs 200WMA, base fair value, margin of safety, bear/bull fair value, expected 20-year annualized return, and method/sector. On narrow screens the table becomes stacked cards. Clicking a ticker opens details: KPI cards, a scenario table, per-scenario assumptions and projection paths, model inputs, other fields and notes. These files store rates and margins as fractions, and they are displayed as percentages.
+- **Other JSON** (for example `sp500_200wma_2026-12-22.json`): scalar fields as a key/value table, arrays of objects as tables, nested values as a collapsible tree, plus **Raw JSON**.
+- If a document fails to load, the viewer shows the error. If rendering throws, it falls back to the raw content.
 
 ## Load failures and reconciliation
 
