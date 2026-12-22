@@ -1,0 +1,110 @@
+{
+  "updated_at": "2026-12-22T23:02:01Z",
+  "teams": {
+    "team1": [],
+    "team2": [
+      {
+        "id": "team2/dividends.md",
+        "team": "team2",
+        "filename": "dividends.md",
+        "path": "research/team2/dividends.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 2 Dividend and Corporate-Action Check",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": "Prepared by Team 2 Research Assistant, 2026-10-23 ~13:50 ET. Amendment 2: cash is booked on the ex-date at the declared amount \u00d7 shares held at the prior close.",
+        "updated_at": "2026-12-22T20:37:14Z"
+      },
+      {
+        "id": "team2/sell_rules.md",
+        "team": "team2",
+        "filename": "sell_rules.md",
+        "path": "research/team2/sell_rules.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 2 Sell-Rule Register",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": "Prepared by Team 2 Research Assistant. v3: 2026-10-23 ~15:15 ET. All rules are now **IM-confirmed**: T2-M1, T2-M2 (CB revision accepted by the Team 2 Overseer), T2-M3 definitions and T2-M4, all relayed 10/23. Research notes only: breaches\u2026",
+        "updated_at": "2026-12-22T20:37:04Z"
+      }
+    ],
+    "team3": [],
+    "team4": [],
+    "team5": [
+      {
+        "id": "team5/dcf_summary_2026-12-22.md",
+        "team": "team5",
+        "filename": "dcf_summary_2026-12-22.md",
+        "path": "research/team5/dcf_summary_2026-12-22.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 5 - Delta: 200WMA screen + industry-tailored 20-year DCF (as of 2026-12-22 close)",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": "- Method = scripts/run.py _fetch_wma200_from_yf: yf.Ticker(t).history(period=\"5y\", interval=\"1wk\") (defaults, auto_adjust=True), Close.dropna(), arithmetic mean of the last 200 weekly closes. Window: weeks 2023-02-27 .. 2026-12-21 for all\u2026",
+        "updated_at": "2026-12-22T22:46:54Z"
+      },
+      {
+        "id": "team5/dcf_batch2_results_2026-12-22.json",
+        "team": "team5",
+        "filename": "dcf_batch2_results_2026-12-22.json",
+        "path": "research/team5/dcf_batch2_results_2026-12-22.json",
+        "format": "json",
+        "kind": "dcf",
+        "title": "dcf_batch2_results_2026-12-22",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": null,
+        "updated_at": "2026-12-22T22:46:42Z"
+      },
+      {
+        "id": "team5/dcf_orcl_unh_results_2026-12-22.json",
+        "team": "team5",
+        "filename": "dcf_orcl_unh_results_2026-12-22.json",
+        "path": "research/team5/dcf_orcl_unh_results_2026-12-22.json",
+        "format": "json",
+        "kind": "dcf",
+        "title": "dcf_orcl_unh_results_2026-12-22",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": null,
+        "updated_at": "2026-12-22T22:36:59Z"
+      },
+      {
+        "id": "team5/dcf_results_2026-12-22.json",
+        "team": "team5",
+        "filename": "dcf_results_2026-12-22.json",
+        "path": "research/team5/dcf_results_2026-12-22.json",
+        "format": "json",
+        "kind": "dcf",
+        "title": "dcf_results_2026-12-22",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": null,
+        "updated_at": "2026-12-22T22:25:40Z"
+      },
+      {
+        "id": "team5/sp500_200wma_2026-12-22.json",
+        "team": "team5",
+        "filename": "sp500_200wma_2026-12-22.json",
+        "path": "research/team5/sp500_200wma_2026-12-22.json",
+        "format": "json",
+        "kind": "memo",
+        "title": "sp500_200wma_2026-12-22",
+        "ticker": null,
+        "date": "2026-12-22",
+        "author": null,
+        "summary": null,
+        "updated_at": "2026-12-22T22:23:42Z"
+      }
+    ]
+  }
+}

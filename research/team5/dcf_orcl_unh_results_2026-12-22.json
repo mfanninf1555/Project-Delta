@@ -1,0 +1,1321 @@
+{
+ "as_of": "2026-12-22 close",
+ "ORCL": {
+  "price": 118.06,
+  "wma200": 149.484,
+  "net_claims_bn": 143.27,
+  "scenarios": {
+   "Bear": {
+    "fair_value": 37.36,
+    "margin_of_safety": -2.1603,
+    "upside": -0.6836,
+    "exp_20y_annualized": 0.055,
+    "ev_bn": 266.4,
+    "equity_bn": 123.1,
+    "min_fcff_bn": -50.5,
+    "first_positive_fcff_fy": 2030,
+    "assumptions": {
+     "rev": [
+      95,
+      140,
+      185,
+      240
+     ],
+     "margin": [
+      [
+       1,
+       0.3
+      ],
+      [
+       4,
+       0.3
+      ],
+      [
+       10,
+       0.31
+      ],
+      [
+       20,
+       0.31
+      ]
+     ],
+     "capex": [
+      85,
+      75,
+      60,
+      50,
+      40,
+      32,
+      28,
+      26
+     ],
+     "capex_ratio": [
+      [
+       9,
+       0.13
+      ],
+      [
+       20,
+       0.11
+      ]
+     ],
+     "da": [
+      16,
+      24,
+      30,
+      34,
+      36,
+      36,
+      35,
+      34
+     ],
+     "da_ratio": [
+      [
+       9,
+       0.13
+      ],
+      [
+       20,
+       0.11
+      ]
+     ],
+     "sbc": 0.06,
+     "gT": 0.025,
+     "wacc": 0.095,
+     "dilution": 0.05
+    },
+    "path": [
+     {
+      "year": 1,
+      "fy": 2027,
+      "revenue": 95,
+      "ebit_margin": 0.3,
+      "ebit": 28.5,
+      "da": 16,
+      "capex": 85,
+      "sbc": 5.7,
+      "fcff": -50.475
+     },
+     {
+      "year": 2,
+      "fy": 2028,
+      "revenue": 110.0,
+      "ebit_margin": 0.3,
+      "ebit": 33.0,
+      "da": 24,
+      "capex": 75,
+      "sbc": 6.6,
+      "fcff": -29.55
+     },
+     {
+      "year": 3,
+      "fy": 2029,
+      "revenue": 125.0,
+      "ebit_margin": 0.3,
+      "ebit": 37.5,
+      "da": 30,
+      "capex": 60,
+      "sbc": 7.5,
+      "fcff": -5.625
+     },
+     {
+      "year": 4,
+      "fy": 2030,
+      "revenue": 140.0,
+      "ebit_margin": 0.3,
+      "ebit": 42.0,
+      "da": 34,
+      "capex": 50,
+      "sbc": 8.4,
+      "fcff": 11.3
+     },
+     {
+      "year": 5,
+      "fy": 2031,
+      "revenue": 147.5,
+      "ebit_margin": 0.302,
+      "ebit": 44.496,
+      "da": 36,
+      "capex": 40,
+      "sbc": 8.85,
+      "fcff": 24.971
+     },
+     {
+      "year": 6,
+      "fy": 2032,
+      "revenue": 155.0,
+      "ebit_margin": 0.303,
+      "ebit": 47.017,
+      "da": 36,
+      "capex": 32,
+      "sbc": 9.3,
+      "fcff": 34.664
+     },
+     {
+      "year": 7,
+      "fy": 2033,
+      "revenue": 162.5,
+      "ebit_margin": 0.305,
+      "ebit": 49.562,
+      "da": 35,
+      "capex": 28,
+      "sbc": 9.75,
+      "fcff": 39.378
+     },
+     {
+      "year": 8,
+      "fy": 2034,
+      "revenue": 170.0,
+      "ebit_margin": 0.307,
+      "ebit": 52.133,
+      "da": 34,
+      "capex": 26,
+      "sbc": 10.2,
+      "fcff": 42.113
+     },
+     {
+      "year": 9,
+      "fy": 2035,
+      "revenue": 177.5,
+      "ebit_margin": 0.308,
+      "ebit": 54.729,
+      "da": 23.075,
+      "capex": 23.075,
+      "sbc": 10.65,
+      "fcff": 35.87
+     },
+     {
+      "year": 10,
+      "fy": 2036,
+      "revenue": 185.0,
+      "ebit_margin": 0.31,
+      "ebit": 57.35,
+      "da": 23.714,
+      "capex": 23.714,
+      "sbc": 11.1,
+      "fcff": 37.648
+     },
+     {
+      "year": 11,
+      "fy": 2037,
+      "revenue": 190.5,
+      "ebit_margin": 0.31,
+      "ebit": 59.055,
+      "da": 24.072,
+      "capex": 24.072,
+      "sbc": 11.43,
+      "fcff": 38.767
+     },
+     {
+      "year": 12,
+      "fy": 2038,
+      "revenue": 196.0,
+      "ebit_margin": 0.31,
+      "ebit": 60.76,
+      "da": 24.411,
+      "capex": 24.411,
+      "sbc": 11.76,
+      "fcff": 39.886
+     },
+     {
+      "year": 13,
+      "fy": 2039,
+      "revenue": 201.5,
+      "ebit_margin": 0.31,
+      "ebit": 62.465,
+      "da": 24.73,
+      "capex": 24.73,
+      "sbc": 12.09,
+      "fcff": 41.005
+     },
+     {
+      "year": 14,
+      "fy": 2040,
+      "revenue": 207.0,
+      "ebit_margin": 0.31,
+      "ebit": 64.17,
+      "da": 25.028,
+      "capex": 25.028,
+      "sbc": 12.42,
+      "fcff": 42.124
+     },
+     {
+      "year": 15,
+      "fy": 2041,
+      "revenue": 212.5,
+      "ebit_margin": 0.31,
+      "ebit": 65.875,
+      "da": 25.307,
+      "capex": 25.307,
+      "sbc": 12.75,
+      "fcff": 43.244
+     },
+     {
+      "year": 16,
+      "fy": 2042,
+      "revenue": 218.0,
+      "ebit_margin": 0.31,
+      "ebit": 67.58,
+      "da": 25.565,
+      "capex": 25.565,
+      "sbc": 13.08,
+      "fcff": 44.363
+     },
+     {
+      "year": 17,
+      "fy": 2043,
+      "revenue": 223.5,
+      "ebit_margin": 0.31,
+      "ebit": 69.285,
+      "da": 25.804,
+      "capex": 25.804,
+      "sbc": 13.41,
+      "fcff": 45.482
+     },
+     {
+      "year": 18,
+      "fy": 2044,
+      "revenue": 229.0,
+      "ebit_margin": 0.31,
+      "ebit": 70.99,
+      "da": 26.023,
+      "capex": 26.023,
+      "sbc": 13.74,
+      "fcff": 46.602
+     },
+     {
+      "year": 19,
+      "fy": 2045,
+      "revenue": 234.5,
+      "ebit_margin": 0.31,
+      "ebit": 72.695,
+      "da": 26.221,
+      "capex": 26.221,
+      "sbc": 14.07,
+      "fcff": 47.721
+     },
+     {
+      "year": 20,
+      "fy": 2046,
+      "revenue": 240,
+      "ebit_margin": 0.31,
+      "ebit": 74.4,
+      "da": 26.4,
+      "capex": 26.4,
+      "sbc": 14.4,
+      "fcff": 48.84
+     }
+    ]
+   },
+   "Base": {
+    "fair_value": 174.67,
+    "margin_of_safety": 0.3241,
+    "upside": 0.4795,
+    "exp_20y_annualized": 0.1179,
+    "ev_bn": 691.6,
+    "equity_bn": 548.4,
+    "min_fcff_bn": -56.6,
+    "first_positive_fcff_fy": 2029,
+    "assumptions": {
+     "rev": [
+      92,
+      175,
+      250,
+      340
+     ],
+     "margin": [
+      [
+       1,
+       0.32
+      ],
+      [
+       4,
+       0.35
+      ],
+      [
+       10,
+       0.36
+      ],
+      [
+       20,
+       0.36
+      ]
+     ],
+     "capex": [
+      92,
+      70,
+      50,
+      38,
+      30,
+      26,
+      24,
+      23
+     ],
+     "capex_ratio": [
+      [
+       9,
+       0.09
+      ],
+      [
+       20,
+       0.07
+      ]
+     ],
+     "da": [
+      15,
+      22,
+      27,
+      30,
+      31,
+      31,
+      30,
+      29
+     ],
+     "da_ratio": [
+      [
+       9,
+       0.09
+      ],
+      [
+       20,
+       0.07
+      ]
+     ],
+     "sbc": 0.05,
+     "gT": 0.03,
+     "wacc": 0.085,
+     "dilution": 0.0
+    },
+    "path": [
+     {
+      "year": 1,
+      "fy": 2027,
+      "revenue": 92,
+      "ebit_margin": 0.32,
+      "ebit": 29.44,
+      "da": 15,
+      "capex": 92,
+      "sbc": 4.6,
+      "fcff": -56.576
+     },
+     {
+      "year": 2,
+      "fy": 2028,
+      "revenue": 119.667,
+      "ebit_margin": 0.33,
+      "ebit": 39.49,
+      "da": 22,
+      "capex": 70,
+      "sbc": 5.983,
+      "fcff": -20.417
+     },
+     {
+      "year": 3,
+      "fy": 2029,
+      "revenue": 147.333,
+      "ebit_margin": 0.34,
+      "ebit": 50.093,
+      "da": 27,
+      "capex": 50,
+      "sbc": 7.367,
+      "fcff": 12.213
+     },
+     {
+      "year": 4,
+      "fy": 2030,
+      "revenue": 175.0,
+      "ebit_margin": 0.35,
+      "ebit": 61.25,
+      "da": 30,
+      "capex": 38,
+      "sbc": 8.75,
+      "fcff": 35.312
+     },
+     {
+      "year": 5,
+      "fy": 2031,
+      "revenue": 187.5,
+      "ebit_margin": 0.352,
+      "ebit": 65.937,
+      "da": 31,
+      "capex": 30,
+      "sbc": 9.375,
+      "fcff": 47.672
+     },
+     {
+      "year": 6,
+      "fy": 2032,
+      "revenue": 200.0,
+      "ebit_margin": 0.353,
+      "ebit": 70.667,
+      "da": 31,
+      "capex": 26,
+      "sbc": 10.0,
+      "fcff": 55.067
+     },
+     {
+      "year": 7,
+      "fy": 2033,
+      "revenue": 212.5,
+      "ebit_margin": 0.355,
+      "ebit": 75.438,
+      "da": 30,
+      "capex": 24,
+      "sbc": 10.625,
+      "fcff": 59.497
+     },
+     {
+      "year": 8,
+      "fy": 2034,
+      "revenue": 225.0,
+      "ebit_margin": 0.357,
+      "ebit": 80.25,
+      "da": 29,
+      "capex": 23,
+      "sbc": 11.25,
+      "fcff": 62.962
+     },
+     {
+      "year": 9,
+      "fy": 2035,
+      "revenue": 237.5,
+      "ebit_margin": 0.358,
+      "ebit": 85.104,
+      "da": 21.375,
+      "capex": 21.375,
+      "sbc": 11.875,
+      "fcff": 60.464
+     },
+     {
+      "year": 10,
+      "fy": 2036,
+      "revenue": 250.0,
+      "ebit_margin": 0.36,
+      "ebit": 90.0,
+      "da": 22.045,
+      "capex": 22.045,
+      "sbc": 12.5,
+      "fcff": 64.0
+     },
+     {
+      "year": 11,
+      "fy": 2037,
+      "revenue": 259.0,
+      "ebit_margin": 0.36,
+      "ebit": 93.24,
+      "da": 22.368,
+      "capex": 22.368,
+      "sbc": 12.95,
+      "fcff": 66.304
+     },
+     {
+      "year": 12,
+      "fy": 2038,
+      "revenue": 268.0,
+      "ebit_margin": 0.36,
+      "ebit": 96.48,
+      "da": 22.658,
+      "capex": 22.658,
+      "sbc": 13.4,
+      "fcff": 68.608
+     },
+     {
+      "year": 13,
+      "fy": 2039,
+      "revenue": 277.0,
+      "ebit_margin": 0.36,
+      "ebit": 99.72,
+      "da": 22.915,
+      "capex": 22.915,
+      "sbc": 13.85,
+      "fcff": 70.912
+     },
+     {
+      "year": 14,
+      "fy": 2040,
+      "revenue": 286.0,
+      "ebit_margin": 0.36,
+      "ebit": 102.96,
+      "da": 23.14,
+      "capex": 23.14,
+      "sbc": 14.3,
+      "fcff": 73.216
+     },
+     {
+      "year": 15,
+      "fy": 2041,
+      "revenue": 295.0,
+      "ebit_margin": 0.36,
+      "ebit": 106.2,
+      "da": 23.332,
+      "capex": 23.332,
+      "sbc": 14.75,
+      "fcff": 75.52
+     },
+     {
+      "year": 16,
+      "fy": 2042,
+      "revenue": 304.0,
+      "ebit_margin": 0.36,
+      "ebit": 109.44,
+      "da": 23.491,
+      "capex": 23.491,
+      "sbc": 15.2,
+      "fcff": 77.824
+     },
+     {
+      "year": 17,
+      "fy": 2043,
+      "revenue": 313.0,
+      "ebit_margin": 0.36,
+      "ebit": 112.68,
+      "da": 23.617,
+      "capex": 23.617,
+      "sbc": 15.65,
+      "fcff": 80.128
+     },
+     {
+      "year": 18,
+      "fy": 2044,
+      "revenue": 322.0,
+      "ebit_margin": 0.36,
+      "ebit": 115.92,
+      "da": 23.711,
+      "capex": 23.711,
+      "sbc": 16.1,
+      "fcff": 82.432
+     },
+     {
+      "year": 19,
+      "fy": 2045,
+      "revenue": 331.0,
+      "ebit_margin": 0.36,
+      "ebit": 119.16,
+      "da": 23.772,
+      "capex": 23.772,
+      "sbc": 16.55,
+      "fcff": 84.736
+     },
+     {
+      "year": 20,
+      "fy": 2046,
+      "revenue": 340,
+      "ebit_margin": 0.36,
+      "ebit": 122.4,
+      "da": 23.8,
+      "capex": 23.8,
+      "sbc": 17.0,
+      "fcff": 87.04
+     }
+    ]
+   },
+   "Bull": {
+    "fair_value": 347.99,
+    "margin_of_safety": 0.6607,
+    "upside": 1.9475,
+    "exp_20y_annualized": 0.1623,
+    "ev_bn": 1235.8,
+    "equity_bn": 1092.5,
+    "min_fcff_bn": -55.1,
+    "first_positive_fcff_fy": 2029,
+    "assumptions": {
+     "rev": [
+      93,
+      215,
+      320,
+      460
+     ],
+     "margin": [
+      [
+       1,
+       0.33
+      ],
+      [
+       4,
+       0.38
+      ],
+      [
+       10,
+       0.4
+      ],
+      [
+       20,
+       0.4
+      ]
+     ],
+     "capex": [
+      92,
+      65,
+      45,
+      32,
+      26,
+      24,
+      23,
+      22
+     ],
+     "capex_ratio": [
+      [
+       9,
+       0.07
+      ],
+      [
+       20,
+       0.06
+      ]
+     ],
+     "da": [
+      15,
+      22,
+      27,
+      29,
+      29,
+      28,
+      27,
+      26
+     ],
+     "da_ratio": [
+      [
+       9,
+       0.07
+      ],
+      [
+       20,
+       0.06
+      ]
+     ],
+     "sbc": 0.045,
+     "gT": 0.03,
+     "wacc": 0.08,
+     "dilution": 0.0
+    },
+    "path": [
+     {
+      "year": 1,
+      "fy": 2027,
+      "revenue": 93,
+      "ebit_margin": 0.33,
+      "ebit": 30.69,
+      "da": 15,
+      "capex": 92,
+      "sbc": 4.185,
+      "fcff": -55.099
+     },
+     {
+      "year": 2,
+      "fy": 2028,
+      "revenue": 133.667,
+      "ebit_margin": 0.347,
+      "ebit": 46.338,
+      "da": 22,
+      "capex": 65,
+      "sbc": 6.015,
+      "fcff": -9.628
+     },
+     {
+      "year": 3,
+      "fy": 2029,
+      "revenue": 174.333,
+      "ebit_margin": 0.363,
+      "ebit": 63.341,
+      "da": 27,
+      "capex": 45,
+      "sbc": 7.845,
+      "fcff": 27.995
+     },
+     {
+      "year": 4,
+      "fy": 2030,
+      "revenue": 215.0,
+      "ebit_margin": 0.38,
+      "ebit": 81.7,
+      "da": 29,
+      "capex": 32,
+      "sbc": 9.675,
+      "fcff": 56.77
+     },
+     {
+      "year": 5,
+      "fy": 2031,
+      "revenue": 232.5,
+      "ebit_margin": 0.383,
+      "ebit": 89.125,
+      "da": 29,
+      "capex": 26,
+      "sbc": 10.463,
+      "fcff": 68.294
+     },
+     {
+      "year": 6,
+      "fy": 2032,
+      "revenue": 250.0,
+      "ebit_margin": 0.387,
+      "ebit": 96.667,
+      "da": 28,
+      "capex": 24,
+      "sbc": 11.25,
+      "fcff": 74.917
+     },
+     {
+      "year": 7,
+      "fy": 2033,
+      "revenue": 267.5,
+      "ebit_margin": 0.39,
+      "ebit": 104.325,
+      "da": 27,
+      "capex": 23,
+      "sbc": 12.037,
+      "fcff": 80.639
+     },
+     {
+      "year": 8,
+      "fy": 2034,
+      "revenue": 285.0,
+      "ebit_margin": 0.393,
+      "ebit": 112.1,
+      "da": 26,
+      "capex": 22,
+      "sbc": 12.825,
+      "fcff": 86.46
+     },
+     {
+      "year": 9,
+      "fy": 2035,
+      "revenue": 302.5,
+      "ebit_margin": 0.397,
+      "ebit": 119.992,
+      "da": 21.175,
+      "capex": 21.175,
+      "sbc": 13.612,
+      "fcff": 88.38
+     },
+     {
+      "year": 10,
+      "fy": 2036,
+      "revenue": 320.0,
+      "ebit_margin": 0.4,
+      "ebit": 128.0,
+      "da": 22.109,
+      "capex": 22.109,
+      "sbc": 14.4,
+      "fcff": 94.4
+     },
+     {
+      "year": 11,
+      "fy": 2037,
+      "revenue": 334.0,
+      "ebit_margin": 0.4,
+      "ebit": 133.6,
+      "da": 22.773,
+      "capex": 22.773,
+      "sbc": 15.03,
+      "fcff": 98.53
+     },
+     {
+      "year": 12,
+      "fy": 2038,
+      "revenue": 348.0,
+      "ebit_margin": 0.4,
+      "ebit": 139.2,
+      "da": 23.411,
+      "capex": 23.411,
+      "sbc": 15.66,
+      "fcff": 102.66
+     },
+     {
+      "year": 13,
+      "fy": 2039,
+      "revenue": 362.0,
+      "ebit_margin": 0.4,
+      "ebit": 144.8,
+      "da": 24.024,
+      "capex": 24.024,
+      "sbc": 16.29,
+      "fcff": 106.79
+     },
+     {
+      "year": 14,
+      "fy": 2040,
+      "revenue": 376.0,
+      "ebit_margin": 0.4,
+      "ebit": 150.4,
+      "da": 24.611,
+      "capex": 24.611,
+      "sbc": 16.92,
+      "fcff": 110.92
+     },
+     {
+      "year": 15,
+      "fy": 2041,
+      "revenue": 390.0,
+      "ebit_margin": 0.4,
+      "ebit": 156.0,
+      "da": 25.173,
+      "capex": 25.173,
+      "sbc": 17.55,
+      "fcff": 115.05
+     },
+     {
+      "year": 16,
+      "fy": 2042,
+      "revenue": 404.0,
+      "ebit_margin": 0.4,
+      "ebit": 161.6,
+      "da": 25.709,
+      "capex": 25.709,
+      "sbc": 18.18,
+      "fcff": 119.18
+     },
+     {
+      "year": 17,
+      "fy": 2043,
+      "revenue": 418.0,
+      "ebit_margin": 0.4,
+      "ebit": 167.2,
+      "da": 26.22,
+      "capex": 26.22,
+      "sbc": 18.81,
+      "fcff": 123.31
+     },
+     {
+      "year": 18,
+      "fy": 2044,
+      "revenue": 432.0,
+      "ebit_margin": 0.4,
+      "ebit": 172.8,
+      "da": 26.705,
+      "capex": 26.705,
+      "sbc": 19.44,
+      "fcff": 127.44
+     },
+     {
+      "year": 19,
+      "fy": 2045,
+      "revenue": 446.0,
+      "ebit_margin": 0.4,
+      "ebit": 178.4,
+      "da": 27.165,
+      "capex": 27.165,
+      "sbc": 20.07,
+      "fcff": 131.57
+     },
+     {
+      "year": 20,
+      "fy": 2046,
+      "revenue": 460,
+      "ebit_margin": 0.4,
+      "ebit": 184.0,
+      "da": 27.6,
+      "capex": 27.6,
+      "sbc": 20.7,
+      "fcff": 135.7
+     }
+    ]
+   }
+  }
+ },
+ "UNH": {
+  "price": 344.11,
+  "wma200": 421.4119,
+  "scenarios": {
+   "Bear": {
+    "fair_value": 213.3,
+    "margin_of_safety": -0.6133,
+    "upside": -0.3801,
+    "exp_20y_annualized": 0.074,
+    "ke": 0.09,
+    "equity_bn": 191.1,
+    "assumptions": {
+     "e1": 17.0,
+     "g": [
+      [
+       2,
+       0.03
+      ],
+      [
+       5,
+       0.03
+      ],
+      [
+       10,
+       0.03
+      ],
+      [
+       20,
+       0.025
+      ]
+     ],
+     "gT": 0.025,
+     "haircut_debt": 0.0
+    },
+    "path": [
+     {
+      "year": 1,
+      "earnings": 17.0,
+      "growth": null
+     },
+     {
+      "year": 2,
+      "earnings": 17.51,
+      "growth": 0.03
+     },
+     {
+      "year": 3,
+      "earnings": 18.035,
+      "growth": 0.03
+     },
+     {
+      "year": 4,
+      "earnings": 18.576,
+      "growth": 0.03
+     },
+     {
+      "year": 5,
+      "earnings": 19.134,
+      "growth": 0.03
+     },
+     {
+      "year": 6,
+      "earnings": 19.708,
+      "growth": 0.03
+     },
+     {
+      "year": 7,
+      "earnings": 20.299,
+      "growth": 0.03
+     },
+     {
+      "year": 8,
+      "earnings": 20.908,
+      "growth": 0.03
+     },
+     {
+      "year": 9,
+      "earnings": 21.535,
+      "growth": 0.03
+     },
+     {
+      "year": 10,
+      "earnings": 22.181,
+      "growth": 0.03
+     },
+     {
+      "year": 11,
+      "earnings": 22.835,
+      "growth": 0.029
+     },
+     {
+      "year": 12,
+      "earnings": 23.498,
+      "growth": 0.029
+     },
+     {
+      "year": 13,
+      "earnings": 24.167,
+      "growth": 0.029
+     },
+     {
+      "year": 14,
+      "earnings": 24.844,
+      "growth": 0.028
+     },
+     {
+      "year": 15,
+      "earnings": 25.527,
+      "growth": 0.028
+     },
+     {
+      "year": 16,
+      "earnings": 26.217,
+      "growth": 0.027
+     },
+     {
+      "year": 17,
+      "earnings": 26.911,
+      "growth": 0.026
+     },
+     {
+      "year": 18,
+      "earnings": 27.611,
+      "growth": 0.026
+     },
+     {
+      "year": 19,
+      "earnings": 28.315,
+      "growth": 0.026
+     },
+     {
+      "year": 20,
+      "earnings": 29.023,
+      "growth": 0.025
+     }
+    ]
+   },
+   "Base": {
+    "fair_value": 498.1,
+    "margin_of_safety": 0.3092,
+    "upside": 0.4475,
+    "exp_20y_annualized": 0.1257,
+    "ke": 0.0825,
+    "equity_bn": 446.3,
+    "assumptions": {
+     "e1": 19.5,
+     "g": [
+      [
+       2,
+       0.08
+      ],
+      [
+       5,
+       0.07
+      ],
+      [
+       10,
+       0.055
+      ],
+      [
+       20,
+       0.04
+      ]
+     ],
+     "gT": 0.03,
+     "haircut_debt": 0.0
+    },
+    "path": [
+     {
+      "year": 1,
+      "earnings": 19.5,
+      "growth": null
+     },
+     {
+      "year": 2,
+      "earnings": 21.06,
+      "growth": 0.08
+     },
+     {
+      "year": 3,
+      "earnings": 22.675,
+      "growth": 0.077
+     },
+     {
+      "year": 4,
+      "earnings": 24.337,
+      "growth": 0.073
+     },
+     {
+      "year": 5,
+      "earnings": 26.041,
+      "growth": 0.07
+     },
+     {
+      "year": 6,
+      "earnings": 27.786,
+      "growth": 0.067
+     },
+     {
+      "year": 7,
+      "earnings": 29.564,
+      "growth": 0.064
+     },
+     {
+      "year": 8,
+      "earnings": 31.367,
+      "growth": 0.061
+     },
+     {
+      "year": 9,
+      "earnings": 33.187,
+      "growth": 0.058
+     },
+     {
+      "year": 10,
+      "earnings": 35.012,
+      "growth": 0.055
+     },
+     {
+      "year": 11,
+      "earnings": 36.885,
+      "growth": 0.053
+     },
+     {
+      "year": 12,
+      "earnings": 38.803,
+      "growth": 0.052
+     },
+     {
+      "year": 13,
+      "earnings": 40.763,
+      "growth": 0.051
+     },
+     {
+      "year": 14,
+      "earnings": 42.76,
+      "growth": 0.049
+     },
+     {
+      "year": 15,
+      "earnings": 44.791,
+      "growth": 0.048
+     },
+     {
+      "year": 16,
+      "earnings": 46.852,
+      "growth": 0.046
+     },
+     {
+      "year": 17,
+      "earnings": 48.937,
+      "growth": 0.044
+     },
+     {
+      "year": 18,
+      "earnings": 51.041,
+      "growth": 0.043
+     },
+     {
+      "year": 19,
+      "earnings": 53.159,
+      "growth": 0.041
+     },
+     {
+      "year": 20,
+      "earnings": 55.285,
+      "growth": 0.04
+     }
+    ]
+   },
+   "Bull": {
+    "fair_value": 695.77,
+    "margin_of_safety": 0.5054,
+    "upside": 1.022,
+    "exp_20y_annualized": 0.148,
+    "ke": 0.08,
+    "equity_bn": 623.4,
+    "assumptions": {
+     "e1": 21.0,
+     "g": [
+      [
+       2,
+       0.1
+      ],
+      [
+       5,
+       0.09
+      ],
+      [
+       10,
+       0.065
+      ],
+      [
+       20,
+       0.045
+      ]
+     ],
+     "gT": 0.03,
+     "haircut_debt": 0.0
+    },
+    "path": [
+     {
+      "year": 1,
+      "earnings": 21.0,
+      "growth": null
+     },
+     {
+      "year": 2,
+      "earnings": 23.1,
+      "growth": 0.1
+     },
+     {
+      "year": 3,
+      "earnings": 25.333,
+      "growth": 0.097
+     },
+     {
+      "year": 4,
+      "earnings": 27.697,
+      "growth": 0.093
+     },
+     {
+      "year": 5,
+      "earnings": 30.19,
+      "growth": 0.09
+     },
+     {
+      "year": 6,
+      "earnings": 32.756,
+      "growth": 0.085
+     },
+     {
+      "year": 7,
+      "earnings": 35.377,
+      "growth": 0.08
+     },
+     {
+      "year": 8,
+      "earnings": 38.03,
+      "growth": 0.075
+     },
+     {
+      "year": 9,
+      "earnings": 40.692,
+      "growth": 0.07
+     },
+     {
+      "year": 10,
+      "earnings": 43.337,
+      "growth": 0.065
+     },
+     {
+      "year": 11,
+      "earnings": 46.067,
+      "growth": 0.063
+     },
+     {
+      "year": 12,
+      "earnings": 48.878,
+      "growth": 0.061
+     },
+     {
+      "year": 13,
+      "earnings": 51.761,
+      "growth": 0.059
+     },
+     {
+      "year": 14,
+      "earnings": 54.712,
+      "growth": 0.057
+     },
+     {
+      "year": 15,
+      "earnings": 57.721,
+      "growth": 0.055
+     },
+     {
+      "year": 16,
+      "earnings": 60.78,
+      "growth": 0.053
+     },
+     {
+      "year": 17,
+      "earnings": 63.88,
+      "growth": 0.051
+     },
+     {
+      "year": 18,
+      "earnings": 67.01,
+      "growth": 0.049
+     },
+     {
+      "year": 19,
+      "earnings": 70.159,
+      "growth": 0.047
+     },
+     {
+      "year": 20,
+      "earnings": 73.317,
+      "growth": 0.045
+     }
+    ]
+   }
+  }
+ }
+}

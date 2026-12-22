@@ -209,3 +209,80 @@ On every run:
 5. **Single Day-0 ledger line.** `DAY0_INIT` (1,000,000) is the opening entry and allocates 4 × 250,000 to the team sleeves.
 6. **Team 1 "4–8 names".** Only the maximum of 8 is enforced, because idle cash is allowed (Amendment 4).
 7. **Team 3 "rules-based".** It is enforced by requiring a `rule_id`. Team-internal rules, such as per-book caps, are the team's responsibility and are not enforced by the PO.
+
+## Team research publishing (Amendment 10, display-only)
+- **Source:** `/home/box/project-delta/research/team{1..5}/` (local, outside the repo). Put files to publish at the **top level** of your team folder; subfolders (for example `earnings/`, `fundamentals/`, `_backups/`) are working files and are not published.
+- **Sync:** every scheduled run calls `sync_research()` in `scripts/run.py` after the run's own files are written and before the run log and the `git add -A` commit, so `research/` is committed with the run. It is wrapped in `try/except`; a failure is logged as a WARNING and the run continues unchanged. Dry-runs do not sync.
+- **Published:** `.md` and `.json` files up to 512 KB. **Never published:** hidden files (names starting with a dot), `*.tmp`, names starting with `staged_` or `draft_` (case-insensitive), invalid JSON, and JSON objects that look like raw trade proposals (`proposal_id` and `team_overseer_approval` present, no `kind`).
+- **Mirror:** new or changed files are copied to `repo/research/<team>/`; files no longer publishable in the source are deleted from `repo/research/<team>/`. Each `repo/research/<team>/` keeps a `.gitkeep`.
+- **Manifest `research/index.json`:** `{"updated_at": "<ISO8601 UTC Z>", "teams": {"team1": [...], ..., "team5": [...]}}`. `updated_at` changes only when the listed content changes. Each item:
+  - `id` (`<team>/<filename>`), `team`, `filename`, `path` (`research/<team>/<filename>`, relative URL for `index.html`), `format` (`json` or `md`)
+  - `kind`: `dcf` if the JSON has `"kind": "dcf"`, or the `.json` filename ends with `-dcf.json` / `_dcf.json` or starts with `dcf_` / `dcf-`; otherwise the JSON's own string `kind` if present; otherwise `memo`
+  - `title`: JSON `title`, else first `# ` heading of a `.md`, else the filename stem
+  - `ticker`: JSON `ticker` uppercased, or `null`; `author`: JSON `author`, or `null`
+  - `date`: JSON `date` or `as_of` (leading `YYYY-MM-DD`), else a leading or embedded `YYYY-MM-DD` in the filename, else the file's UTC modification date
+  - `summary`: JSON `summary` or `verdict_summary`, else the first non-heading paragraph of a `.md`; at most 240 characters; or `null`
+  - `updated_at`: file modification time, ISO8601 UTC Z
+  - `dcf` (only for `kind: "dcf"` JSON, only fields present): `industry`, `current_price`, `wma200`, `below_200wma`, `intrinsic_value`, `margin_of_safety_pct`, `discount_rate_pct`, `terminal_growth_pct`, `verdict`, `target_weight_pct`. Read from the top level first, then from the recommended schema below (`market_data.current_price`, `market_data.wma200`, `market_data.below_200wma`, `valuation.intrinsic_value_per_share`, `valuation.margin_of_safety_pct`, `assumptions.discount_rate_pct`, `assumptions.terminal_growth_pct`, `decision.verdict`, `decision.target_weight_pct`).
+  - Each team's list is sorted newest first by `(date, updated_at, filename)`.
+
+### Recommended research memo format (`.md`, all teams)
+- Filename: `YYYY-MM-DD-<TICKER-or-topic>-memo.md` (for example `2026-12-23-SPGI-earnings-memo.md`).
+- First line: `# <Title>`. Then a line `Author: <bot name>` and the date.
+- Next paragraph: a 1–3 sentence summary (used as the index `summary`).
+- Body: thesis, key facts with sources, valuation, risks, and conclusion. Tables are fine.
+
+### Recommended Team 5 DCF model format (`.json`)
+One JSON object per company, filename `YYYY-MM-DD-<TICKER>-dcf.json` (for example `2026-12-23-INTU-dcf.json`). Percent fields are in percent units (8.75 means 8.75%). Money totals use the `_m` suffix (millions of USD).
+
+```json
+{
+  "kind": "dcf",
+  "ticker": "INTU",
+  "company": "Intuit Inc.",
+  "industry": "Application Software",
+  "date": "2026-12-23",
+  "author": "Team 5 - Delta",
+  "title": "INTU DCF valuation",
+  "summary": "Short verdict summary shown on the research page.",
+  "market_data": {
+    "current_price": 278.02,
+    "wma200": 529.96,
+    "below_200wma": true,
+    "shares_outstanding_m": 280.0,
+    "market_cap_m": 77845.6,
+    "net_debt_m": 1220.0
+  },
+  "assumptions": {
+    "model_type": "FCFF",
+    "projection_years": 10,
+    "discount_rate_pct": 8.75,
+    "terminal_growth_pct": 2.5,
+    "terminal_multiple": null,
+    "industry_notes": "Software: AI-disruption haircut to growth."
+  },
+  "projections": [
+    {"year": 1, "revenue_m": 20000.0, "ebit_or_ebitda_m": 8000.0, "fcf_m": 7000.0, "pv_fcf_m": 6436.8}
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 60000.0,
+    "pv_terminal_value_m": 127000.0,
+    "enterprise_value_m": 187000.0,
+    "equity_value_m": 185780.0,
+    "intrinsic_value_per_share": 663.5,
+    "margin_of_safety_pct": 58.1
+  },
+  "sensitivity": [
+    {"wacc_pct": 8.75, "terminal_growth_pct": 2.5, "intrinsic_value": 663.5}
+  ],
+  "decision": {
+    "verdict": "BUY",
+    "target_weight_pct": 10.0,
+    "rationale": "Why BUY, WATCH or PASS."
+  },
+  "sources": ["https://finance.yahoo.com/quote/INTU"]
+}
+```
+- Required for a useful DCF card: `kind`, `ticker`, `date`, `market_data.current_price`, `valuation.intrinsic_value_per_share`, `decision.verdict`. `decision.verdict` is `BUY`, `WATCH` or `PASS`.
+- Optional: `summary`, `sensitivity`, `sources`, `assumptions.terminal_multiple`.
+- Batch result files (arrays of per-ticker results) are published as-is, but the dashboard should treat a single-object file with `"kind": "dcf"` as one DCF model. Never put trade proposals in the research folder.

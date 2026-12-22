@@ -860,6 +860,219 @@ def amendment_notes(repo, amends, adopted):
     return [f"Amendment {n} adopted {adopted.get(n, 'date n/a')}" for n in amends if n not in prev]
 
 
+
+# ---------------------------------------------------------------- team research publishing (Amendment 10)
+# Display-only: mirrors team research memos and DCF models from /home/box/project-delta/research/<team>/ into
+# <repo>/research/<team>/ and writes <repo>/research/index.json for the dashboard. Never reads or writes the
+# ledger, holdings, cash, snapshots, prices or performance, and never raises into the run (see run()).
+RESEARCH_MAX_BYTES = 512 * 1024
+RESEARCH_SKIP_PREFIXES = ("staged_", "draft_")
+RESEARCH_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})")
+RESEARCH_DCF_FIELDS = {  # index "dcf" field -> candidate (container, key) locations, first present wins
+    "industry": [(None, "industry")],
+    "current_price": [(None, "current_price"), ("market_data", "current_price")],
+    "wma200": [(None, "wma200"), ("market_data", "wma200")],
+    "below_200wma": [(None, "below_200wma"), ("market_data", "below_200wma")],
+    "intrinsic_value": [(None, "intrinsic_value"), ("valuation", "intrinsic_value_per_share")],
+    "margin_of_safety_pct": [(None, "margin_of_safety_pct"), ("valuation", "margin_of_safety_pct")],
+    "discount_rate_pct": [(None, "discount_rate_pct"), ("assumptions", "discount_rate_pct")],
+    "terminal_growth_pct": [(None, "terminal_growth_pct"), ("assumptions", "terminal_growth_pct")],
+    "verdict": [(None, "verdict"), ("decision", "verdict")],
+    "target_weight_pct": [(None, "target_weight_pct"), ("decision", "target_weight_pct")],
+}
+
+
+def _research_trunc(s, n=240):
+    s = " ".join(str(s).split())
+    return s if len(s) <= n else s[: n - 1].rstrip() + "\u2026"
+
+
+def _research_mtime(path):
+    return dt.datetime.fromtimestamp(os.path.getmtime(path), UTC)
+
+
+def _md_title_summary(text):
+    title, para, in_code = None, [], False
+    for line in text.splitlines():
+        st = line.strip()
+        if st.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code:
+            continue
+        if title is None and st.startswith("# "):
+            title = st[2:].strip()
+            continue
+        if not st:
+            if para:
+                break
+            continue
+        if st.startswith("#") or st.startswith("|") or st.startswith("---"):
+            if para:
+                break
+            continue
+        para.append(st)
+    return title, (" ".join(para) if para else None)
+
+
+def _research_entry(team, name, path, fmt, data, text):
+    stem = os.path.splitext(name)[0]
+    mtime = _research_mtime(path)
+    obj = data if isinstance(data, dict) else {}
+    low = name.lower()
+    if fmt == "json" and obj.get("kind") == "dcf":
+        kind = "dcf"
+    elif fmt == "json" and (low.endswith("-dcf.json") or low.endswith("_dcf.json")
+                            or re.match(r"^dcf([_\-]|$)", low)):
+        kind = "dcf"
+    elif fmt == "json" and isinstance(obj.get("kind"), str) and obj.get("kind").strip():
+        kind = obj["kind"].strip()
+    else:
+        kind = "memo"
+    md_title, md_summary = _md_title_summary(text) if fmt == "md" else (None, None)
+    title = obj.get("title") if isinstance(obj.get("title"), str) and obj.get("title").strip() else None
+    title = title or md_title or stem
+    ticker = obj.get("ticker")
+    ticker = ticker.strip().upper() if isinstance(ticker, str) and ticker.strip() else None
+    date = None
+    for k in ("date", "as_of"):
+        v = obj.get(k)
+        if isinstance(v, str) and RESEARCH_DATE_RE.match(v.strip()):
+            date = RESEARCH_DATE_RE.match(v.strip()).group(1)
+            break
+    if not date and RESEARCH_DATE_RE.match(name):
+        date = RESEARCH_DATE_RE.match(name).group(1)
+    if not date:
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", name)
+        date = m.group(1) if m else mtime.strftime("%Y-%m-%d")
+    author = obj.get("author")
+    author = author.strip() if isinstance(author, str) and author.strip() else None
+    summary = None
+    for k in ("summary", "verdict_summary"):
+        if isinstance(obj.get(k), str) and obj.get(k).strip():
+            summary = obj[k]
+            break
+    summary = summary or md_summary
+    entry = {
+        "id": f"{team}/{name}",
+        "team": team,
+        "filename": name,
+        "path": f"research/{team}/{name}",
+        "format": fmt,
+        "kind": kind,
+        "title": _research_trunc(title, 200),
+        "ticker": ticker,
+        "date": date,
+        "author": author,
+        "summary": _research_trunc(summary) if summary else None,
+        "updated_at": zulu(mtime),
+    }
+    if kind == "dcf" and fmt == "json":
+        dcf = {}
+        for field, locs in RESEARCH_DCF_FIELDS.items():
+            for container, key in locs:
+                src = obj if container is None else obj.get(container)
+                if isinstance(src, dict) and key in src and src[key] is not None:
+                    v = src[key]
+                    dcf[field] = v.strip() if isinstance(v, str) else v
+                    break
+        if dcf:
+            entry["dcf"] = dcf
+    return entry
+
+
+def sync_research(repo, src_root=None, inbox_root=None):
+    """Amendment 10 (display-only): publish team research into <repo>/research/. Returns a small summary dict."""
+    if src_root is None:
+        src_root = os.path.join(os.path.dirname(os.path.abspath(inbox_root or DEFAULT_INBOX)), "research")
+    dst_root = os.path.join(repo, "research")
+    os.makedirs(dst_root, exist_ok=True)
+    index = {"updated_at": None, "teams": {}}
+    published, skipped, removed = 0, [], []
+    for team in TEAMS:
+        src_dir = os.path.join(src_root, team)
+        dst_dir = os.path.join(dst_root, team)
+        os.makedirs(dst_dir, exist_ok=True)
+        keep = os.path.join(dst_dir, ".gitkeep")
+        if not os.path.exists(keep):
+            open(keep, "w").close()
+        entries, wanted = [], set()
+        names = sorted(os.listdir(src_dir)) if os.path.isdir(src_dir) else []
+        for name in names:
+            src = os.path.join(src_dir, name)
+            low = name.lower()
+            if name.startswith(".") or not os.path.isfile(src) or os.path.islink(src):
+                continue  # hidden files and subfolders (non-recursive) are not published
+            if not (low.endswith(".md") or low.endswith(".json")) or low.endswith(".tmp"):
+                continue
+            if low.startswith(RESEARCH_SKIP_PREFIXES):
+                continue  # staged trade proposals / drafts are never published
+            size = os.path.getsize(src)
+            if size > RESEARCH_MAX_BYTES:
+                log(f"research: skip {team}/{name}: {size} bytes exceeds 512 KB")
+                skipped.append(f"{team}/{name}")
+                continue
+            try:
+                with open(src, "rb") as f:
+                    raw = f.read()
+                text = raw.decode("utf-8")
+            except (OSError, UnicodeDecodeError) as e:
+                log(f"research: skip {team}/{name}: unreadable ({e})")
+                skipped.append(f"{team}/{name}")
+                continue
+            fmt = "json" if low.endswith(".json") else "md"
+            data = None
+            if fmt == "json":
+                try:
+                    data = json.loads(text)
+                except ValueError as e:
+                    log(f"research: skip {team}/{name}: invalid JSON ({e})")
+                    skipped.append(f"{team}/{name}")
+                    continue
+                if (isinstance(data, dict) and "proposal_id" in data and "team_overseer_approval" in data
+                        and "kind" not in data):
+                    log(f"research: skip {team}/{name}: looks like a raw trade proposal")
+                    skipped.append(f"{team}/{name}")
+                    continue
+            dst = os.path.join(dst_dir, name)
+            if not os.path.exists(dst) or open(dst, "rb").read() != raw:
+                tmp = dst + ".tmp"
+                with open(tmp, "wb") as f:
+                    f.write(raw)
+                shutil.copystat(src, tmp)
+                os.replace(tmp, dst)
+            elif int(os.path.getmtime(dst)) != int(os.path.getmtime(src)):
+                shutil.copystat(src, dst)
+            wanted.add(name)
+            entries.append(_research_entry(team, name, src, fmt, data, text))
+            published += 1
+        for name in sorted(os.listdir(dst_dir)):
+            p = os.path.join(dst_dir, name)
+            if name == ".gitkeep" or name in wanted:
+                continue
+            if os.path.isfile(p) or os.path.islink(p):
+                os.remove(p)
+                removed.append(f"{team}/{name}")
+        entries.sort(key=lambda e: (e["date"], e["updated_at"], e["filename"]), reverse=True)
+        index["teams"][team] = entries
+    idx_path = os.path.join(dst_root, "index.json")
+    old = None
+    if os.path.exists(idx_path):
+        try:
+            old = rj(idx_path)
+        except ValueError:
+            old = None
+    if isinstance(old, dict) and old.get("teams") == index["teams"] and old.get("updated_at"):
+        index["updated_at"] = old["updated_at"]  # unchanged content: keep the file byte-identical
+    else:
+        index["updated_at"] = zulu(dt.datetime.now(UTC))
+    if old != index or not os.path.exists(idx_path):
+        wj(idx_path, index)
+    if removed:
+        log(f"research: removed stale published files: {', '.join(removed)}")
+    return {"published": published, "skipped": skipped, "removed": removed,
+            "per_team": {t: len(v) for t, v in index["teams"].items()}}
+
 # ---------------------------------------------------------------- git
 def git(repo, *args, check=True):
     r = subprocess.run(["git", "-C", repo, *args], capture_output=True, text=True)
@@ -1669,6 +1882,14 @@ def run(args, repo, inbox, slot, now, sess, run_id, summary):
     if new_eod:
         with open(eod_path, "a") as f:
             f.write(json.dumps(new_eod) + "\n")
+    # ---- team research publishing (Amendment 10): display-only; a failure here never fails the run
+    try:
+        summary["research"] = sync_research(repo, inbox_root=inbox)
+        log(f"research sync OK (Amendment 10, display-only): {summary['research']}")
+    except Exception as e:
+        summary["research"] = {"error": str(e)}
+        log(f"WARNING research sync failed (display-only, run continues): {e}")
+
     log_path = os.path.join(repo, "runs", f"{run_id}.log")
     os.makedirs(os.path.dirname(log_path), exist_ok=True)
     with open(log_path, "w") as f:
