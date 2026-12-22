@@ -28,10 +28,12 @@ from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/New_York")
 UTC = dt.timezone.utc
 PO_BOT = "project-overseer-delta"
-TEAMS = ["team1", "team2", "team3", "team4"]
+DAY0_TEAMS = ["team1", "team2", "team3", "team4"]
+TEAMS = ["team1", "team2", "team3", "team4", "team5"]
 TEAM_START_CASH = 250000.0
 MASTER_START = 1000000.0
-NAME_LIMITS = {"team1": 8, "team2": 12, "team3": None, "team4": 10}
+NAME_LIMITS = {"team1": 8, "team2": 12, "team3": None, "team4": 10, "team5": None}
+TEAM_INCEPTION_BASELINE = {"team5": "2026-12-22"}  # prior EOD close before 2026-12-23 funding (Amendment 9)
 POSITION_LIMIT = 0.30
 TOL = 0.01
 BENCH = "^SP500TR"
@@ -515,6 +517,50 @@ class Pricer:
 
 
 # ---------------------------------------------------------------- ledger replay
+def _fetch_wma200_from_yf(yf_ticker, t):
+    """Return (wma200, n_weeks, last_week_iso) from Yahoo Finance last 200 weekly closes."""
+    def f():
+        h = yf_ticker.history(period="5y", interval="1wk", raise_errors=True)
+        if h is None or len(h) == 0:
+            raise RuntimeError(f"{t}: empty Yahoo weekly history response")
+        return h
+    h = yf_retry(f, tries=3)
+    closes = h["Close"].dropna()
+    if len(closes) < 200:
+        raise RuntimeError(f"{t}: only {len(closes)} weekly closes available (< 200 required for 200WMA)")
+    last200 = closes.iloc[-200:]
+    wma = float(last200.mean())
+    last_wk = last200.index[-1].date().isoformat()
+    return wma, len(last200), last_wk
+
+
+def _pricer_wma200(self, t):
+    if not hasattr(self, "cache_wma200"):
+        self.cache_wma200 = {}
+    if t not in self.cache_wma200:
+        self.cache_wma200[t] = _fetch_wma200_from_yf(self._yf(t), t)
+    return self.cache_wma200[t]
+
+
+Pricer.wma200 = _pricer_wma200
+
+
+def check_team5_buy_guard(team, action, ticker, slot, fill_price, pricer):
+    """Amendment 9 guard for Team 5 non-SPCX buys. Returns (reasons, notes, meta)."""
+    if team != "team5" or action != "BUY" or ticker == "SPCX":
+        return [], [], {}
+    if slot not in ("1230", "1630"):
+        return ["Team 5 200WMA buys are only permitted at the 12:30 or 16:30 ET runs (Amendment 9)"], [], {}
+    try:
+        wma, n_wks, last_wk = pricer.wma200(ticker)
+    except Exception as e:
+        return [f"200-week moving average unavailable for {ticker} ({e}); cannot approve Team 5 buy (Amendment 9)"], [], {}
+    meta = {"wma200": round(wma, 4), "wma200_weeks": n_wks, "wma200_as_of": last_wk}
+    if fill_price > wma + 1e-9:
+        return [f"fill price {fill_price:.2f} exceeds 200-week moving average {wma:.2f} (200 weekly closes through {last_wk}; Amendment 9)"], [], meta
+    return [], [f"200WMA verified: fill {fill_price:.2f} <= 200WMA {wma:.2f} (200 weekly closes through {last_wk})"], meta
+
+
 def read_ledger(path):
     lines = []
     with open(path) as f:
@@ -540,10 +586,18 @@ def replay(lines, before=None):
             continue
         a = ln["action"]
         if a == "DAY0_INIT":
-            # Day-0 locked balance: 4 x 250000 team sleeves, 0 unallocated (Amendment 3)
-            for t in TEAMS:
+            # Day-0 locked balance: 4 x 250000 original team sleeves, 0 unallocated (Amendment 3)
+            for t in DAY0_TEAMS:
                 st[t]["cash"] += TEAM_START_CASH
-            unalloc += float(ln["size"]) - TEAM_START_CASH * len(TEAMS)
+            unalloc += float(ln["size"]) - TEAM_START_CASH * len(DAY0_TEAMS)
+            continue
+        if a == "CAPITAL_ADD":
+            team = ln.get("team")
+            cd = float(ln.get("cash_delta", 0) or 0)
+            if team in st:
+                st[team]["cash"] = r2(st[team]["cash"] + cd)
+            else:
+                unalloc = r2(unalloc + cd)
             continue
         team = ln.get("team")
         if team not in st:
@@ -677,51 +731,71 @@ def compute_performance(eod, current, inception_date, bench_baseline):
     today = dt.date.fromisoformat(current["date"])
     keys = ["account"] + TEAMS
     pts = [p for p in eod if p["date"] < current["date"]]
-
-    def ref_before(start):  # last EOD point strictly before `start` date
-        c = [p for p in pts if dt.date.fromisoformat(p["date"]) < start]
-        return c[-1] if c else None
-
-    def ref_on_or_before(d):
-        c = [p for p in pts + [current] if dt.date.fromisoformat(p["date"]) <= d]
-        return c[-1] if c else None
-
-    incep = eod[0] if eod else None
     starts = {
         "1d": None,
         "mtd": today.replace(day=1),
         "qtd": dt.date(today.year, 3 * ((today.month - 1) // 3) + 1, 1),
         "ytd": dt.date(today.year, 1, 1),
     }
-    res = {k: {"returns": {}, "benchmark_returns": {}, "excess": {}, "period_details": {}} for k in keys}
-    for per in PERIODS + ["since_inception"]:
-        ref, basis, ann = None, "period", False
-        if incep is None:
-            ref = None
-        elif per == "since_inception":
-            ref, basis = incep, "since_inception"
-        elif per == "1d":
-            ref = pts[-1] if pts else None
-        elif per in starts:
-            ref = ref_before(starts[per])
-            if ref is None:
-                ref, basis = incep, "since_inception (period began before inception)"
-        else:
-            n = int(per[:-1])
-            try:
-                anchor = today.replace(year=today.year - n)
-            except ValueError:
-                anchor = today.replace(year=today.year - n, day=28)
-            if dt.date.fromisoformat(inception_date) <= anchor:
-                ref = ref_on_or_before(anchor)
-                ann = True
+
+    # Per-key inception baseline & history (supports later-funded teams such as team5 under Amendment 9)
+    k_meta = {}
+    for k in keys:
+        if k in TEAM_INCEPTION_BASELINE:
+            bdate = TEAM_INCEPTION_BASELINE[k]
+            b_matches = [p for p in eod if p["date"] <= bdate]
+            if b_matches:
+                bpt = b_matches[-1]
+                k_incep = {**bpt, "index": {**bpt.get("index", {}), k: 1.0}}
+                k_pts = [k_incep] + [p for p in pts if p["date"] > bpt["date"] and p.get("index", {}).get(k) is not None]
+                k_meta[k] = (k_incep, bpt["date"], k_pts)
             else:
-                ref = None  # not yet available; since_inception reported separately
-        for k in keys:
-            if ref is None or current["date"] == "" or ref.get("index", {}).get(k) is None:
+                k_meta[k] = (None, bdate, [])
+        else:
+            k_incep = eod[0] if eod else None
+            k_meta[k] = (k_incep, inception_date, pts)
+
+    res = {k: {"returns": {}, "benchmark_returns": {}, "excess": {}, "period_details": {}} for k in keys}
+    for k in keys:
+        k_incep, k_inc_date, k_pts = k_meta[k]
+
+        def ref_before(start):
+            c = [p for p in k_pts if dt.date.fromisoformat(p["date"]) < start]
+            return c[-1] if c else None
+
+        def ref_on_or_before(d):
+            c = [p for p in k_pts + [current] if dt.date.fromisoformat(p["date"]) <= d]
+            return c[-1] if c else None
+
+        for per in PERIODS + ["since_inception"]:
+            ref, basis, ann = None, "period", False
+            if k_incep is None:
+                ref = None
+            elif per == "since_inception":
+                ref, basis = k_incep, "since_inception"
+            elif per == "1d":
+                ref = k_pts[-1] if k_pts else None
+            elif per in starts:
+                ref = ref_before(starts[per])
+                if ref is None:
+                    ref, basis = k_incep, "since_inception (period began before inception)"
+            else:
+                n = int(per[:-1])
+                try:
+                    anchor = today.replace(year=today.year - n)
+                except ValueError:
+                    anchor = today.replace(year=today.year - n, day=28)
+                if dt.date.fromisoformat(k_inc_date) <= anchor:
+                    ref = ref_on_or_before(anchor)
+                    ann = True
+                else:
+                    ref = None  # not yet available; since_inception reported separately
+            cur_idx = current.get("index", {}).get(k)
+            ref_idx = ref.get("index", {}).get(k) if ref else None
+            if ref is None or current["date"] == "" or cur_idx is None or ref_idx is None:
                 r = b = None
             else:
-                r = current["index"][k] / ref["index"][k] - 1
+                r = cur_idx / ref_idx - 1
                 b = (current["sp500tr"] / ref["sp500tr"] - 1) if (ref.get("sp500tr") and current.get("sp500tr")) else None
                 days = (today - dt.date.fromisoformat(ref["date"])).days
                 if ann and days > 0:
@@ -730,17 +804,16 @@ def compute_performance(eod, current, inception_date, bench_baseline):
             res[k]["returns"][per] = None if r is None else round(r, 8)
             res[k]["benchmark_returns"][per] = None if b is None else round(b, 8)
             res[k]["excess"][per] = None if (r is None or b is None) else round(r - b, 8)
-            res[k]["period_details"][per] = None if ref is None else {
+            res[k]["period_details"][per] = None if (ref is None or r is None) else {
                 "from_date": ref["date"], "to": current["as_of"], "basis": basis, "annualized": ann}
-        if per == "since_inception" and incep is not None:
-            days = (today - dt.date.fromisoformat(incep["date"])).days
-            for k in keys:
-                rr = res[k]["returns"]["since_inception"]
-                bb = res[k]["benchmark_returns"]["since_inception"]
-                res[k]["since_inception_annualized"] = {
-                    "return": round(annualize(rr, days), 8) if (rr is not None and days >= 365) else None,
-                    "benchmark": round(annualize(bb, days), 8) if (bb is not None and days >= 365) else None,
-                    "note": "annualized only once >= 365 calendar days of history"}
+        if k_incep is not None:
+            days = (today - dt.date.fromisoformat(k_incep["date"])).days
+            rr = res[k]["returns"]["since_inception"]
+            bb = res[k]["benchmark_returns"]["since_inception"]
+            res[k]["since_inception_annualized"] = {
+                "return": round(annualize(rr, days), 8) if (rr is not None and days >= 365) else None,
+                "benchmark": round(annualize(bb, days), 8) if (bb is not None and days >= 365) else None,
+                "note": "annualized only once >= 365 calendar days of history"}
     return res
 
 
@@ -910,7 +983,7 @@ def check_protected_integrity(repo):
     p = os.path.join(repo, "performance.json")
     o = load(p)
     keys(p, o, PERF_KEYS)
-    if not isinstance(o["account"], dict) or not isinstance(o["teams"], dict) or set(TEAMS) - set(o["teams"]):
+    if not isinstance(o["account"], dict) or not isinstance(o["teams"], dict) or set(DAY0_TEAMS) - set(o["teams"]):
         bad(p, "account/teams sections malformed")
     snaps = [os.path.join(repo, "snapshot_latest.json")] + sorted(glob.glob(os.path.join(repo, "snapshots", "*.json")))
     for p in snaps:
@@ -1335,11 +1408,14 @@ def run(args, repo, inbox, slot, now, sess, run_id, summary):
                 sizing = f"notional_usd {p['notional_usd']} (fractional, floor 1e-6)"
         cash = st[team]["cash"]
         held = st[team]["pos"].get(tk, {}).get("shares", 0.0)
-        reasons, notes = [], []
+        reasons, notes, guard_meta = [], [], {}
         if a == "SELL":
             if shares > held + 1e-9:
                 reasons.append(f"sell {shares} > held {held} (no shorting)")
         else:
+            g_reasons, g_notes, guard_meta = check_team5_buy_guard(team, a, tk, slot, price, pricer)
+            reasons.extend(g_reasons)
+            notes.extend(g_notes)
             cost = r2(shares * price)
             if cost > cash + 1e-9:
                 if p.get("allow_reduce_shares_to_cash") and sizing == "shares":
@@ -1366,10 +1442,10 @@ def run(args, repo, inbox, slot, now, sess, run_id, summary):
                 if lim and names_after > lim:
                     reasons.append(f"{names_after} names would exceed {team} limit of {lim} (Amendment 4)")
         if reasons:
-            decide(p, origin, "rejected", reasons, decision_price=price, price_source=src)
+            decide(p, origin, "rejected", reasons, decision_price=price, price_source=src, **guard_meta)
             continue
         amount = r2(shares * price)
-        extra = dict(proposal_id=p["proposal_id"], sizing=sizing, **chain)
+        extra = dict(proposal_id=p["proposal_id"], sizing=sizing, **chain, **guard_meta)
         if p["proposal_id"] in overrides:
             extra["override"] = overrides[p["proposal_id"]]
         if a == "BUY":
@@ -1465,9 +1541,29 @@ def run(args, repo, inbox, slot, now, sess, run_id, summary):
             current = None
     else:
         last = eod[-1]
-        idx = {k: last["index"][k] * (vals[k] / last["values"][k]) if last["values"][k] else None for k in vals}
+        last_as_of = parse_ts(last["as_of"])
+        flows = {k: 0.0 for k in vals}
+        for ln in all_lines:
+            if ln.get("action") == "CAPITAL_ADD" and parse_ts(ln["timestamp"]) > last_as_of:
+                cd = float(ln.get("cash_delta", 0) or 0)
+                flows["account"] = r2(flows["account"] + cd)
+                tm = ln.get("team")
+                if tm in flows:
+                    flows[tm] = r2(flows[tm] + cd)
+        idx = {}
+        for k in vals:
+            prev_val = float(last["values"].get(k, 0.0) or 0.0)
+            prev_idx = last["index"].get(k)
+            fl = flows.get(k, 0.0)
+            denom = prev_val + fl
+            if prev_idx is not None and denom > 0:
+                idx[k] = prev_idx * (vals[k] / denom)
+            elif prev_val == 0.0 and fl > 0 and vals[k] > 0:
+                idx[k] = vals[k] / fl
+            else:
+                idx[k] = None
         current = {"date": sdate.isoformat(), "run_id": run_id, "as_of": ts_now, "values": vals,
-                   "flows": {k: 0.0 for k in vals}, "index": idx, "sp500tr": bench[BENCH][0],
+                   "flows": flows, "index": idx, "sp500tr": bench[BENCH][0],
                    "sp500tr_source": bench[BENCH][1]}
         if slot == "1630" and last["date"] < sdate.isoformat():
             new_eod = current
@@ -1489,14 +1585,16 @@ def run(args, repo, inbox, slot, now, sess, run_id, summary):
         "benchmark_current": {"level": bench[BENCH][0], "source": bench[BENCH][1]},
         "method": ("Time-weighted return: a value index is chain-linked between end-of-day (16:30 ET) "
                    "valuation points, index_t = index_(t-1) * V_t / (V_(t-1) + external_flows); intra-day runs "
-                   "extend the index from the last EOD point. Teams have no external flows after Day 0 "
-                   "(Amendment 7), dividends/trades are internal. Period return = index_now / index_ref - 1 "
-                   "where ref = last EOD point before the period start (1d: previous session close; MTD/QTD/YTD: "
-                   "prior month/quarter/year end, or inception if later). 1y/3y/5y/10y are annualized and null "
-                   "until that much history exists; since_inception is always reported (cumulative). Benchmark "
-                   "uses ^SP500TR levels at the same reference points. See CONVENTIONS.md."),
+                   "extend the index from the last EOD point. External capital additions (e.g. Amendment 9 Team 5 "
+                   "funding) flow through external_flows; dividends/trades are internal. Period return = "
+                   "index_now / index_ref - 1 where ref = last EOD point before the period start (1d: previous "
+                   "session close; MTD/QTD/YTD: prior month/quarter/year end, or inception if later). 1y/3y/5y/10y "
+                   "are annualized and null until that much history exists; since_inception is always reported "
+                   "(cumulative). Benchmark uses ^SP500TR levels at the same reference points. See CONVENTIONS.md."),
         "note": perf_note,
-        "account": {"starting_value": MASTER_START, "current_value": vals["account"], **res["account"]},
+        "account": {"starting_value": r2(sum(float(ln["size"]) for ln in all_lines if ln.get("action") == "DAY0_INIT")
+                                         + sum(float(ln.get("cash_delta", 0) or 0) for ln in all_lines if ln.get("action") == "CAPITAL_ADD")),
+                    "current_value": vals["account"], **res["account"]},
         "teams": {t: {"starting_value": TEAM_START_CASH, "current_value": vals[t], **res[t]} for t in TEAMS},
     }
 
