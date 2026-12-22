@@ -137,7 +137,7 @@
       <h2>Realized Positions (sales)</h2>
       <div class="muted small" style="margin-bottom:8px">From ledger.jsonl lines with action SELL. Realized G/L = proceeds (cash_delta) &minus; cost basis removed (|cost_basis_delta|, the pro-rata average cost of the shares sold). Dates in ET.</div>
       <div class="tab-controls">
-        <label>Team <select id="realizedTeam"><option value="">All teams</option><option value="team1">Team 1</option><option value="team2">Team 2</option><option value="team3">Team 3</option><option value="team4">Team 4</option></select></label>
+        <label>Team <select id="realizedTeam"><option value="">All teams</option><option value="team1">Team 1</option><option value="team2">Team 2</option><option value="team3">Team 3</option><option value="team4">Team 4</option><option value="team5">Team 5</option></select></label>
         <label>Ticker <input type="search" id="realizedTicker" placeholder="e.g. AMZN" size="10" autocomplete="off" style="background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:5px 8px;font:inherit"></label>
         <button type="button" id="realizedOrder">Order</button>
       </div>
@@ -150,7 +150,7 @@
       <h2>Dividends</h2>
       <div class="muted small" style="margin-bottom:8px">From ledger.jsonl lines with action DIVIDEND. Booked to team cash on the ex-date (Amendment 2). Dates in ET.</div>
       <div class="tab-controls">
-        <label>Team <select id="divTeam"><option value="">All teams</option><option value="team1">Team 1</option><option value="team2">Team 2</option><option value="team3">Team 3</option><option value="team4">Team 4</option></select></label>
+        <label>Team <select id="divTeam"><option value="">All teams</option><option value="team1">Team 1</option><option value="team2">Team 2</option><option value="team3">Team 3</option><option value="team4">Team 4</option><option value="team5">Team 5</option></select></label>
         <label>Ticker <input type="search" id="divTicker" placeholder="e.g. PG" size="10" autocomplete="off" style="background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:5px 8px;font:inherit"></label>
         <button type="button" id="divOrder">Order</button>
       </div>
@@ -161,19 +161,20 @@
   <footer>
     <div id="priceStatus">Live prices: not yet fetched.</div>
     <div id="committedStatus"></div>
-    <div>Data comes from the JSON files committed to this repository (snapshot_latest.json, performance.json, prices.json, teams/team1&ndash;4, ledger.jsonl). Live quotes are best-effort and display-only: your browser asks Yahoo Finance directly or through a public CORS proxy, and a live quote older than the staleness limit is dropped. Live values never feed the ledger. Price order: live (fresh) &rarr; committed (newest of holdings last_price / prices.json) &rarr; cost basis (flagged).</div>
+    <div>Data comes from the JSON files committed to this repository (snapshot_latest.json, performance.json, prices.json, teams/team1&ndash;5, ledger.jsonl). Live quotes are best-effort and display-only: your browser asks Yahoo Finance directly or through a public CORS proxy, and a live quote older than the staleness limit is dropped. Live values never feed the ledger. Price order: live (fresh) &rarr; committed (newest of holdings last_price / prices.json) &rarr; cost basis (flagged).</div>
     <div>Note: GitHub Pages caches files for up to 10 minutes (max-age=600), so a new commit can take up to ~10 minutes to appear here.</div>
   </footer>
 </div>
 <script>
 "use strict";
 (function(){
-  var TEAMS = ["team1","team2","team3","team4"];
+  var TEAMS = ["team1","team2","team3","team4","team5"];
   var TEAM_NAMES = {
     team1:"Team 1 — High-conviction concentrated growth",
     team2:"Team 2 — Quality compounders / wide-moat",
     team3:"Team 3 — Factor / systematic",
-    team4:"Team 4 — Thematic / macro overlay"
+    team4:"Team 4 — Thematic / macro overlay",
+    team5:"Team 5 — SpaceX + S&P 500 200WMA"
   };
   var PERIODS = [["1d","1 Day"],["mtd","MTD"],["qtd","QTD"],["ytd","YTD"],["1y","1 Year"],["3y","3 Year"],["5y","5 Year"],["10y","10 Year"],["since_inception","Since Inception"]];
   var PERIOD_ALIASES = {"1d":["1d","1_day","day"],"mtd":["mtd","month"],"qtd":["qtd","quarter"],"ytd":["ytd","year_to_date"],"1y":["1y","1yr","1_year"],"3y":["3y","3yr","3_year"],"5y":["5y","5yr","5_year"],"10y":["10y","10yr","10_year"],"since_inception":["since_inception","inception","si"]};
@@ -990,7 +991,8 @@
     TEAMS.forEach(function(t){
       jobs.push(loadJSON("teams/"+t+"/holdings.json"), loadJSON("teams/"+t+"/cash.json"), loadJSON("teams/"+t+"/value.json"));
     });
-    jobs.push(loadJSON("ledger.jsonl", parseJSONL));   // index 15
+    var ledgerIdx = jobs.length;
+    jobs.push(loadJSON("ledger.jsonl", parseJSONL));
     return Promise.all(jobs).then(function(res){
       function note(r, optional){
         if (r.ok) return;
@@ -1018,7 +1020,7 @@
         state.teams[t] = { holdings:holdings, holdingsStatus:hs, holdingsMsg:h.msg, cash:cash, value:value, teamWarnings:tw };
         tw.forEach(function(w){ state.warnings.push(t + ": " + w); });
       });
-      var lg = res[15];
+      var lg = res[ledgerIdx];
       note(lg);
       state.ledger = lg.data || null;
       if (state.ledger && state.ledger.bad.length) state.warnings.push("ledger.jsonl: " + state.ledger.bad.length + " malformed line(s) skipped (line " + state.ledger.bad.slice(0, 10).join(", ") + (state.ledger.bad.length > 10 ? ", …" : "") + ").");
