@@ -58,3 +58,45 @@ Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.
 - **No additions to tomorrow's buy list:** Tomorrow's plan remains unchanged at `SPCX` ($50,000 at 09:00 ET), `INTU` ($15,000 starter), and `BKNG` ($15,000 starter) at 12:30 / 16:30 ET (if fills <= 200WMA), preserving **$170,000 (68.0%) in cash**.
 - **Added to Secondary Watchlist (`WATCH`):** `KMB` (eligible -10.4% below 200WMA; Gordon FV $148.35 at 6.11% WACC / -1.5% implied CAGR, but Exit-Mult FV $113.20 (+10.6% MoS) and RI FV $87.77 lag while Kenvue integration & $19.6B net debt settle) and `GEHC` (+2.5% above 200WMA; Gordon FV $95.63, +1.5% implied CAGR).
 - **Clear `PASS`es:** `LOW`, `TXT`, `MCD`, `PPG`, `HD`, `SPGI` (ex-Mobility + $5.5B DJI minority interest), and `BA` ($25.2B net debt, negative FCF, +17.5% implied CAGR) all fail to offer a sufficient margin of safety at 5.01% Treasury yields.
+
+## Batch 3 - 5 Additional S&P 500 Names (2026-12-22 Close)
+
+Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%) to `NOC`, `WM`, `UNP`, `ISRG`, and `LMT`. 200WMA status is taken from `sp500_200wma_2026-12-22.csv`. Yahoo betas for `NOC` (-0.13) and `LMT` (0.10) were floored at a 0.50 defense-peer beta. `WM` reflects post-Stericycle debt (~$23.1B net); `UNP` is modeled standalone because the Norfolk Southern merger is still pending STB review.
+
+| Ticker | 200WMA Status | Close | WACC (DRP) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `LMT` | Above (+29.4%) | $614.74 | 7.30% (+0.50%) | $621.79 (+1.1%) | $592.28 (12x) | $425.94 | +5.2% | 7.8% / 4.4% | 4.7% | 15.9x (15.6x) | **PASS** |
+| `WM` | Above (+18.2%) | $237.75 | 6.37% (+0.25%) | $192.72 (-23.4%) | $196.64 (14x) | $107.95 | +7.0% | 5.2% / 8.6% | 2.8% | 14.9x (16.3x) | **PASS** |
+| `NOC` | Above (+15.7%) | $577.40 | 7.14% (+0.50%) | $415.97 (-38.8%) | $450.38 (12x) | $297.50 | +9.2% | 5.8% / 4.7% | 3.9% | 13.1x (15.9x) | **PASS** |
+| `UNP` | Above (+23.9%) | $284.78 | 8.27% (+0.35%) | $145.27 (-96.0%) | $205.60 (13x) | $116.79 | +15.2% | 8.9% / 0.1% | 3.3% | 14.8x (13.8x) | **PASS** |
+| `ISRG` | Watch 0-5% (+0.4%) | $431.72 | 11.57% (+0.50%) | $116.07 (-271.9%) | $267.13 (24x) | $102.48 | +33.1% | 15.2% / 17.4% | 1.1% | 32.6x (16.4x) | **PASS** |
+
+### Batch 3 Takeaways & Portfolio Impact
+- **None of the 5 is at or below its 200WMA**, so none is eligible for a non-SPCX buy tomorrow. `ISRG` is the closest, +0.4% above its 200WMA.
+- **`LMT`** is roughly fairly valued on Gordon ($621.79, +1.1% MoS) with a +5.2% implied 10y CAGR, but it trades +29.4% above its 200WMA and its exit-multiple FV ($592.28) is below price: `PASS` for now.
+- **`WM`, `NOC`, `UNP`, `ISRG`** are `PASS`: reverse DCFs imply growth above consensus/history (`UNP` +15.2%, `NOC` +9.2%, `WM` +7.0%), and `ISRG` prices in +33.1% 10y revenue CAGR at 32.6x EV/EBITDA.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 4 - 5 Additional S&P 500 Names (2026-12-22 Close)
+
+Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%) to `GD`, `HON`, `MDT`, `SYK`, and `COST`. 200WMA status is from `sp500_200wma_2026-12-22.csv`.
+
+**Perimeter adjustments:**
+- `HON`: Solstice Advanced Materials was spun off in Oct 2025 and Honeywell Aerospace (`HONA`, 28 weekly closes, no 200WMA) on Jun 29, 2026. The remaining Honeywell Technologies is modeled on its post-spin ~$20.15B 2026 revenue base, not the $37.4B FY2025 pre-spin revenue. Consensus uses the +1y rate (+1.7%) because the headline 0y -46% is the separation step-down. FCF yield uses post-spin Q3 2026 FCF (~$688M) annualized.
+- `MDT`: the MiniMed (Diabetes) split-off closed Oct 15, 2026. The baseline is FY2026 revenue $36.36B less ~$3.1B Diabetes = ~$33.26B. Diabetes operating income was about breakeven.
+- `GD`: Yahoo beta 0.31 was floored at a 0.50 defense-peer beta.
+- `HON` and `MDT` 200WMAs include pre-separation weekly closes, so they are not strictly comparable.
+
+| Ticker | 200WMA Status | Close | WACC (DRP) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `MDT` | Above (+13.2%) | $93.10 | 7.15% (+0.25%) | $94.41 (+1.4%) | $86.56 (12x) | $72.57 | +3.5% | 1.8% / 5.2% | 4.3% | 13.0x (14.0x) | **PASS** |
+| `GD` | Above (+32.6%) | $378.31 | 7.28% (+0.35%) | $350.04 (-8.1%) | $343.09 (13x) | $258.51 | +5.8% | 6.7% / 10.1% | 3.7% | 15.7x (14.4x) | **PASS** |
+| `SYK` | Eligible (-11.3%) | $291.99 | 7.94% (+0.25%) | $228.52 (-27.8%) | $241.95 (14x) | $167.17 | +9.2% | 6.9% / 10.8% | 3.6% | 16.4x (14.0x) | **PASS** |
+| `HON` | Above (+12.9%) | $229.11 | 8.16% (+0.35%) | $113.66 (-101.6%) | $132.99 (13x) | $94.97 | +13.6% | 1.7% / 1.8% | 3.8% | 9.3x (21.0x) | **PASS** |
+| `COST` | Above (+29.9%) | $1047.70 | 8.43% (+0.00%) | $465.21 (-125.2%) | $784.52 (22x) | $356.61 | +18.6% | 8.5% / 7.8% | 1.8% | 31.2x (12.3x) | **PASS** |
+
+### Batch 4 Takeaways & Portfolio Impact
+- **`SYK`** is the only eligible name (-11.3% below its 200WMA), but it fails valuation: Gordon FV $228.52 (-27.8% MoS), exit FV $241.95, RI FV $167.17, and implied 10y CAGR +9.2% vs 6.9% consensus. `PASS`.
+- **`MDT`** (post-MiniMed) is roughly fairly valued on Gordon ($94.41, +1.4% MoS) but its exit-multiple FV ($86.56) is below price and it trades +13.2% above its 200WMA. `PASS`.
+- **`GD`** (+32.6% above 200WMA, -8.1% Gordon MoS), **`HON`** (post-spin, implied +13.6% 10y CAGR vs ~1.7% consensus) and **`COST`** (+29.9% above 200WMA, 31x EV/EBITDA, implied +18.6% CAGR) are `PASS`.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.

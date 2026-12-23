@@ -1,0 +1,334 @@
+{
+  "kind": "dcf",
+  "ticker": "MDT",
+  "company": "Medtronic plc",
+  "industry": "Medical Devices (ex-Diabetes / MiniMed)",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "MDT 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "PASS: Price $93.10 vs 200WMA $82.22 (+13.2%). Gordon FV $94.41 (+1.4% MoS), Exit-Mult FV $86.56, RI FV $72.57. Reverse DCF implies 3.5% 10y CAGR.",
+  "market_data": {
+    "current_price": 93.1,
+    "wma200": 82.22,
+    "below_200wma": false,
+    "pct_vs_200wma": 13.24,
+    "shares_outstanding_m": 1226.4,
+    "market_cap_m": 114177.4,
+    "total_debt_m": 27361.0,
+    "cash_m": 7732.0,
+    "net_debt_m": 19629.0,
+    "minority_interest_m": 0.0,
+    "invested_capital_m": 78385.0,
+    "book_equity_m": 50232.0
+  },
+  "assumptions": {
+    "model_type": "FCFF_Driver_PostSpin",
+    "projection_years": 10,
+    "discount_rate_pct": 7.15,
+    "terminal_growth_pct": 2.5,
+    "terminal_multiple": 12.0,
+    "terminal_multiple_type": "EV/EBITDA",
+    "base_10y_rev_cagr_pct": 3.57,
+    "normalized_base": {
+      "baseline_revenue_m": 33264.0,
+      "hist_3y_rev_cagr_pct": 5.21,
+      "consensus_rev_growth_pct": 1.8,
+      "norm_3y_gaap_om_pct": 18.44,
+      "latest_fcf_m": 5426.0,
+      "latest_fcf_ex_sbc_m": 4969.0,
+      "norm_3y_fcf_ex_sbc_m": 4844.0
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 0.566,
+      "disruption_premium_pct": 0.25,
+      "ke_pct": 7.67,
+      "kd_pretax_pct": 5.96,
+      "kd_aftertax_pct": 5.01,
+      "equity_weight_pct": 80.7,
+      "debt_weight_pct": 19.3,
+      "wacc_pct": 7.15,
+      "beta_raw": 0.566,
+      "beta_floor_applied": false
+    },
+    "industry_notes": "Medtronic completed the MiniMed (Diabetes) split-off on Oct 15, 2026. FY2026 (Apr) revenue $36.36B included ~$3.1B Diabetes, so the baseline is reset to ~$33.26B ex-Diabetes. Diabetes operating income was ~breakeven (~$49M), so ex-Diabetes EBITA margin is ~24.5% (after SBC, adding back ~$1.8B/yr M&A amort). Split-off exchanged MiniMed shares for MDT shares (up to ~49-55M), but Yahoo share count (1,226.4M) is used as reported. Latest net debt ~$19.3B ($28.2B debt - $8.8B cash) plus ~$0.6B minority interest. MDT 200WMA spans pre-separation history. +25 bps separation/execution premium."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 4.5,
+      "revenue_m": 34760.9,
+      "ebita_margin_pct": 24.57,
+      "ebit_or_ebitda_m": 9688.1,
+      "ebita_m": 8541.0,
+      "nopat_m": 7174.4,
+      "reinvestment_m": 1826.0,
+      "reinvestment_rate_pct": 25.5,
+      "roic_pct": 9.2,
+      "fcf_m": 5348.4,
+      "pv_fcf_m": 4991.5,
+      "invested_capital_m": 80211.0,
+      "eva_m": 1569.9
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 4.2,
+      "revenue_m": 36220.8,
+      "ebita_margin_pct": 24.63,
+      "ebit_or_ebitda_m": 10115.5,
+      "ebita_m": 8920.2,
+      "nopat_m": 7493.0,
+      "reinvestment_m": 1814.6,
+      "reinvestment_rate_pct": 24.2,
+      "roic_pct": 9.3,
+      "fcf_m": 5678.3,
+      "pv_fcf_m": 4945.8,
+      "invested_capital_m": 82025.6,
+      "eva_m": 1757.9
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 4.11,
+      "revenue_m": 37708.6,
+      "ebita_margin_pct": 24.68,
+      "ebit_or_ebitda_m": 10550.8,
+      "ebita_m": 9306.4,
+      "nopat_m": 7817.3,
+      "reinvestment_m": 1895.7,
+      "reinvestment_rate_pct": 24.2,
+      "roic_pct": 9.5,
+      "fcf_m": 5921.7,
+      "pv_fcf_m": 4813.6,
+      "invested_capital_m": 83921.3,
+      "eva_m": 1952.5
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 3.96,
+      "revenue_m": 39200.3,
+      "ebita_margin_pct": 24.73,
+      "ebit_or_ebitda_m": 10987.6,
+      "ebita_m": 9694.0,
+      "nopat_m": 8143.0,
+      "reinvestment_m": 1953.8,
+      "reinvestment_rate_pct": 24.0,
+      "roic_pct": 9.7,
+      "fcf_m": 6189.2,
+      "pv_fcf_m": 4695.3,
+      "invested_capital_m": 85875.1,
+      "eva_m": 2142.6
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 3.77,
+      "revenue_m": 40677.9,
+      "ebita_margin_pct": 24.78,
+      "ebit_or_ebitda_m": 11421.3,
+      "ebita_m": 10078.9,
+      "nopat_m": 8466.3,
+      "reinvestment_m": 1993.0,
+      "reinvestment_rate_pct": 23.5,
+      "roic_pct": 9.9,
+      "fcf_m": 6473.3,
+      "pv_fcf_m": 4583.1,
+      "invested_capital_m": 87868.2,
+      "eva_m": 2326.2
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 3.56,
+      "revenue_m": 42124.4,
+      "ebita_margin_pct": 24.82,
+      "ebit_or_ebitda_m": 11847.0,
+      "ebita_m": 10456.9,
+      "nopat_m": 8783.8,
+      "reinvestment_m": 2012.3,
+      "reinvestment_rate_pct": 22.9,
+      "roic_pct": 10.0,
+      "fcf_m": 6771.5,
+      "pv_fcf_m": 4474.4,
+      "invested_capital_m": 89880.5,
+      "eva_m": 2501.2
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 3.32,
+      "revenue_m": 43522.7,
+      "ebita_margin_pct": 24.87,
+      "ebit_or_ebitda_m": 12260.0,
+      "ebita_m": 10823.8,
+      "nopat_m": 9092.0,
+      "reinvestment_m": 2009.8,
+      "reinvestment_rate_pct": 22.1,
+      "roic_pct": 10.1,
+      "fcf_m": 7082.2,
+      "pv_fcf_m": 4367.4,
+      "invested_capital_m": 91890.3,
+      "eva_m": 2665.5
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 3.06,
+      "revenue_m": 44856.1,
+      "ebita_margin_pct": 24.91,
+      "ebit_or_ebitda_m": 12655.5,
+      "ebita_m": 11175.3,
+      "nopat_m": 9387.2,
+      "reinvestment_m": 1983.1,
+      "reinvestment_rate_pct": 21.1,
+      "roic_pct": 10.2,
+      "fcf_m": 7404.1,
+      "pv_fcf_m": 4261.2,
+      "invested_capital_m": 93873.4,
+      "eva_m": 2817.1
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 2.79,
+      "revenue_m": 46107.5,
+      "ebita_margin_pct": 24.96,
+      "ebit_or_ebitda_m": 13028.7,
+      "ebita_m": 11507.1,
+      "nopat_m": 9666.0,
+      "reinvestment_m": 1929.9,
+      "reinvestment_rate_pct": 20.0,
+      "roic_pct": 10.3,
+      "fcf_m": 7736.1,
+      "pv_fcf_m": 4155.2,
+      "invested_capital_m": 95803.2,
+      "eva_m": 2954.0
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 2.5,
+      "revenue_m": 47260.2,
+      "ebita_margin_pct": 25.0,
+      "ebit_or_ebitda_m": 13374.6,
+      "ebita_m": 11815.0,
+      "nopat_m": 9924.6,
+      "reinvestment_m": 1847.5,
+      "reinvestment_rate_pct": 18.6,
+      "roic_pct": 10.4,
+      "fcf_m": 8077.1,
+      "pv_fcf_m": 4048.9,
+      "invested_capital_m": 97650.8,
+      "eva_m": 3074.7
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 45336.4,
+    "pv_terminal_value_m": 90081.1,
+    "enterprise_value_m": 135417.6,
+    "equity_value_m": 115788.6,
+    "intrinsic_value_per_share": 94.41,
+    "margin_of_safety_pct": 1.4,
+    "exit_multiple_fv_low": 75.63,
+    "exit_multiple_fv_base": 86.56,
+    "exit_multiple_fv_high": 97.5,
+    "blended_fv": 90.48,
+    "residual_income_fv": 72.57,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 3.46,
+      "consensus_growth_pct": 1.8,
+      "hist_3y_cagr_pct": 5.21,
+      "credibility": "Moderate / Achievable"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 4.35,
+      "norm_fcf_yield_ex_sbc_pct": 4.24,
+      "peer_median_fcf_yield_pct": 3.7,
+      "ev_to_ebitda": 13.04,
+      "peer_median_ev_to_ebitda": 14.0,
+      "forward_pe": 14.76,
+      "peer_median_forward_pe": 14.6,
+      "peers": [
+        "SYK",
+        "BSX",
+        "ABT",
+        "BDX",
+        "GEHC"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 6.15,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 116.72
+    },
+    {
+      "wacc_pct": 6.15,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 125.63
+    },
+    {
+      "wacc_pct": 6.15,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 137.33
+    },
+    {
+      "wacc_pct": 7.15,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 89.83
+    },
+    {
+      "wacc_pct": 7.15,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 94.41
+    },
+    {
+      "wacc_pct": 7.15,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 100.07
+    },
+    {
+      "wacc_pct": 8.15,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 71.75
+    },
+    {
+      "wacc_pct": 8.15,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 74.29
+    },
+    {
+      "wacc_pct": 8.15,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 77.29
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 10.0,
+      "tv_m": 133746.0,
+      "pv_tv_m": 67043.9,
+      "ev_m": 112380.3,
+      "intrinsic_value": 75.63
+    },
+    "base": {
+      "multiple": 12.0,
+      "tv_m": 160495.2,
+      "pv_tv_m": 80452.6,
+      "ev_m": 125789.1,
+      "intrinsic_value": 86.56
+    },
+    "high": {
+      "multiple": 14.0,
+      "tv_m": 187244.4,
+      "pv_tv_m": 93861.4,
+      "ev_m": 139197.8,
+      "intrinsic_value": 97.5
+    }
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFF_Driver_PostSpin) at 7.15% WACC (Rf 5.01%, beta 0.57, ERP 4.25%, +0.25% risk premium). Gordon FV $94.41 (+1.4% MoS), Exit-EV/EBITDA (12.0x) FV $86.56 (-7.6% MoS), Competitive-Fade Residual Income FV $72.57 (-28.3% MoS). Reverse DCF implies 3.5% 10y CAGR vs 1.8% consensus and 5.2% 3y hist (Moderate / Achievable). Relative check: FCF-ex-SBC yield 4.4%, EV/EBITDA 13.0x vs peer med 14.0x, Fwd P/E 14.8x vs peer med 14.6x."
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/MDT",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}
