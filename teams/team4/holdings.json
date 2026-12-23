@@ -6,7 +6,7 @@
     "avg_cost": 334.37,
     "last_price": 388.94000244140625,
     "market_value": 20224.88,
-    "price_source": "Yahoo Finance AVGO official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/AVGO/history/)",
+    "price_source": "AVGO fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.084573
   },
   {
@@ -16,7 +16,7 @@
     "avg_cost": 534.0,
     "last_price": 577.4000244140625,
     "market_value": 21363.8,
-    "price_source": "Yahoo Finance NOC official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/NOC/history/)",
+    "price_source": "NOC fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.089336
   },
   {
@@ -26,7 +26,7 @@
     "avg_cost": 147.5666,
     "last_price": 134.92999267578125,
     "market_value": 26986.0,
-    "price_source": "Yahoo Finance NVDA official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/NVDA/history/)",
+    "price_source": "NVDA fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.112846
   },
   {
@@ -36,7 +36,7 @@
     "avg_cost": 193.34,
     "last_price": 206.83999633789062,
     "market_value": 32060.2,
-    "price_source": "Yahoo Finance RTX official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/RTX/history/)",
+    "price_source": "RTX fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.134065
   },
   {
@@ -46,7 +46,7 @@
     "avg_cost": 25.375217,
     "last_price": 25.020000457763672,
     "market_value": 28773.0,
-    "price_source": "Yahoo Finance SCHP official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/SCHP/history/)",
+    "price_source": "SCHP fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.120319
   },
   {
@@ -56,7 +56,7 @@
     "avg_cost": 210.034737,
     "last_price": 181.7100067138672,
     "market_value": 13809.96,
-    "price_source": "Yahoo Finance VRT official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/VRT/history/)",
+    "price_source": "VRT fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.057748
   },
   {
@@ -66,7 +66,7 @@
     "avg_cost": 55.72,
     "last_price": 55.25,
     "market_value": 19779.5,
-    "price_source": "Yahoo Finance XLF official close (daily Close, session 2026-12-22) @ 2026-12-22 close 16:00 ET (https://finance.yahoo.com/quote/XLF/history/)",
+    "price_source": "XLF fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
     "weight": 0.082711
   }
 ]

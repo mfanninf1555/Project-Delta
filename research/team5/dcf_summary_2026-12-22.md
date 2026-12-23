@@ -100,3 +100,127 @@ Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.
 - **`MDT`** (post-MiniMed) is roughly fairly valued on Gordon ($94.41, +1.4% MoS) but its exit-multiple FV ($86.56) is below price and it trades +13.2% above its 200WMA. `PASS`.
 - **`GD`** (+32.6% above 200WMA, -8.1% Gordon MoS), **`HON`** (post-spin, implied +13.6% 10y CAGR vs ~1.7% consensus) and **`COST`** (+29.9% above 200WMA, 31x EV/EBITDA, implied +18.6% CAGR) are `PASS`.
 - **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 5 - Defense/Nuclear Names: HII and BWXT (2026-12-22 Close)
+
+Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%) to `HII` and `BWXT`.
+
+- **S&P 500 membership:** `HII` is in `sp500_200wma_2026-12-22.csv` and the Wikipedia constituent list. **`BWXT` is NOT in either, so it is not an S&P 500 constituent and is ineligible for Team 5.** Its 200WMA was computed directly from `yf.Ticker("BWXT").history(period="5y", interval="1wk")` as the mean of the last 200 weekly closes ($123.35).
+- **Close prices:** Yahoo daily history returned NaN for the 2026-12-22 Close of both names. `HII` uses the screen CSV close ($317.49). `BWXT` uses the Yahoo quote `regularMarketPrice` ($137.54, timestamped 2026-12-22 16:00 ET).
+- **Betas:** `HII` Yahoo beta 0.16 was floored at the 0.50 defense-peer beta. `BWXT` Yahoo beta 0.75 needed no floor.
+
+| Ticker | S&P 500 Status | 200WMA Status | Close | WACC (DRP) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `HII` | Constituent | Above (+24.1%) | $317.49 | 7.10% (+0.50%) | $300.24 (-5.7%) | $298.73 (10.5x) | $222.89 | +5.9% | 7.8% / 5.3% | 5.9% | 12.1x (14.4x) | **PASS** |
+| `BWXT` | **Not in S&P 500** | Above (+11.5%) | $137.54 | 8.16% (+0.50%) | $58.79 (-134.0%) | $98.40 (17x) | $43.03 | +18.9% | 13.4% / 12.7% | 2.1% | 28.3x (15.0x) | **PASS** |
+
+### Batch 5 Takeaways & Portfolio Impact
+- **`HII`** is an S&P 500 constituent but trades +24.1% above its 200WMA. It is close to fair value (Gordon FV $300.24, -5.7% MoS; exit FV $298.73) with a +5.9% implied 10y CAGR. `PASS`.
+- **`BWXT`** is **not an S&P 500 constituent (ineligible)**. It also trades +11.5% above its 200WMA and is expensive: Gordon FV $58.79 (-134% MoS), 28.3x EV/EBITDA vs ~15x peer median, and implied 10y CAGR +18.9% vs 13.4% consensus. `PASS`.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 6 - Integrated Oil & Gas Majors: XOM and CVX (2026-12-22 Close)
+
+Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%) to `XOM` and `CVX`, with mid-cycle normalization for the commodity cycle.
+
+- **Closes verified:** screen CSV closes match the Yahoo quote (2026-12-22 ~16:03 ET), and the direct weekly-history 200WMA matches the CSV.
+- **`XOM` perimeter:** Pioneer closed May 2024. Mid-cycle baseline = 2023-2025 average revenue $332.6B (ex-2022 peak) and average EBIT margin 11.8%. 2026 is running above mid-cycle (consensus revenue +31%).
+- **`CVX` perimeter:** Hess closed Jul 18, 2025 (~301M shares issued; shares ~1.77B at YE2024 to ~1.98B at YE2025, now ~1.95B; minority interest ~$0.8B to ~$5.7B). FY2025 includes only ~5.5 months of Hess, so ~$6B was added for a full Hess year; baseline ~$195.6B, mid-cycle EBIT margin 10.7%.
+- **Capital intensity:** DD&A ~6-8% (`XOM`) and ~9-11% (`CVX`) of revenue, capex ~6.5-9.4%; incremental ROIC set at 13-14% fading to 11%.
+- **Betas / risk premium:** Yahoo betas `XOM` 0.19 and `CVX` 0.49 floored at 0.75; +75 bps commodity-cycle/energy-transition premium. Exit EV/EBITDA 6x/7x/8x.
+- **Consensus column** uses the +1y consensus growth rate, because 2026 consensus reflects an above-mid-cycle commodity year.
+
+| Ticker | 200WMA Status | Close | WACC (DRP) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons (+1y) / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `XOM` | Above (+37.1%) | $158.67 | 8.72% (+0.75%) | $85.35 (-85.9%) | $96.21 (7x) | $80.10 | +17.0% | -0.8% / -6.7% | 3.6% | 8.7x (5.8x) | **PASS** |
+| `CVX` | Above (+36.1%) | $208.29 | 8.61% (+0.75%) | $91.02 (-128.8%) | $112.66 (7x) | $93.53 | +20.6% | -5.2% / -7.8% | 4.1% | 7.5x (5.8x) | **PASS** |
+
+### Batch 6 Takeaways & Portfolio Impact
+- **`XOM`** trades +37.1% above its 200WMA and far above mid-cycle value: Gordon FV $85.35 (-85.9% MoS), exit FV $96.21, RI FV $80.10. The price implies +17.0% 10y revenue CAGR from a mid-cycle base. `PASS`.
+- **`CVX`** trades +36.2% above its 200WMA: Gordon FV $91.02 (-128.8% MoS), exit FV $112.66, RI FV $93.53, implied +20.6% 10y CAGR. `PASS`.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 7 - Industrials / Aerospace / Medtech: ETN, TDG, HEI, DHR, ABT, EMR, CAT, DE, PH, ITW (2026-12-22 Close)
+
+Applied the exact same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%, economic EBITA after GAAP SBC, ROIC-reinvestment consistency, reverse DCF, exit-multiple sensitivity, relative valuation, competitive-fade residual income).
+
+- **S&P 500 membership:** 9 of 10 are constituents. **`HEI` (HEICO) is NOT in the S&P 500** (absent from both `sp500_200wma_2026-12-22.csv` and the Wikipedia constituent list), so it is ineligible for Team 5. Its 200WMA ($254.86) was computed directly from Yahoo weekly closes (last 200). HEI is valued on 139.82M total economic shares (HEI common ~55.3M + HEI.A ~84.5M) at the HEI common close of $346.01.
+- **`CAT` captive finance:** 3Q26 supplemental consolidating balance sheet (Sep 30, 2026): Machinery, Power & Energy debt $10,650M less MP&E cash $7,102M = **industrial net debt $3,548M**. Excluded Cat Financial debt of $34,551M (consolidated net debt ~$37.3B).
+- **`DE` captive finance:** FY2026 supplemental consolidating balance sheet (Nov 1, 2026): Equipment Operations borrowings $9,316M less EO cash & securities $5,333M = **industrial net debt $3,983M**. Excluded Financial Services borrowings of $51,901M (consolidated net debt ~$52.7B).
+- **`CAT`/`DE` cycle normalization:** mid-cycle EBIT margins of 16.5% (CAT) and 17.0% (DE), below the 2023-24 peaks (20.2% / 24.2%); +35 bps cyclical premium.
+- **`TDG` negative book equity:** GAAP equity is -$10.0B (Sep 30, 2026), so residual income uses operating invested capital ($24.8B). Net debt of ~$32.6B is deducted in the equity bridge and reflected in the WACC weights. All outputs are finite.
+- **Other perimeter/normalization:** ETN uses 18.5% normalized margin (data-center/grid cycle; 2026 debt up to $20.9B on acquisitions); DHR post-Veralto bioprocessing recovery (27.0% -> 29.0%); EMR post-Copeland/NI/AspenTech automation perimeter (24.0%); ABT mid-cycle 21.3%; PH 22.5%; ITW 26.2%.
+
+| Ticker | S&P 500 | 200WMA Status | Close | WACC (DRP) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `ABT` | Yes | **At/below (-1.9%)** | $105.98 | 7.14% (+0.25%) | $93.90 (-12.9%) | $92.17 | $64.29 | +7.0% | 9.8% / 0.5% | 3.7% | 18.4x (14.0x) | **PASS** |
+| `TDG` | Yes | Above (+14.4%) | $1,275.79 | 7.87% (+0.35%) | $1,061.55 (-20.2%) | $1,270.54 | $588.90 | +8.6% | 11.1% / 17.0% | 2.5% | 19.1x (31.9x) | **PASS** |
+| `ITW` | Yes | Above (+12.9%) | $275.78 | 8.60% (+0.15%) | $147.72 (-86.7%) | $181.33 | $111.09 | +12.3% | 4.2% / 0.2% | 3.4% | 17.8x (17.8x) | **PASS** |
+| `DHR` | Yes | Above (+8.8%) | $237.43 | 8.11% (+0.25%) | $125.85 (-88.7%) | $157.93 | $96.94 | +14.3% | 7.3% / -2.7% | 3.0% | 22.9x (27.2x) | **PASS** |
+| `DE` | Yes | Above (+36.8%) | $630.77 | 8.93% (+0.35%) | $312.53 (-101.8%) | $363.91 | $296.20 | +17.6% | 8.0% / -4.5% | 1.8% | 27.4x (16.9x) | **PASS** |
+| `EMR` | Yes | Above (+38.6%) | $161.89 | 9.65% (+0.25%) | $71.10 (-127.7%) | $99.46 | $60.33 | +17.5% | 5.4% / 7.8% | 3.7% | 16.4x (22.7x) | **PASS** |
+| `ETN` | Yes | Above (+7.5%) | $329.44 | 9.46% (+0.25%) | $134.64 (-144.7%) | $198.67 | $104.75 | +19.6% | 16.7% / 9.8% | 2.8% | 21.0x (21.8x) | **PASS** |
+| `PH` | Yes | Above (+44.4%) | $942.06 | 9.36% (+0.25%) | $318.99 (-195.3%) | $444.88 | $257.15 | +20.6% | 12.8% / 4.1% | 3.1% | 22.7x (17.8x) | **PASS** |
+| `HEI` | **No (ineligible)** | Above (+35.8%) | $346.01 | 9.50% (+0.25%) | $109.73 (-215.3%) | $179.71 | $87.60 | +24.8% | 11.2% / 26.6% | 1.7% | 32.5x (22.2x) | **PASS** |
+| `CAT` | Yes | Above (+29.1%) | $574.32 | 12.09% (+0.35%) | $170.51 (-236.8%) | $241.08 | $164.00 | +30.7% | 14.2% / 4.4% | 2.8% | 17.8x (16.7x) | **PASS** |
+
+### Batch 7 Takeaways & Portfolio Impact
+- **No BUY or WATCH additions.** All 10 are PASS.
+- **`ABT`** is the only Batch 7 name at/below its 200WMA (-1.9%) and the closest to value, but it is still above intrinsic value: Gordon FV $93.90 (-12.9% MoS), exit FV $92.17, RI FV $64.29, 18.4x EV/EBITDA vs 14.0x peer median. `PASS`.
+- **`TDG`** is closest on the exit-multiple lens ($1,270.54, -0.4%), but Gordon ($1,061.55, -20.2%) and RI ($588.90) are lower, and it trades +14.4% above its 200WMA. `PASS`.
+- **`HEI`** is not an S&P 500 constituent (ineligible) and is expensive (32.5x EV/EBITDA, 47.8x forward P/E). `PASS`.
+- **`CAT`** looks deeply overvalued even with industrial-only net debt: WACC 12.09% (beta 1.65), implied 10y CAGR +30.7%. `PASS`.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 8 - Hyperscalers: GOOGL, AMZN, MSFT (2026-12-22 Close) - Matt's Segment-Level DCF + SOTP Model
+
+Matt confirmed on 2026-12-22 that he wants **his own model** used for the hyperscalers instead of our consolidated Batch 8 driver DCF. The figures below come from his workbook (`fundamentals/matt_hyperscaler_dcf_2026-12-22.xlsx`; sheets Dashboard, Inputs, AMZN, GOOGL, MSFT, Sensitivity, Notes), read by `dcf_hyperscalers_matt_model_2026-12-22.py`.
+
+- **Model:** segment-level 10-year forecasts (AMZN: AWS, Advertising, 3P seller services, Subscriptions, Online/stores/other; GOOGL: Search, YouTube, Network, Subscriptions/platforms/devices, Cloud, Other Bets; MSFT: Azure, M365 cloud, Licensing, Devices & Consumer). Segment EBITDA margins, depreciation from a net PP&E roll-forward (so AI capex lowers both FCF and EBIT), SBC treated as a real cost, mid-year discounting, and a value-driver terminal value (base terminal growth 3.5%, RONIC 15%).
+- **SOTP:** operating DCF + Anthropic / OpenAI / SpaceX and other stakes after liquidity discounts and 21% tax + cash less debt and claims.
+- **Scenarios:** Bear / Base / Bull weighted 25% / 50% / 25%, plus a +20% capex stress on the base case.
+- **Workbook vs Team 5 prices:** the workbook values against **21 Dec 2026** closes (AMZN $269.62, GOOGL $290.16, MSFT $458.76). The 200WMA eligibility gate uses the **2026-12-22** closes from `sp500_200wma_2026-12-22.csv`. All three are S&P 500 constituents and trade above their 200WMA.
+- **Superseded:** the prior consolidated Batch 8 values (AMZN Gordon $76.77, GOOGL $186.90, MSFT $309.80) are replaced by the figures below.
+
+| Ticker | 200WMA Status (12-22 close) | 12-22 Close | WACC | Bear | **Base FV** (vs 12-22 close) | Bull | Prob-Weighted | +20% Capex Stress | 10y Rev CAGR | EBIT Margin 2026E -> 2036 | FCF 2027 / 2031 / 2036 ($bn) | Terminal EV/EBITDA: Model / Required | Verdict |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `MSFT` | Above (+11.4%) | $458.91 | 9.59% | $243.99 | **$464.92** (+1.3%) | $814.41 | $497.06 | $402.81 | 12.7% | 47.1% -> 42.8% | 5.5 / 177.7 / 364.7 | 7.24x / 7.09x | **PASS** |
+| `AMZN` | Above (+39.1%) | $272.83 | 10.08% | $116.62 | **$262.47** (-3.8%) | $492.47 | $283.51 | $212.07 | 10.4% | 13.4% -> 20.9% | -39.2 / 147.8 / 348.8 | 6.04x / 6.30x | **PASS** |
+| `GOOGL` | Above (+38.7%) | $289.92 | 9.98% | $108.78 | **$230.33** (-20.6%) | $422.88 | $248.08 | $189.09 | 11.7% | 32.7% -> 32.3% | -61.9 / 104.4 / 319.6 | 6.77x / 9.27x | **PASS** |
+
+**Sum of the parts per share (base case):**
+
+| Ticker | Operating businesses (DCF) | AI, space & other investment stakes | Cash less debt & claims | Total |
+|---|---:|---:|---:|---:|
+| `MSFT` | $446.38 | $24.72 | -$6.18 | $464.92 |
+| `AMZN` | $241.44 | $27.79 | -$6.77 | $262.47 |
+| `GOOGL` | $209.01 | $19.84 | +$1.47 | $230.33 |
+
+Stake detail after discounts and 21% tax ($bn): AMZN Anthropic $254.3 + OpenAI preferred $40.0 + other $10.0 = $304.3; GOOGL Anthropic $145.8 + public stakes incl. SpaceX $60.7 + other $40.0 = $246.5; MSFT OpenAI $154.1 + other $30.0 = $184.1.
+
+### Batch 8 Takeaways & Portfolio Impact
+- **No BUY or WATCH additions.** All three are 11-39% above their 200WMA, so none is eligible at the 12:30 / 16:30 ET runs.
+- **`MSFT`**: base FV $464.92, about fair (+1.3% vs the 12-22 close); probability-weighted $497.06. Required terminal EV/EBITDA (7.09x) is slightly below the model's 7.24x. `PASS` (above 200WMA).
+- **`AMZN`**: base FV $262.47 (-3.8%); probability-weighted $283.51. Near fair value, but +39.1% above its 200WMA. `PASS`.
+- **`GOOGL`**: base FV $230.33 (-20.6%); probability-weighted $248.08. The price requires a 9.27x terminal EV/EBITDA vs the model's 6.77x. `PASS`.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.
+
+## Batch 9 - Honeywell Aerospace (HONA) Spin-off (2026-12-22 Close)
+
+Applied the same 10-year ROIC-consistent driver DCF framework (`^TNX` = 5.01%, ERP = 4.25%, economic EBITA after GAAP SBC, ROIC-reinvestment consistency, reverse DCF, exit-multiple sensitivity, relative valuation vs aerospace & defense peers, competitive-fade residual income) to `HONA`, which spun off from Honeywell on Jun 29, 2026 (1 HONA share per 2 HON shares).
+
+- **S&P 500 / 200WMA eligibility:** `HONA` **is an S&P 500 constituent** (Wikipedia constituent list, added 2026-06-29). It has **no 200WMA**: the screen shows status `NO_200WMA_<200_WEEKLY_CLOSES`, and Yahoo weekly history has **28 weekly closes** (26 since the spin-off week of Jun 29, 2026; the first two are when-issued weeks from Jun 15). That is far below the 200 required, so `scripts/run.py` rejects any buy under Amendment 9. **Ineligible until it has 200 weekly closes** (roughly 2030).
+- **Close:** $169.71 (2026-12-22; screen CSV and Yahoo quote at 16:00 ET agree).
+- **Standalone revenue:** carve-out revenue 2023 $13.79B, 2024 $15.45B, 2025 $17.40B; 9M 2026 $13.52B; 2026 consensus $18.45B (+6.0%), 2027 $19.76B (+7.1%). Baseline = 2026 consensus $18.45B.
+- **Segments / end markets (FY2025):** Electronic Solutions 39%, Engines & Power Systems 31%, Control Systems 30%. Commercial Air Transport 39%, Business Aviation 20%, Defense & Space ~41%. Backlog $19.3B (+12%).
+- **Margins:** GAAP operating margin (after SBC of ~$75-90M/yr) 25.8% (2023), 22.7% (2024), 18.7% (2025, Q4 hit by separation charges). Q3 2026 GAAP 22.1%; adjusted EBIT 25.0% (incl. ~$50M tariff refund). FY2026 pro forma standalone adjusted EBIT guidance $4.375-4.425B (~23.8%). Modeled normalized EBITA 23.5% rising to 24.5%.
+- **Spin-off debt:** $16.0B senior unsecured notes issued before the distribution; $9.1B of new-money proceeds paid to Honeywell. Sep 30, 2026: debt $15,897M (incl. $44M finance leases), cash $1,558M, **net debt $14,295M**; minority interest $83M. Book equity is negative (-$2,572M), so residual income uses invested capital ($13,281M). Shares 317.03M.
+- **Beta:** Yahoo beta is missing, so the model uses the **median peer Yahoo beta of 0.905** (GE 1.37, RTX 0.29, HWM 1.25, TDG 0.93, LHX 0.46, TXT 0.88), plus a +25 bps premium. WACC 8.11%.
+
+| Ticker | S&P 500 | Weekly Closes / 200WMA | Close | WACC (DRP, beta) | Gordon FV (MoS) | Exit-Mult FV | RI FV | Rev-DCF 10y CAGR | Cons / Hist | FCF-ex-SBC Yield | EV/EBITDA (Peer) | Verdict |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `HONA` | Yes | 28 weekly closes; no 200WMA (**ineligible**) | $169.71 | 8.11% (+0.25%, peer beta 0.905) | $165.14 (-2.8%) | $185.43 (14x) | $110.42 | +5.8% | 6.5% / 12.3% | 5.8% (TTM 4.1%) | 16.1x (18.7x) | **PASS / ineligible** |
+
+### Batch 9 Takeaways & Portfolio Impact
+- **`HONA`** trades close to intrinsic value: Gordon FV $165.14 (-2.8% MoS), exit-multiple FV $185.43, RI FV $110.42. The price implies a +5.8% 10y revenue CAGR vs 6.5% consensus. It is cheaper than peers on EV/EBITDA (16.1x vs 18.7x) and forward P/E (19.7x vs 24.1x). It is a **watchlist candidate on valuation only**, but it is **ineligible until it has 200 weekly closes**, so it cannot be bought.
+- **Buy plan unchanged:** `SPCX` $50,000 (09:00 ET), `INTU` $15,000 and `BKNG` $15,000 starters (12:30 / 16:30 ET, if fills <= 200WMA), **$170,000 (68.0%) cash**.

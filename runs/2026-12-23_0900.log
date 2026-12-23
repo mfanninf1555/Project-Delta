@@ -1,0 +1,156 @@
+[2026-12-23T14:08:13Z] host check OK: grok-bot-vm-429005534, machine-id be992e2c..., repo /home/box/project-delta/repo
+[2026-12-23T14:08:15Z] safeguards OK: location/identity, 247 ledger lines + protected files valid, protected paths match last Overseer commit 39252d5
+[2026-12-23T14:08:15Z] pre-run integrity OK: ledger lines=247, team files match replay
+[2026-12-23T14:08:44Z] corporate actions booked: 0
+[2026-12-23T14:08:44Z] DEFERRED  team5 team5-20261223-SPCX: no Amendment-1 price available (SPCX: no official close for previous session 2026-12-22); stays in inbox
+[2026-12-23T14:08:44Z] AMZN: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 272.8299865722656 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] CRDO: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 93.30999755859375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] DASH: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 174.88999938964844 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] DDOG: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 196.4499969482422 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] GOOGL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 289.9200134277344 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] ISRG: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 431.7200012207031 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] NOW: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 78.9000015258789 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:44Z] TSM: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 347.0899963378906 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] ASML: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 1350.0 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] BRK-B: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 584.1699829101562 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] CB: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 359.1199951171875 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] COST: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 1047.699951171875 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] IDXX: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 724.9500122070312 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] MCD: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 283.9100036621094 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] MRSH: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 209.08999633789062 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] MSFT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 458.9100036621094 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] PG: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 173.94000244140625 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] RMD: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 238.7899932861328 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:45Z] SPGI: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 466.7300109863281 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] V: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 438.7200012207031 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] ALL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 259.42999267578125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] APA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 41.36000061035156 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] APP: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 497.6000061035156 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CCL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 30.540000915527344 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CF: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 110.2699966430664 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CI: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 261.5899963378906 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CMCSA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 26.93000030517578 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CNC: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 63.79999923706055 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:46Z] CRL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 348.3800048828125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] CRWD: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 253.4600067138672 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] CTSH: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 60.04999923706055 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] CVS: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 79.16999816894531 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] DAL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 82.29000091552734 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] DECK: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 75.23999786376953 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] DHI: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 129.97999572753906 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] ED: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 115.80999755859375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] ELV: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 380.95001220703125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] EOG: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 146.3800048828125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] EQT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 48.400001525878906 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:47Z] FDX: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 305.6000061035156 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] FTNT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 196.72999572753906 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] GM: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 89.30000305175781 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] GRMN: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 277.8699951171875 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] HAS: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 107.55000305175781 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] HLT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 351.1499938964844 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] HON: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 229.11000061035156 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] HPE: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 48.529998779296875 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] HST: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 24.100000381469727 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:48Z] ILMN: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 232.47000122070312 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] KO: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 93.27999877929688 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] LLY: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 1321.719970703125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] LYB: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 47.290000915527344 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MAR: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 400.4200134277344 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] META: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 732.0399780273438 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MNST: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 44.52000045776367 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MO: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 76.4000015258789 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MPC: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 367.239990234375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MRNA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 249.30999755859375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:49Z] MU: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 773.9149780273438 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] NEM: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 106.51000213623047 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] NFLX: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 63.20000076293945 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] NTAP: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 200.25999450683594 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] NUE: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 269.42999267578125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] NVDA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 134.92999267578125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] OKTA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 225.9499969482422 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] OXY: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 52.369998931884766 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] PANW: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 492.8800048828125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] PHM: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 112.7699966430664 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] PLTR: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 205.75 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:50Z] PM: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 182.4600067138672 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] PSX: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 251.30999755859375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] RDDT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 114.2300033569336 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] SNA: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 346.95001220703125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] SNDK: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 86.33999633789062 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] SPG: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 221.58999633789062 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] STT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 156.3300018310547 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] STZ: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 132.9199981689453 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] SWK: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 100.36000061035156 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] T: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 23.950000762939453 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:51Z] TGT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 160.63999938964844 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] TPL: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 276.489990234375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] TRGP: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 312.30999755859375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] TRV: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 383.739990234375 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] VLO: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 365.69000244140625 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] VRSN: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 337.9200134277344 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] VTRS: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 19.68000030517578 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] VZ: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 50.40999984741211 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:52Z] AVGO: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 388.94000244140625 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] NOC: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 577.4000244140625 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] RTX: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 206.83999633789062 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] SCHP: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 25.020000457763672 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] VRT: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 181.7100067138672 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] XLF: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 55.25 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] reconcile: sum(team values)=1,197,397.92 + unallocated=0.00 vs master=1,197,397.92 diff=0.0
+[2026-12-23T14:08:53Z] ^SP500TR: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 16457.330078125 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] ^GSPC: fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing): 7318.06982421875 from snapshots/2026-12-22_1630.json
+[2026-12-23T14:08:53Z] approved=0 rejected=0 deferred=1 new_lines=0
+[2026-12-23T14:08:53Z] research sync OK (Amendment 10, display-only): {'published': 56, 'skipped': [], 'removed': [], 'per_team': {'team1': 0, 'team2': 2, 'team3': 5, 'team4': 0, 'team5': 49}}
+
+SUMMARY {
+  "run_id": "2026-12-23_0900",
+  "slot": "0900",
+  "dry_run": false,
+  "now_et": "2026-12-23T09:08:13.853607-05:00",
+  "hostname": "grok-bot-vm-429005534",
+  "early_close": false,
+  "reconciliation": {
+    "team_sum": 1197397.92,
+    "unallocated_cash": 0.0,
+    "master_total": 1197397.92,
+    "diff": 0.0,
+    "ok": true
+  },
+  "status": "ok",
+  "session_date": "2026-12-23",
+  "approved": 0,
+  "rejected": 0,
+  "deferred": 1,
+  "corporate_actions": 0,
+  "new_ledger_lines": 0,
+  "total_value": 1197397.92,
+  "team_values": {
+    "team1": 202688.08,
+    "team2": 264816.85,
+    "team3": 240752.94,
+    "team4": 239140.05,
+    "team5": 250000.0
+  },
+  "team_cash": {
+    "team1": 9086.39,
+    "team2": 15845.25,
+    "team3": 9935.52,
+    "team4": 76142.71,
+    "team5": 250000.0
+  },
+  "sp500tr": 16457.330078125,
+  "decisions": [],
+  "prices_json_tickers": 93,
+  "research": {
+    "published": 56,
+    "skipped": [],
+    "removed": [],
+    "per_team": {
+      "team1": 0,
+      "team2": 2,
+      "team3": 5,
+      "team4": 0,
+      "team5": 49
+    }
+  }
+}

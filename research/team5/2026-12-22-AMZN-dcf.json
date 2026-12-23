@@ -1,0 +1,1052 @@
+{
+  "kind": "dcf",
+  "ticker": "AMZN",
+  "company": "Amazon.com, Inc.",
+  "industry": "E-commerce, AWS Cloud, Advertising & Logistics",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "AMZN Segment-Level 10-Year DCF + SOTP Investment Stakes (Matt's model, 2026-12-22)",
+  "summary": "PASS: 2026-12-22 close $272.83 is +39.1% vs 200WMA $196.18, so not eligible. Matt's segment DCF + SOTP base FV $262.47 (-3.8% vs close); probability-weighted $283.51; +20% capex stress $212.07.",
+  "market_data": {
+    "current_price": 272.83,
+    "price_date": "2026-12-22",
+    "wma200": 196.18,
+    "below_200wma": false,
+    "pct_vs_200wma": 39.07,
+    "sp500_constituent": true,
+    "workbook_price_dec21": 269.62,
+    "shares_outstanding_m": 10950.0,
+    "shares_basis": "Diluted shares per Matt's Inputs sheet (billions x 1000)",
+    "market_cap_m": 2987488.5,
+    "cash_and_marketable_debt_m": 114200.0,
+    "total_debt_m": 180300.0,
+    "finance_leases_or_preferred_m": 8000,
+    "nonoperating_investments_m": 304327.2,
+    "net_bridge_added_to_ev_m": 230227.2,
+    "net_debt_m": 74100.0,
+    "balance_sheet_date": "2026-09-30"
+  },
+  "assumptions": {
+    "model_type": "Segment_Level_10Y_DCF_plus_SOTP_Stakes (Matt's workbook)",
+    "model_source": "fundamentals/matt_hyperscaler_dcf_2026-12-22.xlsx",
+    "projection_years": 10,
+    "discount_convention": "Mid-year (0.5, 1.5, ... 9.5)",
+    "discount_rate_pct": 10.08,
+    "terminal_growth_pct": 3.5,
+    "terminal_ronic_pct": 15.0,
+    "terminal_value_method": "Value-driver: NOPAT(yr 11) x (1 - g/RONIC) / (WACC - g)",
+    "terminal_multiple": null,
+    "base_10y_rev_cagr_pct": 10.38,
+    "ebit_margin_cy2026e_pct": 13.37,
+    "ebit_margin_2036_pct": 20.87,
+    "wacc_breakdown": {
+      "rf_pct": 5.02,
+      "erp_pct": 4.5,
+      "beta": 1.2,
+      "ke_pct": 10.42,
+      "kd_pretax_pct": 5.8,
+      "tax_rate_pct": 18.0,
+      "kd_aftertax_pct": 4.756,
+      "debt_weight_pct": 6.0,
+      "equity_weight_pct": 94.0,
+      "wacc_pct": 10.08
+    },
+    "stock_compensation": "Treated as a real cost (not added back); share count held flat.",
+    "segment_assumptions": {
+      "segments": {
+        "AWS": {
+          "cy2026e_revenue_bn": 175.6,
+          "base_growth_pct": {
+            "2027": 38.0,
+            "2028": 30.0,
+            "2029": 23.0,
+            "2030": 18.0,
+            "2031": 15.0,
+            "2032": 13.0,
+            "2033": 11.0,
+            "2034": 9.0,
+            "2035": 8.0,
+            "2036": 7.0
+          },
+          "ebitda_margin_pct": {
+            "cy2026e": 66.0,
+            "y2027": 64.0,
+            "y2036": 58.0
+          }
+        },
+        "Advertising": {
+          "cy2026e_revenue_bn": 84,
+          "base_growth_pct": {
+            "2027": 20.0,
+            "2028": 18.0,
+            "2029": 16.0,
+            "2030": 15.0,
+            "2031": 13.0,
+            "2032": 12.0,
+            "2033": 10.0,
+            "2034": 9.0,
+            "2035": 8.0,
+            "2036": 7.0
+          },
+          "ebitda_margin_pct": {
+            "cy2026e": 45.0,
+            "y2027": 46.0,
+            "y2036": 48.0
+          }
+        },
+        "Third-party seller services": {
+          "cy2026e_revenue_bn": 193,
+          "base_growth_pct": {
+            "2027": 11.0,
+            "2028": 10.0,
+            "2029": 9.5,
+            "2030": 9.0,
+            "2031": 8.5,
+            "2032": 8.0,
+            "2033": 7.0,
+            "2034": 6.5,
+            "2035": 6.0,
+            "2036": 5.0
+          },
+          "ebitda_margin_pct": {
+            "cy2026e": 12.0,
+            "y2027": 12.5,
+            "y2036": 16.0
+          }
+        },
+        "Subscriptions": {
+          "cy2026e_revenue_bn": 56,
+          "base_growth_pct": {
+            "2027": 11.0,
+            "2028": 10.0,
+            "2029": 10.0,
+            "2030": 9.0,
+            "2031": 9.0,
+            "2032": 8.0,
+            "2033": 7.0,
+            "2034": 6.0,
+            "2035": 6.0,
+            "2036": 5.0
+          },
+          "ebitda_margin_pct": {
+            "cy2026e": 10.0,
+            "y2027": 11.0,
+            "y2036": 14.0
+          }
+        },
+        "Online, physical stores and other": {
+          "cy2026e_revenue_bn": 318.9,
+          "base_growth_pct": {
+            "2027": 8.0,
+            "2028": 8.0,
+            "2029": 7.0,
+            "2030": 7.0,
+            "2031": 6.0,
+            "2032": 6.0,
+            "2033": 5.0,
+            "2034": 5.0,
+            "2035": 4.5,
+            "2036": 4.0
+          },
+          "ebitda_margin_pct": {
+            "cy2026e": 3.2,
+            "y2027": 3.5,
+            "y2036": 6.0
+          }
+        }
+      },
+      "capital_intensity": {
+        "cy2026e_capex_bn": 220,
+        "capex_pct_revenue": {
+          "2027": 28.0,
+          "2028": 26.0,
+          "2029": 23.0,
+          "2030": 21.0,
+          "2031": 19.0,
+          "2032": 18.0,
+          "2033": 17.0,
+          "2034": 16.0,
+          "2035": 15.0,
+          "2036": 14.0
+        },
+        "Net PP&E, end CY2026 (ESTIMATE)": 530,
+        "Depreciation, % of opening net PP&E": 0.18,
+        "Working capital, % of revenue change": -0.08,
+        "D&A, CY2026E": 82
+      }
+    },
+    "scenario_design": {
+      "bear": {
+        "growth_change_y1_5_pts": -4.0,
+        "growth_change_y6_10_pts": -2.0,
+        "ebitda_margin_change_pts": -4.0,
+        "capex_intensity_multiplier": 1.05,
+        "wacc_change_pts": 1.0,
+        "terminal_growth_pct": 3.0,
+        "ronic_pct": 11.0,
+        "probability_weight": 0.25
+      },
+      "base": {
+        "growth_change_y1_5_pts": 0.0,
+        "growth_change_y6_10_pts": 0.0,
+        "ebitda_margin_change_pts": 0.0,
+        "capex_intensity_multiplier": 1,
+        "wacc_change_pts": 0.0,
+        "terminal_growth_pct": 3.5,
+        "ronic_pct": 15.0,
+        "probability_weight": 0.5
+      },
+      "bull": {
+        "growth_change_y1_5_pts": 3.0,
+        "growth_change_y6_10_pts": 2.0,
+        "ebitda_margin_change_pts": 3.0,
+        "capex_intensity_multiplier": 0.95,
+        "wacc_change_pts": -0.75,
+        "terminal_growth_pct": 4.0,
+        "ronic_pct": 20.0,
+        "probability_weight": 0.25
+      },
+      "capex_stress": {
+        "growth_change_y1_5_pts": 0.0,
+        "growth_change_y6_10_pts": 0.0,
+        "ebitda_margin_change_pts": 0.0,
+        "capex_intensity_multiplier": 1.2,
+        "wacc_change_pts": 0.0,
+        "terminal_growth_pct": 3.5,
+        "ronic_pct": 15.0,
+        "probability_weight": 0
+      }
+    },
+    "industry_notes": "AMZN: segment-level forecasts (mix shift to cloud/ads), EBITDA segment margins, depreciation from a net PP&E roll-forward so AI capex lowers both cash flow and EBIT, and Anthropic/OpenAI/SpaceX stakes valued separately after discounts and 21% tax."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "calendar_year": 2027,
+      "revenue_m": 963930.0,
+      "revenue_growth_pct": 16.49,
+      "ebit_or_ebitda_m": 247128.7,
+      "ebitda_m": 247128.7,
+      "da_m": 95400.0,
+      "ebit_m": 151728.7,
+      "ebit_margin_pct": 15.74,
+      "nopat_m": 124417.5,
+      "capex_m": 269900.4,
+      "working_capital_investment_m": -10914.4,
+      "net_ppe_end_m": 704500.4,
+      "fcf_m": -39168.5,
+      "pv_fcf_m": -37332.1,
+      "discount_period_years_midyear": 0.5
+    },
+    {
+      "year": 2,
+      "calendar_year": 2028,
+      "revenue_m": 1109964.4,
+      "revenue_growth_pct": 15.15,
+      "ebit_or_ebitda_m": 306669.6,
+      "ebitda_m": 306669.6,
+      "da_m": 126810.1,
+      "ebit_m": 179859.6,
+      "ebit_margin_pct": 16.2,
+      "nopat_m": 147484.8,
+      "capex_m": 288590.7,
+      "working_capital_investment_m": -11682.7,
+      "net_ppe_end_m": 866281.1,
+      "fcf_m": -2613.1,
+      "pv_fcf_m": -2262.5,
+      "discount_period_years_midyear": 1.5
+    },
+    {
+      "year": 3,
+      "calendar_year": 2029,
+      "revenue_m": 1256713.7,
+      "revenue_growth_pct": 13.22,
+      "ebit_or_ebitda_m": 366082.2,
+      "ebitda_m": 366082.2,
+      "da_m": 155930.6,
+      "ebit_m": 210151.6,
+      "ebit_margin_pct": 16.72,
+      "nopat_m": 172324.3,
+      "capex_m": 289044.1,
+      "working_capital_investment_m": -11739.9,
+      "net_ppe_end_m": 999394.6,
+      "fcf_m": 50950.7,
+      "pv_fcf_m": 40075.4,
+      "discount_period_years_midyear": 2.5
+    },
+    {
+      "year": 4,
+      "calendar_year": 2030,
+      "revenue_m": 1405009.8,
+      "revenue_growth_pct": 11.8,
+      "ebit_or_ebitda_m": 424260.1,
+      "ebitda_m": 424260.1,
+      "da_m": 179891.0,
+      "ebit_m": 244369.1,
+      "ebit_margin_pct": 17.39,
+      "nopat_m": 200382.7,
+      "capex_m": 295052.0,
+      "working_capital_investment_m": -11863.7,
+      "net_ppe_end_m": 1114555.6,
+      "fcf_m": 97085.3,
+      "pv_fcf_m": 69370.0,
+      "discount_period_years_midyear": 3.5
+    },
+    {
+      "year": 5,
+      "calendar_year": 2031,
+      "revenue_m": 1551059.0,
+      "revenue_growth_pct": 10.39,
+      "ebit_or_ebitda_m": 481300.1,
+      "ebitda_m": 481300.1,
+      "da_m": 200620.0,
+      "ebit_m": 280680.1,
+      "ebit_margin_pct": 18.1,
+      "nopat_m": 230157.7,
+      "capex_m": 294701.2,
+      "working_capital_investment_m": -11683.9,
+      "net_ppe_end_m": 1208636.8,
+      "fcf_m": 147760.4,
+      "pv_fcf_m": 95910.8,
+      "discount_period_years_midyear": 4.5
+    },
+    {
+      "year": 6,
+      "calendar_year": 2032,
+      "revenue_m": 1699578.1,
+      "revenue_growth_pct": 9.58,
+      "ebit_or_ebitda_m": 538293.3,
+      "ebitda_m": 538293.3,
+      "da_m": 217554.6,
+      "ebit_m": 320738.7,
+      "ebit_margin_pct": 18.87,
+      "nopat_m": 263005.7,
+      "capex_m": 305924.1,
+      "working_capital_investment_m": -11881.5,
+      "net_ppe_end_m": 1297006.3,
+      "fcf_m": 186517.8,
+      "pv_fcf_m": 109981.7,
+      "discount_period_years_midyear": 5.5
+    },
+    {
+      "year": 7,
+      "calendar_year": 2033,
+      "revenue_m": 1838769.8,
+      "revenue_growth_pct": 8.19,
+      "ebit_or_ebitda_m": 591968.0,
+      "ebitda_m": 591968.0,
+      "da_m": 233461.1,
+      "ebit_m": 358506.9,
+      "ebit_margin_pct": 19.5,
+      "nopat_m": 293975.6,
+      "capex_m": 312590.9,
+      "working_capital_investment_m": -11135.3,
+      "net_ppe_end_m": 1376136.0,
+      "fcf_m": 225981.2,
+      "pv_fcf_m": 121049.6,
+      "discount_period_years_midyear": 6.5
+    },
+    {
+      "year": 8,
+      "calendar_year": 2034,
+      "revenue_m": 1972247.7,
+      "revenue_growth_pct": 7.26,
+      "ebit_or_ebitda_m": 641529.6,
+      "ebitda_m": 641529.6,
+      "da_m": 247704.5,
+      "ebit_m": 393825.1,
+      "ebit_margin_pct": 19.97,
+      "nopat_m": 322936.6,
+      "capex_m": 315559.6,
+      "working_capital_investment_m": -10678.2,
+      "net_ppe_end_m": 1443991.2,
+      "fcf_m": 265759.7,
+      "pv_fcf_m": 129321.6,
+      "discount_period_years_midyear": 7.5
+    },
+    {
+      "year": 9,
+      "calendar_year": 2035,
+      "revenue_m": 2101862.7,
+      "revenue_growth_pct": 6.57,
+      "ebit_or_ebitda_m": 689279.6,
+      "ebitda_m": 689279.6,
+      "da_m": 259918.4,
+      "ebit_m": 429361.2,
+      "ebit_margin_pct": 20.43,
+      "nopat_m": 352076.2,
+      "capex_m": 315279.4,
+      "working_capital_investment_m": -10369.2,
+      "net_ppe_end_m": 1499352.2,
+      "fcf_m": 307084.4,
+      "pv_fcf_m": 135747.2,
+      "discount_period_years_midyear": 8.5
+    },
+    {
+      "year": 10,
+      "calendar_year": 2036,
+      "revenue_m": 2222171.7,
+      "revenue_growth_pct": 5.72,
+      "ebit_or_ebitda_m": 733727.0,
+      "ebitda_m": 733727.0,
+      "da_m": 269883.4,
+      "ebit_m": 463843.6,
+      "ebit_margin_pct": 20.87,
+      "nopat_m": 380351.8,
+      "capex_m": 311104.0,
+      "working_capital_investment_m": -9624.7,
+      "net_ppe_end_m": 1540572.8,
+      "fcf_m": 348755.8,
+      "pv_fcf_m": 140050.8,
+      "discount_period_years_midyear": 9.5
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 801912.6,
+    "pv_terminal_value_m": 1841874.0,
+    "terminal_value_m": 4586653.3,
+    "enterprise_value_m": 2643786.6,
+    "net_bridge_added_m": 230227.2,
+    "equity_value_m": 2874013.8,
+    "intrinsic_value_per_share": 262.47,
+    "intrinsic_value_basis": "Base case fair value per share (Matt's model)",
+    "margin_of_safety_pct": -3.8,
+    "margin_of_safety_basis": "Base FV vs 2026-12-22 close",
+    "scenarios": {
+      "bear": {
+        "fair_value_per_share": 116.62,
+        "wacc_pct": 11.08,
+        "operating_ev_m": 1046790.0,
+        "net_bridge_m": 230227.2,
+        "equity_value_m": 1277017.2,
+        "revenue_2036_bn": 1694.5,
+        "ebit_margin_2036_pct": 15.39,
+        "fcf_2027_bn": -62.07,
+        "fcf_2031_bn": 72.8,
+        "fcf_2036_bn": 205.62,
+        "terminal_value_share_pct": 69.8,
+        "implied_terminal_ev_ebitda": 3.87,
+        "reverse_dcf_required_terminal_ev_ebitda_vs_dec21_price": 12.76,
+        "nopat_2036_to_net_ppe_pct": 16.3,
+        "scenario_design": {
+          "growth_change_y1_5_pts": -4.0,
+          "growth_change_y6_10_pts": -2.0,
+          "ebitda_margin_change_pts": -4.0,
+          "capex_intensity_multiplier": 1.05,
+          "wacc_change_pts": 1.0,
+          "terminal_growth_pct": 3.0,
+          "ronic_pct": 11.0,
+          "probability_weight": 0.25
+        }
+      },
+      "base": {
+        "fair_value_per_share": 262.47,
+        "wacc_pct": 10.08,
+        "operating_ev_m": 2643786.6,
+        "net_bridge_m": 230227.2,
+        "equity_value_m": 2874013.8,
+        "revenue_2036_bn": 2222.2,
+        "ebit_margin_2036_pct": 20.87,
+        "fcf_2027_bn": -39.17,
+        "fcf_2031_bn": 147.76,
+        "fcf_2036_bn": 348.76,
+        "terminal_value_share_pct": 69.7,
+        "implied_terminal_ev_ebitda": 6.04,
+        "reverse_dcf_required_terminal_ev_ebitda_vs_dec21_price": 6.3,
+        "nopat_2036_to_net_ppe_pct": 25.4,
+        "scenario_design": {
+          "growth_change_y1_5_pts": 0.0,
+          "growth_change_y6_10_pts": 0.0,
+          "ebitda_margin_change_pts": 0.0,
+          "capex_intensity_multiplier": 1,
+          "wacc_change_pts": 0.0,
+          "terminal_growth_pct": 3.5,
+          "ronic_pct": 15.0,
+          "probability_weight": 0.5
+        }
+      },
+      "bull": {
+        "fair_value_per_share": 492.47,
+        "wacc_pct": 9.33,
+        "operating_ev_m": 5162310.9,
+        "net_bridge_m": 230227.2,
+        "equity_value_m": 5392538.1,
+        "revenue_2036_bn": 2772.1,
+        "ebit_margin_2036_pct": 25.1,
+        "fcf_2027_bn": -17.45,
+        "fcf_2031_bn": 224.5,
+        "fcf_2036_bn": 514.31,
+        "terminal_value_share_pct": 73.9,
+        "implied_terminal_ev_ebitda": 8.63,
+        "reverse_dcf_required_terminal_ev_ebitda_vs_dec21_price": 3.11,
+        "nopat_2036_to_net_ppe_pct": 34.6,
+        "scenario_design": {
+          "growth_change_y1_5_pts": 3.0,
+          "growth_change_y6_10_pts": 2.0,
+          "ebitda_margin_change_pts": 3.0,
+          "capex_intensity_multiplier": 0.95,
+          "wacc_change_pts": -0.75,
+          "terminal_growth_pct": 4.0,
+          "ronic_pct": 20.0,
+          "probability_weight": 0.25
+        }
+      },
+      "capex_stress": {
+        "fair_value_per_share": 212.07,
+        "wacc_pct": 10.08,
+        "operating_ev_m": 2091993.7,
+        "net_bridge_m": 230227.2,
+        "equity_value_m": 2322220.9,
+        "revenue_2036_bn": 2222.2,
+        "ebit_margin_2036_pct": 18.59,
+        "fcf_2027_bn": -93.15,
+        "fcf_2031_bn": 94.49,
+        "fcf_2036_bn": 295.68,
+        "terminal_value_share_pct": 78.4,
+        "implied_terminal_ev_ebitda": 5.38,
+        "reverse_dcf_required_terminal_ev_ebitda_vs_dec21_price": 7.44,
+        "nopat_2036_to_net_ppe_pct": 19.0,
+        "scenario_design": {
+          "growth_change_y1_5_pts": 0.0,
+          "growth_change_y6_10_pts": 0.0,
+          "ebitda_margin_change_pts": 0.0,
+          "capex_intensity_multiplier": 1.2,
+          "wacc_change_pts": 0.0,
+          "terminal_growth_pct": 3.5,
+          "ronic_pct": 15.0,
+          "probability_weight": 0
+        }
+      }
+    },
+    "probability_weighted_fv": 283.51,
+    "probability_weighted_upside_vs_dec22_close_pct": 3.9,
+    "capex_stress_fv": 212.07,
+    "sotp_per_share": {
+      "operating_businesses_dcf": 241.44,
+      "ai_space_other_investment_stakes": 27.79,
+      "cash_less_debt_and_claims": -6.77,
+      "total": 262.47
+    },
+    "sotp_stake_detail": {
+      "anthropic_value_after_discount_tax_bn": 254.327,
+      "openai_value_after_discount_tax_bn": 40.0,
+      "public_stakes_incl_spacex_after_discount_tax_bn": 0.0,
+      "other_investments_bn": 10.0,
+      "total_nonoperating_investments_bn": 304.327,
+      "cash_and_marketable_debt_securities_bn": 114.2,
+      "debt_bn": 180.3,
+      "finance_leases_or_preferred_bn": 8,
+      "net_bridge_added_to_ev_bn": 230.227,
+      "inputs": {
+        "anthropic_shares_bn": 1.936,
+        "anthropic_capped_note_shares_bn": 1.548,
+        "anthropic_price": 148.5,
+        "stake_liquidity_discount": 0.3,
+        "capped_note_extra_discount": 0.25,
+        "stake_tax_rate": 0.21,
+        "openai_valuation_bn": 0,
+        "openai_ownership": 0,
+        "openai_preferred_carrying_bn": 50,
+        "openai_discount": 0.2,
+        "public_stakes_bn": 0,
+        "public_stake_discount": 0
+      }
+    },
+    "terminal_value_share_pct": 69.7,
+    "implied_terminal_ev_ebitda": 6.04,
+    "nopat_2036_to_net_ppe_pct": 25.4,
+    "fcf_bn": {
+      "2027": -39.17,
+      "2031": 147.76,
+      "2036": 348.76
+    },
+    "reverse_dcf": {
+      "method": "Terminal EV/EBITDA required to justify the market price, holding base-case cash flows",
+      "required_terminal_ev_ebitda": 6.3,
+      "model_terminal_ev_ebitda": 6.04,
+      "price_basis": "Workbook price $269.62 (21 Dec 2026 close)"
+    },
+    "base_segments_bn": {
+      "Revenue: AWS": [
+        175.6,
+        242.328,
+        315.026,
+        387.482,
+        457.229,
+        525.814,
+        594.169,
+        659.528,
+        718.886,
+        776.397,
+        830.744
+      ],
+      "Revenue: Advertising": [
+        84.0,
+        100.8,
+        118.944,
+        137.975,
+        158.671,
+        179.299,
+        200.814,
+        220.896,
+        240.776,
+        260.039,
+        278.241
+      ],
+      "Revenue: Third-party seller services": [
+        193.0,
+        214.23,
+        235.653,
+        258.04,
+        281.264,
+        305.171,
+        329.585,
+        352.656,
+        375.578,
+        398.113,
+        418.019
+      ],
+      "Revenue: Subscriptions": [
+        56.0,
+        62.16,
+        68.376,
+        75.214,
+        81.983,
+        89.361,
+        96.51,
+        103.266,
+        109.462,
+        116.03,
+        121.831
+      ],
+      "Revenue: Online, physical stores and other": [
+        318.9,
+        344.412,
+        371.965,
+        398.003,
+        425.863,
+        451.414,
+        478.499,
+        502.424,
+        527.545,
+        551.285,
+        573.336
+      ],
+      "EBITDA: AWS": [
+        115.896,
+        155.09,
+        199.517,
+        242.822,
+        283.482,
+        322.499,
+        360.463,
+        395.717,
+        426.539,
+        455.486,
+        481.832
+      ],
+      "EBITDA: Advertising": [
+        37.8,
+        46.368,
+        54.979,
+        64.082,
+        74.047,
+        84.071,
+        94.606,
+        104.557,
+        114.503,
+        124.241,
+        133.556
+      ],
+      "EBITDA: Third-party seller services": [
+        23.16,
+        26.779,
+        30.373,
+        34.262,
+        38.439,
+        42.893,
+        47.607,
+        52.311,
+        57.171,
+        62.15,
+        66.883
+      ],
+      "EBITDA: Subscriptions": [
+        5.6,
+        6.838,
+        7.749,
+        8.775,
+        9.838,
+        11.021,
+        12.225,
+        13.425,
+        14.595,
+        15.857,
+        17.056
+      ],
+      "EBITDA: Online, physical stores and other": [
+        10.205,
+        12.054,
+        14.052,
+        16.141,
+        18.454,
+        20.815,
+        23.393,
+        25.959,
+        28.722,
+        31.546,
+        34.4
+      ]
+    },
+    "sensitivity_tables": {
+      "wacc_x_terminal_growth": {
+        "column_axis_pct": [
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5
+        ],
+        "rows": [
+          {
+            "wacc_pct": 8.58,
+            "values": [
+              324.88,
+              336.29,
+              349.85,
+              366.24,
+              386.53
+            ]
+          },
+          {
+            "wacc_pct": 9.33,
+            "values": [
+              283.99,
+              291.6,
+              300.43,
+              310.82,
+              323.27
+            ]
+          },
+          {
+            "wacc_pct": 10.08,
+            "values": [
+              251.44,
+              256.6,
+              262.47,
+              269.23,
+              277.11
+            ]
+          },
+          {
+            "wacc_pct": 10.83,
+            "values": [
+              224.97,
+              228.49,
+              232.44,
+              236.9,
+              241.99
+            ]
+          },
+          {
+            "wacc_pct": 11.58,
+            "values": [
+              203.06,
+              205.47,
+              208.13,
+              211.08,
+              214.4
+            ]
+          }
+        ]
+      },
+      "wacc_x_ronic": {
+        "column_axis_pct": [
+          11.0,
+          13.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "rows": [
+          {
+            "wacc_pct": 8.58,
+            "values": [
+              322.38,
+              338.23,
+              349.85,
+              368.73,
+              380.06
+            ]
+          },
+          {
+            "wacc_pct": 9.33,
+            "values": [
+              278.01,
+              290.94,
+              300.43,
+              315.84,
+              325.09
+            ]
+          },
+          {
+            "wacc_pct": 10.08,
+            "values": [
+              243.85,
+              254.59,
+              262.47,
+              275.27,
+              282.94
+            ]
+          },
+          {
+            "wacc_pct": 10.83,
+            "values": [
+              216.77,
+              225.81,
+              232.44,
+              243.21,
+              249.67
+            ]
+          },
+          {
+            "wacc_pct": 11.58,
+            "values": [
+              194.8,
+              202.49,
+              208.13,
+              217.29,
+              222.79
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 8.58,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 324.88
+    },
+    {
+      "wacc_pct": 8.58,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 336.29
+    },
+    {
+      "wacc_pct": 8.58,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 349.85
+    },
+    {
+      "wacc_pct": 8.58,
+      "terminal_growth_pct": 4.0,
+      "intrinsic_value": 366.24
+    },
+    {
+      "wacc_pct": 8.58,
+      "terminal_growth_pct": 4.5,
+      "intrinsic_value": 386.53
+    },
+    {
+      "wacc_pct": 9.33,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 283.99
+    },
+    {
+      "wacc_pct": 9.33,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 291.6
+    },
+    {
+      "wacc_pct": 9.33,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 300.43
+    },
+    {
+      "wacc_pct": 9.33,
+      "terminal_growth_pct": 4.0,
+      "intrinsic_value": 310.82
+    },
+    {
+      "wacc_pct": 9.33,
+      "terminal_growth_pct": 4.5,
+      "intrinsic_value": 323.27
+    },
+    {
+      "wacc_pct": 10.08,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 251.44
+    },
+    {
+      "wacc_pct": 10.08,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 256.6
+    },
+    {
+      "wacc_pct": 10.08,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 262.47
+    },
+    {
+      "wacc_pct": 10.08,
+      "terminal_growth_pct": 4.0,
+      "intrinsic_value": 269.23
+    },
+    {
+      "wacc_pct": 10.08,
+      "terminal_growth_pct": 4.5,
+      "intrinsic_value": 277.11
+    },
+    {
+      "wacc_pct": 10.83,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 224.97
+    },
+    {
+      "wacc_pct": 10.83,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 228.49
+    },
+    {
+      "wacc_pct": 10.83,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 232.44
+    },
+    {
+      "wacc_pct": 10.83,
+      "terminal_growth_pct": 4.0,
+      "intrinsic_value": 236.9
+    },
+    {
+      "wacc_pct": 10.83,
+      "terminal_growth_pct": 4.5,
+      "intrinsic_value": 241.99
+    },
+    {
+      "wacc_pct": 11.58,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 203.06
+    },
+    {
+      "wacc_pct": 11.58,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 205.47
+    },
+    {
+      "wacc_pct": 11.58,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 208.13
+    },
+    {
+      "wacc_pct": 11.58,
+      "terminal_growth_pct": 4.0,
+      "intrinsic_value": 211.08
+    },
+    {
+      "wacc_pct": 11.58,
+      "terminal_growth_pct": 4.5,
+      "intrinsic_value": 214.4
+    }
+  ],
+  "scenario_sensitivity": {
+    "bear": 116.62,
+    "base": 262.47,
+    "bull": 492.47,
+    "capex_stress": 212.07,
+    "probability_weighted": 283.51
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "rationale": "Matt's segment-level 10-year DCF + sum-of-the-parts model (adopted by Matt on 2026-12-22). Base FV $262.47 (-3.8% vs 2026-12-22 close $272.83); bear $116.62, bull $492.47, probability-weighted (25/50/25) $283.51, +20% capex stress $212.07. WACC 10.08%. SOTP per share: operating DCF $241.44 + investment stakes $27.79 + cash less debt & claims $-6.77. Reverse DCF: price needs terminal EV/EBITDA 6.30x vs model 6.04x (vs workbook 21 Dec price). Verdict PASS: close is +39.1% above its 200WMA, so it fails Team 5's 200WMA eligibility gate regardless of valuation."
+  },
+  "sources": [
+    "Matt's workbook: fundamentals/matt_hyperscaler_dcf_2026-12-22.xlsx (Dashboard, Inputs, AMZN, Sensitivity, Notes)",
+    "200WMA and 2026-12-22 close: sp500_200wma_2026-12-22.csv",
+    "Inputs!F3: Close, Dec 21 2026",
+    "Inputs!F4: AMZN: Q3 net income / diluted EPS. GOOGL: Q3 diluted 12.37bn, rounded up for ATM issuance (ESTIMATE). MSFT: FY27 Q1 release",
+    "Inputs!F6: Dec 21 2026 close",
+    "Inputs!F7: ESTIMATE",
+    "Inputs!F8: ESTIMATE (forward-looking judgment, not a regression)",
+    "Inputs!F9: ESTIMATE",
+    "Inputs!F10: ESTIMATE, near recent effective rates",
+    "Inputs!F11: ESTIMATE, market-value weights",
+    "Inputs!F15: AMZN 10-Q. GOOGL: 265.1 less 90.4 equities less 10.0 paid for Anthropic stock in Nov. MSFT: 64.5 less 4.0 restricted",
+    "Inputs!F16: Filings. GOOGL includes a small current portion (ESTIMATE)",
+    "Inputs!F17: AMZN finance leases (ESTIMATE). GOOGL mandatory convertible preferred. MSFT finance leases",
+    "Inputs!F19: Anthropic 424B4, Nov 2026. MSFT stake sits in \"other investments\" below",
+    "Inputs!F20: 424B4: 3.484bn fully converted less 1.936bn. Ownership cap limits conversion",
+    "Inputs!F21: Quote as of Dec 22 2026. Volatile: up sharply since the Nov IPO",
+    "Inputs!F29: GOOGL 10-Q; 75.2 is SpaceX. Held at 30 Sep value, not re-marked",
+    "Inputs!F31: ESTIMATE of residual non-marketable and equity holdings"
+  ],
+  "model_notes": [
+    {
+      "topic": "Why segment-level",
+      "text": "Each business grows and earns differently, so one consolidated growth rate would misprice the mix shift to cloud and ads."
+    },
+    {
+      "topic": "AI capex treatment",
+      "text": "Segment margins are EBITDA. Depreciation comes from a net PP&E roll-forward, so heavier capex lowers both cash flow and operating profit."
+    },
+    {
+      "topic": "Limit of that link",
+      "text": "Revenue does NOT automatically respond to capex. The capex stress case shows spending that earns nothing extra."
+    },
+    {
+      "topic": "Terminal value",
+      "text": "Value-driver formula: growth must be paid for at the RONIC rate, so peak-buildout cash flow is not capitalized directly."
+    },
+    {
+      "topic": "Stock compensation",
+      "text": "Treated as a real cost (not added back). Share count is held flat."
+    },
+    {
+      "topic": "Investment stakes",
+      "text": "Anthropic, OpenAI and SpaceX are added after discounts. Their paper gains are excluded from operating profit."
+    },
+    {
+      "topic": "Not captured",
+      "text": "Off-balance-sheet purchase and investment commitments, Q4 2026 cash flow and financing, antitrust remedies, AI customer concentration (MSFT: OpenAI was about 11% of latest quarter revenue)."
+    },
+    {
+      "topic": "Related risk",
+      "text": "Anthropic and OpenAI are both cloud customers and investees, so cloud revenue and stake values can fall together."
+    },
+    {
+      "topic": "Disclosure",
+      "text": "Built with Claude, made by Anthropic, whose shares are one input here. Test that input yourself (Inputs rows 21-23)."
+    },
+    {
+      "topic": "Not advice",
+      "text": "A model output, not a recommendation. Verify figures against filings before relying on them."
+    },
+    {
+      "topic": "Source: Amazon",
+      "text": "Q3 2026 release and 10-Q; Q1 and Q2 2026 results. https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000040/amzn-20260930.htm"
+    },
+    {
+      "topic": "Source: Alphabet",
+      "text": "Q3 2026 release: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+    },
+    {
+      "topic": "Source: Microsoft",
+      "text": "FY27 Q1 release: https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "topic": "Source: Anthropic",
+      "text": "Final prospectus: https://sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm ; price https://www.investing.com/equities/anthropic"
+    },
+    {
+      "topic": "Source: OpenAI",
+      "text": "Round valuation and stake as reported: https://www.nasdaq.com/articles/microsoft-stock-buy-openais-ipo"
+    },
+    {
+      "topic": "Source: market",
+      "text": "Dec 21 2026 closes: https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+    }
+  ]
+}

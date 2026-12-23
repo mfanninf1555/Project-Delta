@@ -1,0 +1,335 @@
+{
+  "kind": "dcf",
+  "ticker": "XOM",
+  "company": "ExxonMobil Holdings Corporation",
+  "industry": "Integrated Oil & Gas",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "XOM 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "PASS: Price $158.67 vs 200WMA $115.76 (+37.1%). Gordon FV $85.35 (-85.9% MoS), Exit-Mult FV $96.21, RI FV $80.10. Reverse DCF implies 17.0% 10y CAGR.",
+  "market_data": {
+    "current_price": 158.67,
+    "wma200": 115.76,
+    "below_200wma": false,
+    "sp500_constituent": true,
+    "pct_vs_200wma": 37.07,
+    "shares_outstanding_m": 4079.22,
+    "market_cap_m": 647250.2,
+    "total_debt_m": 34250.0,
+    "cash_m": 12153.0,
+    "net_debt_m": 22097.0,
+    "minority_interest_m": 6731.0,
+    "invested_capital_m": 300039.0,
+    "book_equity_m": 265789.0
+  },
+  "assumptions": {
+    "model_type": "FCFF_Driver_MidCycle",
+    "projection_years": 10,
+    "discount_rate_pct": 8.72,
+    "terminal_growth_pct": 2.0,
+    "terminal_multiple": 7.0,
+    "terminal_multiple_type": "EV/EBITDA",
+    "base_10y_rev_cagr_pct": 2.31,
+    "normalized_base": {
+      "baseline_revenue_m": 332616.0,
+      "hist_3y_rev_cagr_pct": -6.69,
+      "consensus_rev_growth_pct": -0.82,
+      "norm_3y_gaap_om_pct": 11.82,
+      "latest_fcf_m": 23612.0,
+      "latest_fcf_ex_sbc_m": 23612.0,
+      "norm_3y_fcf_ex_sbc_m": 29259.3
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 0.75,
+      "disruption_premium_pct": 0.75,
+      "ke_pct": 8.95,
+      "kd_pretax_pct": 5.81,
+      "kd_aftertax_pct": 4.42,
+      "equity_weight_pct": 95.0,
+      "debt_weight_pct": 5.0,
+      "wacc_pct": 8.72,
+      "beta_raw": 0.193,
+      "beta_floor_applied": true
+    },
+    "industry_notes": "ExxonMobil integrated oil & gas. Pioneer Natural Resources acquisition closed May 2024 (share count rose from ~3.97B to ~4.35B in 2024, now ~4.08B after buybacks). Mid-cycle baseline: average 2023-2025 revenue $332.6B (excludes the 2022 peak of $398.7B) and 2023-2025 average EBIT margin 11.8%; 2026 is running hot (Q2-Q3 2026 revenue ~$110-115B/quarter, consensus 2026 revenue +31%), so 2026 is treated as above mid-cycle, not as the base. DD&A ~6-8% of revenue and capex ~6.5-8.8% (sustaining/depletion plus Guyana/Permian/LNG growth), so incremental ROIC is set modestly at 14%->11%. SBC immaterial. Net debt $22.1B plus minority interest $6.7B deducted. Yahoo beta 0.19 floored at 0.75 integrated-energy peer beta; +75 bps commodity-cycle/energy-transition premium. Exit EV/EBITDA 6x/7x/8x."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 2.5,
+      "revenue_m": 340931.4,
+      "ebita_margin_pct": 11.76,
+      "ebit_or_ebitda_m": 65655.3,
+      "ebita_m": 40085.4,
+      "nopat_m": 30464.9,
+      "reinvestment_m": 4542.3,
+      "reinvestment_rate_pct": 14.9,
+      "roic_pct": 10.2,
+      "fcf_m": 25922.6,
+      "pv_fcf_m": 23843.5,
+      "invested_capital_m": 304581.3,
+      "eva_m": 4301.5
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 2.5,
+      "revenue_m": 349454.7,
+      "ebita_margin_pct": 11.72,
+      "ebit_or_ebitda_m": 67177.8,
+      "ebita_m": 40968.7,
+      "nopat_m": 31136.2,
+      "reinvestment_m": 4912.0,
+      "reinvestment_rate_pct": 15.8,
+      "roic_pct": 10.2,
+      "fcf_m": 26224.2,
+      "pv_fcf_m": 22186.3,
+      "invested_capital_m": 309493.3,
+      "eva_m": 4576.7
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 2.47,
+      "revenue_m": 358096.0,
+      "ebita_margin_pct": 11.69,
+      "ebit_or_ebitda_m": 68726.4,
+      "ebita_m": 41869.2,
+      "nopat_m": 31820.6,
+      "reinvestment_m": 5133.0,
+      "reinvestment_rate_pct": 16.1,
+      "roic_pct": 10.3,
+      "fcf_m": 26687.7,
+      "pv_fcf_m": 20767.4,
+      "invested_capital_m": 314626.3,
+      "eva_m": 4832.8
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 2.43,
+      "revenue_m": 366791.3,
+      "ebita_margin_pct": 11.66,
+      "ebit_or_ebitda_m": 70285.7,
+      "ebita_m": 42776.4,
+      "nopat_m": 32510.0,
+      "reinvestment_m": 5303.2,
+      "reinvestment_rate_pct": 16.3,
+      "roic_pct": 10.3,
+      "fcf_m": 27206.9,
+      "pv_fcf_m": 19473.3,
+      "invested_capital_m": 319929.5,
+      "eva_m": 5074.6
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 2.37,
+      "revenue_m": 375496.5,
+      "ebita_margin_pct": 11.63,
+      "ebit_or_ebitda_m": 71845.9,
+      "ebita_m": 43683.6,
+      "nopat_m": 33199.6,
+      "reinvestment_m": 5443.5,
+      "reinvestment_rate_pct": 16.4,
+      "roic_pct": 10.4,
+      "fcf_m": 27756.0,
+      "pv_fcf_m": 18273.0,
+      "invested_capital_m": 325373.0,
+      "eva_m": 5301.7
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 2.31,
+      "revenue_m": 384172.5,
+      "ebita_margin_pct": 11.61,
+      "ebit_or_ebitda_m": 73398.7,
+      "ebita_m": 44585.8,
+      "nopat_m": 33885.2,
+      "reinvestment_m": 5559.2,
+      "reinvestment_rate_pct": 16.4,
+      "roic_pct": 10.4,
+      "fcf_m": 28326.0,
+      "pv_fcf_m": 17152.6,
+      "invested_capital_m": 330932.2,
+      "eva_m": 5512.7
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 2.24,
+      "revenue_m": 392782.0,
+      "ebita_margin_pct": 11.58,
+      "ebit_or_ebitda_m": 74936.8,
+      "ebita_m": 45478.1,
+      "nopat_m": 34563.4,
+      "reinvestment_m": 5651.4,
+      "reinvestment_rate_pct": 16.4,
+      "roic_pct": 10.4,
+      "fcf_m": 28911.9,
+      "pv_fcf_m": 16103.2,
+      "invested_capital_m": 336583.6,
+      "eva_m": 5706.1
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 2.17,
+      "revenue_m": 401288.8,
+      "ebita_margin_pct": 11.55,
+      "ebit_or_ebitda_m": 76452.9,
+      "ebita_m": 46356.2,
+      "nopat_m": 35230.7,
+      "reinvestment_m": 5720.1,
+      "reinvestment_rate_pct": 16.2,
+      "roic_pct": 10.5,
+      "fcf_m": 29510.6,
+      "pv_fcf_m": 15118.3,
+      "invested_capital_m": 342303.8,
+      "eva_m": 5880.6
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 2.09,
+      "revenue_m": 409656.7,
+      "ebita_margin_pct": 11.53,
+      "ebit_or_ebitda_m": 77940.0,
+      "ebita_m": 47215.8,
+      "nopat_m": 35884.0,
+      "reinvestment_m": 5764.3,
+      "reinvestment_rate_pct": 16.1,
+      "roic_pct": 10.5,
+      "fcf_m": 30119.7,
+      "pv_fcf_m": 14192.7,
+      "invested_capital_m": 348068.1,
+      "eva_m": 6035.1
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 2.0,
+      "revenue_m": 417849.8,
+      "ebita_margin_pct": 11.5,
+      "ebit_or_ebitda_m": 79391.5,
+      "ebita_m": 48052.7,
+      "nopat_m": 36520.1,
+      "reinvestment_m": 5782.4,
+      "reinvestment_rate_pct": 15.8,
+      "roic_pct": 10.5,
+      "fcf_m": 30737.6,
+      "pv_fcf_m": 13322.2,
+      "invested_capital_m": 353850.5,
+      "eva_m": 6168.5
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 180432.4,
+    "pv_terminal_value_m": 196570.3,
+    "enterprise_value_m": 377002.7,
+    "equity_value_m": 348174.7,
+    "intrinsic_value_per_share": 85.35,
+    "margin_of_safety_pct": -85.9,
+    "exit_multiple_fv_low": 87.78,
+    "exit_multiple_fv_base": 96.21,
+    "exit_multiple_fv_high": 104.65,
+    "blended_fv": 90.78,
+    "residual_income_fv": 80.1,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 17.01,
+      "consensus_growth_pct": -0.82,
+      "hist_3y_cagr_pct": -6.69,
+      "credibility": "Demanding (above sustainable consensus/history)"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 3.65,
+      "norm_fcf_yield_ex_sbc_pct": 4.52,
+      "peer_median_fcf_yield_pct": 7.6,
+      "ev_to_ebitda": 8.67,
+      "peer_median_ev_to_ebitda": 5.8,
+      "forward_pe": 13.02,
+      "peer_median_forward_pe": 8.7,
+      "peers": [
+        "CVX",
+        "SHEL",
+        "TTE",
+        "BP",
+        "COP"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 7.72,
+      "terminal_growth_pct": 1.5,
+      "intrinsic_value": 99.24
+    },
+    {
+      "wacc_pct": 7.72,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 101.35
+    },
+    {
+      "wacc_pct": 7.72,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 103.84
+    },
+    {
+      "wacc_pct": 8.72,
+      "terminal_growth_pct": 1.5,
+      "intrinsic_value": 84.28
+    },
+    {
+      "wacc_pct": 8.72,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 85.35
+    },
+    {
+      "wacc_pct": 8.72,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 86.58
+    },
+    {
+      "wacc_pct": 9.72,
+      "terminal_growth_pct": 1.5,
+      "intrinsic_value": 72.97
+    },
+    {
+      "wacc_pct": 9.72,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 73.49
+    },
+    {
+      "wacc_pct": 9.72,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 74.05
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 6.0,
+      "tv_m": 476349.0,
+      "pv_tv_m": 206457.6,
+      "ev_m": 386889.9,
+      "intrinsic_value": 87.78
+    },
+    "base": {
+      "multiple": 7.0,
+      "tv_m": 555740.5,
+      "pv_tv_m": 240867.2,
+      "ev_m": 421299.5,
+      "intrinsic_value": 96.21
+    },
+    "high": {
+      "multiple": 8.0,
+      "tv_m": 635132.0,
+      "pv_tv_m": 275276.8,
+      "ev_m": 455709.1,
+      "intrinsic_value": 104.65
+    }
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFF_Driver_MidCycle) at 8.72% WACC (Rf 5.01%, beta 0.75, ERP 4.25%, +0.75% risk premium). Gordon FV $85.35 (-85.9% MoS), Exit-EV/EBITDA (7.0x) FV $96.21 (-64.9% MoS), Competitive-Fade Residual Income FV $80.10 (-98.1% MoS). Reverse DCF implies 17.0% 10y CAGR vs -0.8% consensus and -6.7% 3y hist (Demanding (above sustainable consensus/history)). Relative check: FCF-ex-SBC yield 3.6%, EV/EBITDA 8.7x vs peer med 5.8x, Fwd P/E 13.0x vs peer med 8.7x."
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/XOM",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}

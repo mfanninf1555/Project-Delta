@@ -1,0 +1,337 @@
+{
+  "kind": "dcf",
+  "ticker": "CAT",
+  "company": "Caterpillar Inc.",
+  "industry": "Construction, Mining & Power Equipment",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "CAT 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "PASS: Price $574.32 vs 200WMA $444.96 (+29.1%). Gordon FV $170.51 (-236.8% MoS), Exit-Mult FV $241.08, RI FV $164.00. Reverse DCF implies 30.7% 10y CAGR.",
+  "market_data": {
+    "current_price": 574.32,
+    "wma200": 444.96,
+    "below_200wma": false,
+    "sp500_constituent": true,
+    "captive_finance_adjustment": "Caterpillar 3Q26 supplemental consolidating balance sheet (Sep 30, 2026): Machinery, Power & Energy debt = $36M current + $10,614M long-term = $10,650M; MP&E cash = $7,102M; industrial net debt = $3,548M. Excluded Financial Products (Cat Financial) debt of $4,855M short-term + $8,144M current LT + $21,552M long-term = $34,551M, which funds finance receivables. Consolidated net debt of ~$37.3B would overstate industrial leverage. WACC debt weight uses MP&E debt only. Residual-income starting capital uses consolidated invested capital, a conservative choice.",
+    "shares_basis": "Common shares outstanding",
+    "pct_vs_200wma": 29.07,
+    "shares_outstanding_m": 457.59,
+    "market_cap_m": 262805.5,
+    "total_debt_m": 10650.0,
+    "cash_m": 7102.0,
+    "net_debt_m": 3548.0,
+    "minority_interest_m": 0.0,
+    "invested_capital_m": 66684.0,
+    "book_equity_m": 21483.0
+  },
+  "assumptions": {
+    "model_type": "FCFF_Driver_Industrial_ExCaptiveFinance",
+    "projection_years": 10,
+    "discount_rate_pct": 12.09,
+    "terminal_growth_pct": 2.5,
+    "terminal_multiple": 11.0,
+    "terminal_multiple_type": "EV/EBITDA",
+    "base_10y_rev_cagr_pct": 3.64,
+    "normalized_base": {
+      "baseline_revenue_m": 67589.0,
+      "hist_3y_rev_cagr_pct": 4.38,
+      "consensus_rev_growth_pct": 14.25,
+      "norm_3y_gaap_om_pct": 18.67,
+      "latest_fcf_m": 7453.0,
+      "latest_fcf_ex_sbc_m": 7453.0,
+      "norm_3y_fcf_ex_sbc_m": 8688.7
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 1.654,
+      "disruption_premium_pct": 0.35,
+      "ke_pct": 12.39,
+      "kd_pretax_pct": 5.91,
+      "kd_aftertax_pct": 4.55,
+      "equity_weight_pct": 96.1,
+      "debt_weight_pct": 3.9,
+      "wacc_pct": 12.09,
+      "beta_raw": 1.654,
+      "beta_floor_applied": false
+    },
+    "industry_notes": "Caterpillar: cyclical machinery; EBIT margin ranged 14.9-20.2% over 2022-2025 (peak 2023-24). Normalized mid-cycle 16.5% (FY2025 level), not the peak. 2026 consensus +17.4% reflects a strong power-generation/data-center cycle; modeled 6% -> 4% fading to 2.5%. Industrial net debt $3.55B after removing Cat Financial debt. +35 bps cyclical premium."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 6.0,
+      "revenue_m": 71644.3,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 14185.6,
+      "ebita_m": 11821.3,
+      "nopat_m": 9102.4,
+      "reinvestment_m": 2576.2,
+      "reinvestment_rate_pct": 28.3,
+      "roic_pct": 13.7,
+      "fcf_m": 6526.3,
+      "pv_fcf_m": 5822.3,
+      "invested_capital_m": 69260.2,
+      "eva_m": 1040.3
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 4.0,
+      "revenue_m": 74510.1,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 14753.0,
+      "ebita_m": 12294.2,
+      "nopat_m": 9466.5,
+      "reinvestment_m": 1872.5,
+      "reinvestment_rate_pct": 19.8,
+      "roic_pct": 13.7,
+      "fcf_m": 7594.0,
+      "pv_fcf_m": 6044.2,
+      "invested_capital_m": 71132.7,
+      "eva_m": 1093.0
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 3.93,
+      "revenue_m": 77441.1,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 15333.3,
+      "ebita_m": 12777.8,
+      "nopat_m": 9838.9,
+      "reinvestment_m": 1971.4,
+      "reinvestment_rate_pct": 20.0,
+      "roic_pct": 13.8,
+      "fcf_m": 7867.4,
+      "pv_fcf_m": 5586.4,
+      "invested_capital_m": 73104.1,
+      "eva_m": 1239.0
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 3.81,
+      "revenue_m": 80393.6,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 15917.9,
+      "ebita_m": 13264.9,
+      "nopat_m": 10214.0,
+      "reinvestment_m": 2046.0,
+      "reinvestment_rate_pct": 20.0,
+      "roic_pct": 14.0,
+      "fcf_m": 8168.0,
+      "pv_fcf_m": 5174.2,
+      "invested_capital_m": 75150.1,
+      "eva_m": 1375.7
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 3.66,
+      "revenue_m": 83332.4,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 16499.8,
+      "ebita_m": 13749.8,
+      "nopat_m": 10587.4,
+      "reinvestment_m": 2100.2,
+      "reinvestment_rate_pct": 19.8,
+      "roic_pct": 14.1,
+      "fcf_m": 8487.1,
+      "pv_fcf_m": 4796.5,
+      "invested_capital_m": 77250.4,
+      "eva_m": 1501.7
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 3.47,
+      "revenue_m": 86223.7,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 17072.3,
+      "ebita_m": 14226.9,
+      "nopat_m": 10954.7,
+      "reinvestment_m": 2133.0,
+      "reinvestment_rate_pct": 19.5,
+      "roic_pct": 14.2,
+      "fcf_m": 8821.7,
+      "pv_fcf_m": 4447.9,
+      "invested_capital_m": 79383.4,
+      "eva_m": 1615.2
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 3.26,
+      "revenue_m": 89033.6,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 17628.7,
+      "ebita_m": 14690.6,
+      "nopat_m": 11311.7,
+      "reinvestment_m": 2142.0,
+      "reinvestment_rate_pct": 18.9,
+      "roic_pct": 14.2,
+      "fcf_m": 9169.7,
+      "pv_fcf_m": 4124.7,
+      "invested_capital_m": 81525.4,
+      "eva_m": 1714.3
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 3.03,
+      "revenue_m": 91727.6,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 18162.1,
+      "ebita_m": 15135.0,
+      "nopat_m": 11654.0,
+      "reinvestment_m": 2124.4,
+      "reinvestment_rate_pct": 18.2,
+      "roic_pct": 14.3,
+      "fcf_m": 9529.6,
+      "pv_fcf_m": 3824.2,
+      "invested_capital_m": 83649.7,
+      "eva_m": 1797.6
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 2.77,
+      "revenue_m": 94270.5,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 18665.6,
+      "ebita_m": 15554.6,
+      "nopat_m": 11977.1,
+      "reinvestment_m": 2076.9,
+      "reinvestment_rate_pct": 17.3,
+      "roic_pct": 14.3,
+      "fcf_m": 9900.1,
+      "pv_fcf_m": 3544.4,
+      "invested_capital_m": 85726.7,
+      "eva_m": 1863.8
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 2.5,
+      "revenue_m": 96627.2,
+      "ebita_margin_pct": 16.5,
+      "ebit_or_ebitda_m": 19132.2,
+      "ebita_m": 15943.5,
+      "nopat_m": 12276.5,
+      "reinvestment_m": 1996.2,
+      "reinvestment_rate_pct": 16.3,
+      "roic_pct": 14.3,
+      "fcf_m": 10280.3,
+      "pv_fcf_m": 3283.5,
+      "invested_capital_m": 87722.9,
+      "eva_m": 1912.1
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 46648.3,
+    "pv_terminal_value_m": 34924.5,
+    "enterprise_value_m": 81572.8,
+    "equity_value_m": 78024.8,
+    "intrinsic_value_per_share": 170.51,
+    "margin_of_safety_pct": -236.8,
+    "exit_multiple_fv_low": 214.38,
+    "exit_multiple_fv_base": 241.08,
+    "exit_multiple_fv_high": 267.79,
+    "blended_fv": 205.8,
+    "residual_income_fv": 164.0,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 30.74,
+      "consensus_growth_pct": 14.25,
+      "hist_3y_cagr_pct": 4.38,
+      "credibility": "Demanding (above sustainable consensus/history)"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 2.84,
+      "norm_fcf_yield_ex_sbc_pct": 3.31,
+      "peer_median_fcf_yield_pct": 3.1,
+      "ev_to_ebitda": 17.75,
+      "peer_median_ev_to_ebitda": 16.7,
+      "forward_pe": 17.84,
+      "peer_median_forward_pe": 15.3,
+      "peers": [
+        "DE",
+        "CMI",
+        "PCAR",
+        "URI",
+        "TEX"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 11.09,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 189.98
+    },
+    {
+      "wacc_pct": 11.09,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 192.03
+    },
+    {
+      "wacc_pct": 11.09,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 194.29
+    },
+    {
+      "wacc_pct": 12.09,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 169.26
+    },
+    {
+      "wacc_pct": 12.09,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 170.51
+    },
+    {
+      "wacc_pct": 12.09,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 171.87
+    },
+    {
+      "wacc_pct": 13.09,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 152.35
+    },
+    {
+      "wacc_pct": 13.09,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 153.09
+    },
+    {
+      "wacc_pct": 13.09,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 153.88
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 9.0,
+      "tv_m": 172189.8,
+      "pv_tv_m": 54997.0,
+      "ev_m": 101645.3,
+      "intrinsic_value": 214.38
+    },
+    "base": {
+      "multiple": 11.0,
+      "tv_m": 210454.2,
+      "pv_tv_m": 67218.5,
+      "ev_m": 113866.8,
+      "intrinsic_value": 241.08
+    },
+    "high": {
+      "multiple": 13.0,
+      "tv_m": 248718.6,
+      "pv_tv_m": 79440.1,
+      "ev_m": 126088.4,
+      "intrinsic_value": 267.79
+    }
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFF_Driver_Industrial_ExCaptiveFinance) at 12.09% WACC (Rf 5.01%, beta 1.65, ERP 4.25%, +0.35% risk premium). Gordon FV $170.51 (-236.8% MoS), Exit-EV/EBITDA (11.0x) FV $241.08 (-138.2% MoS), Competitive-Fade Residual Income FV $164.00 (-250.2% MoS). Reverse DCF implies 30.7% 10y CAGR vs 14.2% consensus and 4.4% 3y hist (Demanding (above sustainable consensus/history)). Relative check: FCF-ex-SBC yield 2.8%, EV/EBITDA 17.8x vs peer med 16.7x, Fwd P/E 17.8x vs peer med 15.3x."
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/CAT",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}

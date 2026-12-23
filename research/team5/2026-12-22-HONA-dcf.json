@@ -1,0 +1,354 @@
+{
+  "kind": "dcf",
+  "ticker": "HONA",
+  "company": "Honeywell Aerospace Inc.",
+  "industry": "Aerospace & Defense Tier-1 Supplier (Avionics, Engines & Power, Control Systems)",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "HONA 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "PASS: Price $169.71 (2026-12-22 close); no 200WMA - only 28 weekly closes (<200), INELIGIBLE under Amendment 9. Gordon FV $165.14 (-2.8% MoS), Exit-Mult FV $185.43, RI FV $110.42. Reverse DCF implies 5.8% 10y CAGR.",
+  "market_data": {
+    "current_price": 169.71,
+    "wma200": null,
+    "below_200wma": false,
+    "screen_status": "NO_200WMA_<200_WEEKLY_CLOSES",
+    "weekly_closes_yahoo_total": 28,
+    "weekly_closes_since_spin_week": 26,
+    "eligible_200wma_gate": false,
+    "eligibility_note": "INELIGIBLE: only 28 weekly closes in Yahoo history (26 since the spin-off week of Jun 29, 2026), fewer than the 200 required for a 200WMA; scripts/run.py rejects buys under Amendment 9. Screen status: NO_200WMA_<200_WEEKLY_CLOSES.",
+    "sp500_constituent": true,
+    "balance_sheet_note": "Sep 30, 2026 (first standalone quarter-end): total debt $15,897M (long-term debt $15,853M + finance leases $44M), cash $1,558M, net debt $14,295M; minority interest $83M. Spin-off debt: Honeywell Aerospace issued $16.0B of senior unsecured notes before the Jun 29, 2026 distribution, of which $9.1B of new-money note proceeds were paid to Honeywell as a cash distribution, which left standalone book equity negative (-$2,572M). Residual income therefore uses invested capital ($13,281M). Shares: 317.03M (Yahoo; information statement estimated ~316.9M at the 1-for-2 distribution).",
+    "shares_basis": "Common shares outstanding",
+    "pct_vs_200wma": null,
+    "shares_outstanding_m": 317.03,
+    "market_cap_m": 53803.5,
+    "total_debt_m": 15897.0,
+    "cash_m": 1558.0,
+    "net_debt_m": 14295.0,
+    "minority_interest_m": 83.0,
+    "invested_capital_m": 13281.0,
+    "book_equity_m": -2572.0,
+    "yahoo_total_debt_m": 16179.0
+  },
+  "assumptions": {
+    "model_type": "FCFF_Driver_Spinoff_Standalone",
+    "projection_years": 10,
+    "discount_rate_pct": 8.11,
+    "terminal_growth_pct": 3.0,
+    "terminal_multiple": 14.0,
+    "terminal_multiple_type": "EV/EBITDA",
+    "base_10y_rev_cagr_pct": 5.24,
+    "normalized_base": {
+      "baseline_revenue_m": 18450.0,
+      "hist_3y_rev_cagr_pct": 12.34,
+      "consensus_rev_growth_pct": 6.55,
+      "norm_3y_gaap_om_pct": 22.43,
+      "latest_fcf_m": 3201.0,
+      "latest_fcf_ex_sbc_m": 3118.0,
+      "norm_3y_fcf_ex_sbc_m": 2539.3
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 0.905,
+      "disruption_premium_pct": 0.25,
+      "ke_pct": 9.11,
+      "kd_pretax_pct": 6.01,
+      "kd_aftertax_pct": 4.75,
+      "equity_weight_pct": 77.2,
+      "debt_weight_pct": 22.8,
+      "wacc_pct": 8.11,
+      "beta_raw": null,
+      "beta_source": "Aerospace & defense peer median Yahoo beta (GE, RTX, HWM, TDG, LHX, TXT); Yahoo beta for HONA missing",
+      "beta_floor_applied": false
+    },
+    "industry_notes": "Honeywell Aerospace (HONA), spun off from Honeywell on Jun 29, 2026 (1 HONA share per 2 HON shares). Segments (FY2025 revenue share): Electronic Solutions 39% (avionics, navigation & sensors, electromagnetic defense, space), Engines & Power Systems 31%, Control Systems 30%. End markets FY2025: Commercial Air Transport 39%, Business Aviation 20%, Defense & Space ~41%. Carve-out revenue: 2023 $13.79B, 2024 $15.45B, 2025 $17.40B; 9M 2026 $13.52B; 2026 consensus $18.45B (+6.0%), 2027 $19.76B (+7.1%). Baseline revenue = 2026 consensus $18.45B. GAAP operating margin (after SBC of ~$75-90M/yr): 2023 25.8%, 2024 22.7%, 2025 18.7% (Q4 2025 depressed by separation charges); Q3 2026 GAAP 22.1%, adjusted EBIT 25.0% (incl. ~$50M tariff refund). FY2026 pro forma standalone adjusted EBIT guidance $4.375-4.425B (~23.8% margin). Normalized standalone EBITA after SBC 23.5% rising to 24.5%. Backlog $19.3B (+12%). Capex light (~$0.5B/yr; FY2026 ~$650M). Beta: Yahoo beta missing (only ~6 months of trading), so the median Yahoo beta of GE, RTX, HWM, TDG, LHX, TXT (0.905) is used. +25 bps premium for standalone execution, supplier constraints and separation costs."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 7.0,
+      "revenue_m": 19741.5,
+      "ebita_margin_pct": 23.64,
+      "ebit_or_ebitda_m": 4943.5,
+      "ebita_m": 4667.1,
+      "nopat_m": 3687.0,
+      "reinvestment_m": 1309.0,
+      "reinvestment_rate_pct": 35.5,
+      "roic_pct": 27.8,
+      "fcf_m": 2378.1,
+      "pv_fcf_m": 2199.7,
+      "invested_capital_m": 14590.0,
+      "eva_m": 2610.0
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 6.5,
+      "revenue_m": 21024.7,
+      "ebita_margin_pct": 23.75,
+      "ebit_or_ebitda_m": 5288.7,
+      "ebita_m": 4994.3,
+      "nopat_m": 3945.5,
+      "reinvestment_m": 1321.8,
+      "reinvestment_rate_pct": 33.5,
+      "roic_pct": 27.0,
+      "fcf_m": 2623.7,
+      "pv_fcf_m": 2244.8,
+      "invested_capital_m": 15911.8,
+      "eva_m": 2762.3
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 6.35,
+      "revenue_m": 22358.8,
+      "ebita_margin_pct": 23.86,
+      "ebit_or_ebitda_m": 5647.7,
+      "ebita_m": 5334.7,
+      "nopat_m": 4214.4,
+      "reinvestment_m": 1406.8,
+      "reinvestment_rate_pct": 33.4,
+      "roic_pct": 26.5,
+      "fcf_m": 2807.6,
+      "pv_fcf_m": 2221.9,
+      "invested_capital_m": 17318.6,
+      "eva_m": 2923.9
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 6.06,
+      "revenue_m": 23714.3,
+      "ebita_margin_pct": 23.96,
+      "ebit_or_ebitda_m": 6013.7,
+      "ebita_m": 5681.7,
+      "nopat_m": 4488.5,
+      "reinvestment_m": 1468.7,
+      "reinvestment_rate_pct": 32.7,
+      "roic_pct": 25.9,
+      "fcf_m": 3019.9,
+      "pv_fcf_m": 2210.7,
+      "invested_capital_m": 18787.3,
+      "eva_m": 3084.0
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 5.7,
+      "revenue_m": 25065.1,
+      "ebita_margin_pct": 24.05,
+      "ebit_or_ebitda_m": 6380.3,
+      "ebita_m": 6029.4,
+      "nopat_m": 4763.2,
+      "reinvestment_m": 1507.3,
+      "reinvestment_rate_pct": 31.6,
+      "roic_pct": 25.4,
+      "fcf_m": 3255.9,
+      "pv_fcf_m": 2204.7,
+      "invested_capital_m": 20294.5,
+      "eva_m": 3239.5
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 5.26,
+      "revenue_m": 26384.2,
+      "ebita_margin_pct": 24.15,
+      "ebit_or_ebitda_m": 6740.6,
+      "ebita_m": 6371.2,
+      "nopat_m": 5033.2,
+      "reinvestment_m": 1519.0,
+      "reinvestment_rate_pct": 30.2,
+      "roic_pct": 24.8,
+      "fcf_m": 3514.2,
+      "pv_fcf_m": 2201.1,
+      "invested_capital_m": 21813.6,
+      "eva_m": 3387.4
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 4.77,
+      "revenue_m": 27642.9,
+      "ebita_margin_pct": 24.24,
+      "ebit_or_ebitda_m": 7087.2,
+      "ebita_m": 6700.2,
+      "nopat_m": 5293.2,
+      "reinvestment_m": 1499.5,
+      "reinvestment_rate_pct": 28.3,
+      "roic_pct": 24.3,
+      "fcf_m": 3793.6,
+      "pv_fcf_m": 2197.8,
+      "invested_capital_m": 23313.1,
+      "eva_m": 3524.1
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 4.23,
+      "revenue_m": 28811.2,
+      "ebita_margin_pct": 24.33,
+      "ebit_or_ebitda_m": 7412.3,
+      "ebita_m": 7009.0,
+      "nopat_m": 5537.1,
+      "reinvestment_m": 1444.3,
+      "reinvestment_rate_pct": 26.1,
+      "roic_pct": 23.8,
+      "fcf_m": 4092.8,
+      "pv_fcf_m": 2193.3,
+      "invested_capital_m": 24757.4,
+      "eva_m": 3646.4
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 3.64,
+      "revenue_m": 29858.6,
+      "ebita_margin_pct": 24.41,
+      "ebit_or_ebitda_m": 7707.8,
+      "ebita_m": 7289.8,
+      "nopat_m": 5758.9,
+      "reinvestment_m": 1349.0,
+      "reinvestment_rate_pct": 23.4,
+      "roic_pct": 23.3,
+      "fcf_m": 4409.9,
+      "pv_fcf_m": 2185.9,
+      "invested_capital_m": 26106.4,
+      "eva_m": 3751.1
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 30754.4,
+      "ebita_margin_pct": 24.5,
+      "ebit_or_ebitda_m": 7965.4,
+      "ebita_m": 7534.8,
+      "nopat_m": 5952.5,
+      "reinvestment_m": 1209.9,
+      "reinvestment_rate_pct": 20.3,
+      "roic_pct": 22.8,
+      "fcf_m": 4742.6,
+      "pv_fcf_m": 2174.5,
+      "invested_capital_m": 27316.3,
+      "eva_m": 3835.3
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 22034.4,
+    "pv_terminal_value_m": 44697.3,
+    "enterprise_value_m": 66731.7,
+    "equity_value_m": 52353.7,
+    "intrinsic_value_per_share": 165.14,
+    "margin_of_safety_pct": -2.8,
+    "exit_multiple_fv_low": 162.39,
+    "exit_multiple_fv_base": 185.43,
+    "exit_multiple_fv_high": 208.47,
+    "blended_fv": 175.28,
+    "residual_income_fv": 110.42,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 5.81,
+      "consensus_growth_pct": 6.55,
+      "hist_3y_cagr_pct": 12.34,
+      "credibility": "Moderate / Achievable"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 5.8,
+      "norm_fcf_yield_ex_sbc_pct": 4.72,
+      "peer_median_fcf_yield_pct": 2.4,
+      "ev_to_ebitda": 16.08,
+      "peer_median_ev_to_ebitda": 18.7,
+      "forward_pe": 19.72,
+      "peer_median_forward_pe": 24.1,
+      "peers": [
+        "GE",
+        "RTX",
+        "HWM",
+        "TDG",
+        "LHX",
+        "TXT"
+      ],
+      "ttm_fcf_check": {
+        "ttm_period": "Q4 2025-Q3 2026",
+        "ttm_fcf_m": 2295,
+        "ttm_sbc_m": 110,
+        "ttm_fcf_ex_sbc_m": 2185,
+        "ttm_fcf_ex_sbc_yield_pct": 4.06,
+        "note": "Headline FCF-ex-SBC yield uses pre-spin carve-out FY2025 (OCF $3,705M - capex $504M - SBC $83M). TTM includes standalone separation costs and interest is excluded from FCF."
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 7.11,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 205.04
+    },
+    {
+      "wacc_pct": 7.11,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 220.17
+    },
+    {
+      "wacc_pct": 7.11,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 239.41
+    },
+    {
+      "wacc_pct": 8.11,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 156.86
+    },
+    {
+      "wacc_pct": 8.11,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 165.14
+    },
+    {
+      "wacc_pct": 8.11,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 175.15
+    },
+    {
+      "wacc_pct": 9.11,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 123.48
+    },
+    {
+      "wacc_pct": 9.11,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 128.29
+    },
+    {
+      "wacc_pct": 9.11,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 133.92
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 12.0,
+      "tv_m": 95584.8,
+      "pv_tv_m": 43825.8,
+      "ev_m": 65860.2,
+      "intrinsic_value": 162.39
+    },
+    "base": {
+      "multiple": 14.0,
+      "tv_m": 111515.6,
+      "pv_tv_m": 51130.1,
+      "ev_m": 73164.5,
+      "intrinsic_value": 185.43
+    },
+    "high": {
+      "multiple": 16.0,
+      "tv_m": 127446.4,
+      "pv_tv_m": 58434.4,
+      "ev_m": 80468.8,
+      "intrinsic_value": 208.47
+    }
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFF_Driver_Spinoff_Standalone) at 8.11% WACC (Rf 5.01%, beta 0.91, ERP 4.25%, +0.25% risk premium). Gordon FV $165.14 (-2.8% MoS), Exit-EV/EBITDA (14.0x) FV $185.43 (+8.5% MoS), Competitive-Fade Residual Income FV $110.42 (-53.7% MoS). Reverse DCF implies 5.8% 10y CAGR vs 6.5% consensus and 12.3% 3y hist (Moderate / Achievable). Relative check: FCF-ex-SBC yield 5.8%, EV/EBITDA 16.1x vs peer med 18.7x, Fwd P/E 19.7x vs peer med 24.1x. INELIGIBLE for Team 5 buys: only 28 Yahoo weekly closes (<200 required for a 200WMA; Amendment 9), regardless of valuation.",
+    "eligibility": "INELIGIBLE: < 200 weekly closes (no 200WMA)"
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/HONA",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}
