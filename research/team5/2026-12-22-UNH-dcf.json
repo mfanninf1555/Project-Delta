@@ -1,0 +1,293 @@
+{
+  "kind": "dcf",
+  "ticker": "UNH",
+  "company": "UnitedHealth Group Incorporated",
+  "industry": "Managed Care & Healthcare Services",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "UNH 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "WATCH: Price $344.11 vs 200WMA $421.41 (-18.3%). Gordon FV $369.19 (+6.8% MoS), Exit-Mult FV $347.35, RI FV $279.79. Reverse DCF implies 1.5% 10y CAGR.",
+  "market_data": {
+    "current_price": 344.11,
+    "wma200": 421.41,
+    "below_200wma": true,
+    "pct_vs_200wma": -18.34,
+    "shares_outstanding_m": 896.02,
+    "market_cap_m": 308330.3,
+    "total_debt_m": 74331.0,
+    "cash_m": 28549.0,
+    "net_debt_m": 45782.0,
+    "invested_capital_m": 172427.0,
+    "book_equity_m": 98096.0
+  },
+  "assumptions": {
+    "model_type": "FCFE_Financial",
+    "projection_years": 10,
+    "discount_rate_pct": 8.13,
+    "terminal_growth_pct": 3.0,
+    "terminal_multiple": 15.0,
+    "terminal_multiple_type": "P/E",
+    "base_10y_rev_cagr_pct": 2.85,
+    "normalized_base": {
+      "latest_fy_revenue_m": 447567.0,
+      "hist_3y_rev_cagr_pct": 11.35,
+      "consensus_2y_rev_cagr_pct": 1.31,
+      "norm_3y_gaap_om_pct": 7.0,
+      "latest_fcf_m": 16075.0,
+      "latest_fcf_ex_sbc_m": 15104.0,
+      "norm_3y_fcf_ex_sbc_m": 19804.7
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 0.557,
+      "disruption_premium_pct": 0.75,
+      "ke_pct": 8.13,
+      "kd_pretax_pct": 6.01,
+      "kd_aftertax_pct": 4.69,
+      "equity_weight_pct": 80.6,
+      "debt_weight_pct": 19.4,
+      "wacc_pct": 7.46
+    },
+    "industry_notes": "Managed Care (Equity Driver): Modeled on GAAP Net Income (after SBC & $4.0B parent interest) minus statutory capital retention (dNI / Incremental ROE 19%->17%). Discounted at Ke. +75 bps Medicare Advantage policy/Star-rating risk premium."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 1.5,
+      "revenue_m": 454280.5,
+      "net_margin_pct": 4.27,
+      "ebit_or_ebitda_m": 19400.6,
+      "retained_capital_m": 3172.7,
+      "fcf_m": 16227.9,
+      "pv_fcf_m": 15007.8,
+      "book_equity_m": 101268.7,
+      "residual_income_m": 11425.4
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 467908.9,
+      "net_margin_pct": 4.33,
+      "ebit_or_ebitda_m": 20247.8,
+      "retained_capital_m": 4511.8,
+      "fcf_m": 15736.0,
+      "pv_fcf_m": 13458.7,
+      "book_equity_m": 105780.5,
+      "residual_income_m": 12014.7
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 481946.2,
+      "net_margin_pct": 4.38,
+      "ebit_or_ebitda_m": 21107.7,
+      "retained_capital_m": 4634.2,
+      "fcf_m": 16473.5,
+      "pv_fcf_m": 13030.1,
+      "book_equity_m": 110414.7,
+      "residual_income_m": 12507.8
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 496404.6,
+      "net_margin_pct": 4.43,
+      "ebit_or_ebitda_m": 21988.1,
+      "retained_capital_m": 4801.8,
+      "fcf_m": 17186.3,
+      "pv_fcf_m": 12571.8,
+      "book_equity_m": 115216.5,
+      "residual_income_m": 13011.4
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 511296.7,
+      "net_margin_pct": 4.48,
+      "ebit_or_ebitda_m": 22892.8,
+      "retained_capital_m": 4995.2,
+      "fcf_m": 17897.6,
+      "pv_fcf_m": 12107.8,
+      "book_equity_m": 120211.7,
+      "residual_income_m": 13525.7
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 526635.6,
+      "net_margin_pct": 4.52,
+      "ebit_or_ebitda_m": 23824.4,
+      "retained_capital_m": 5208.0,
+      "fcf_m": 18616.4,
+      "pv_fcf_m": 11647.1,
+      "book_equity_m": 125419.7,
+      "residual_income_m": 14051.2
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 542434.7,
+      "net_margin_pct": 4.57,
+      "ebit_or_ebitda_m": 24785.1,
+      "retained_capital_m": 5437.9,
+      "fcf_m": 19347.2,
+      "pv_fcf_m": 11194.2,
+      "book_equity_m": 130857.6,
+      "residual_income_m": 14588.5
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 558707.7,
+      "net_margin_pct": 4.61,
+      "ebit_or_ebitda_m": 25776.6,
+      "retained_capital_m": 5683.8,
+      "fcf_m": 20092.8,
+      "pv_fcf_m": 10751.6,
+      "book_equity_m": 136541.4,
+      "residual_income_m": 15137.9
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 575469.0,
+      "net_margin_pct": 4.66,
+      "ebit_or_ebitda_m": 26800.6,
+      "retained_capital_m": 5945.4,
+      "fcf_m": 20855.1,
+      "pv_fcf_m": 10320.4,
+      "book_equity_m": 142486.9,
+      "residual_income_m": 15699.7
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 592733.0,
+      "net_margin_pct": 4.7,
+      "ebit_or_ebitda_m": 27858.5,
+      "retained_capital_m": 6222.9,
+      "fcf_m": 21635.5,
+      "pv_fcf_m": 9901.6,
+      "book_equity_m": 148709.8,
+      "residual_income_m": 16274.3
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 119991.1,
+    "pv_terminal_value_m": 210811.3,
+    "enterprise_value_m": 330802.4,
+    "equity_value_m": 330802.4,
+    "intrinsic_value_per_share": 369.19,
+    "margin_of_safety_pct": 6.8,
+    "exit_multiple_fv_low": 318.89,
+    "exit_multiple_fv_base": 347.35,
+    "exit_multiple_fv_high": 375.81,
+    "blended_fv": 358.27,
+    "residual_income_fv": 279.79,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 1.54,
+      "consensus_2y_cagr_pct": 1.31,
+      "hist_3y_cagr_pct": 11.35,
+      "credibility": "Moderate / Achievable"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 4.9,
+      "norm_fcf_yield_ex_sbc_pct": 6.42,
+      "peer_median_fcf_yield_pct": 9.8,
+      "ev_to_ebitda": 12.51,
+      "peer_median_ev_to_ebitda": 8.6,
+      "forward_pe": 14.56,
+      "peer_median_forward_pe": 11.5,
+      "peers": [
+        "ELV",
+        "CI",
+        "CVS",
+        "HUM",
+        "CNC"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 7.13,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 435.37
+    },
+    {
+      "wacc_pct": 7.13,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 461.23
+    },
+    {
+      "wacc_pct": 7.13,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 494.07
+    },
+    {
+      "wacc_pct": 8.13,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 354.87
+    },
+    {
+      "wacc_pct": 8.13,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 369.19
+    },
+    {
+      "wacc_pct": 8.13,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 386.51
+    },
+    {
+      "wacc_pct": 9.13,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 298.89
+    },
+    {
+      "wacc_pct": 9.13,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 307.34
+    },
+    {
+      "wacc_pct": 9.13,
+      "terminal_growth_pct": 3.5,
+      "intrinsic_value": 317.22
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 13.0,
+      "tv_m": 362160.5,
+      "pv_tv_m": 165744.5,
+      "equity_value_m": 285735.5,
+      "intrinsic_value": 318.89
+    },
+    "base": {
+      "multiple": 15.0,
+      "tv_m": 417877.5,
+      "pv_tv_m": 191243.6,
+      "equity_value_m": 311234.7,
+      "intrinsic_value": 347.35
+    },
+    "high": {
+      "multiple": 17.0,
+      "tv_m": 473594.5,
+      "pv_tv_m": 216742.8,
+      "equity_value_m": 336733.8,
+      "intrinsic_value": 375.81
+    }
+  },
+  "decision": {
+    "verdict": "WATCH",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "prior_20y_fv": 498.1,
+    "prior_20y_plan_usd": 0,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFE_Financial) at 8.13% discount rate (Rf 5.01%, beta 0.56, ERP 4.25%, +0.75% disruption premium). Gordon FV $369.19 (+6.8% MoS), Exit-P/E (15.0x) FV $347.35 (+0.9% MoS), Competitive-Fade Residual Income FV $279.79 (-23.0% MoS). Reverse DCF implies 1.5% 10y CAGR vs 1.3% 2y consensus and 11.4% 3y hist (Moderate / Achievable). Relative check: FCF-ex-SBC yield 4.9% (norm 6.4%), EV/EBITDA 12.5x vs peer med 8.6x, Fwd P/E 14.6x vs peer med 11.5x. Does not clear our upgraded 10y driver DCF + disruption-adjusted WACC hurdle at current price."
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/UNH",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}

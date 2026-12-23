@@ -1,0 +1,333 @@
+{
+  "kind": "dcf",
+  "ticker": "PPG",
+  "company": "PPG Industries, Inc.",
+  "industry": "Specialty Chemicals & Coatings",
+  "date": "2026-12-22",
+  "author": "Team 5 - Delta",
+  "title": "PPG 10-Year ROIC-Consistent Driver DCF (2026-12-22)",
+  "summary": "PASS: Price $115.65 vs 200WMA $116.49 (-0.7%). Gordon FV $95.77 (-20.8% MoS), Exit-Mult FV $103.78, RI FV $78.31. Reverse DCF implies 6.1% 10y CAGR.",
+  "market_data": {
+    "current_price": 115.65,
+    "wma200": 116.49,
+    "below_200wma": true,
+    "pct_vs_200wma": -0.72,
+    "shares_outstanding_m": 220.9,
+    "market_cap_m": 25547.1,
+    "total_debt_m": 7474.0,
+    "cash_m": 1642.0,
+    "net_debt_m": 5832.0,
+    "minority_interest_m": 0.0,
+    "invested_capital_m": 15327.0,
+    "book_equity_m": 8486.0
+  },
+  "assumptions": {
+    "model_type": "FCFF_Driver",
+    "projection_years": 10,
+    "discount_rate_pct": 8.35,
+    "terminal_growth_pct": 2.5,
+    "terminal_multiple": 10.5,
+    "terminal_multiple_type": "EV/EBITDA",
+    "base_10y_rev_cagr_pct": 2.96,
+    "normalized_base": {
+      "baseline_revenue_m": 15875.0,
+      "hist_3y_rev_cagr_pct": 0.55,
+      "consensus_rev_growth_pct": 4.25,
+      "norm_3y_gaap_om_pct": 13.93,
+      "latest_fcf_m": 1163.0,
+      "latest_fcf_ex_sbc_m": 1117.0,
+      "norm_3y_fcf_ex_sbc_m": 1204.3
+    },
+    "wacc_breakdown": {
+      "rf_pct": 5.01,
+      "erp_pct": 4.25,
+      "beta": 0.96,
+      "disruption_premium_pct": 0.35,
+      "ke_pct": 9.44,
+      "kd_pretax_pct": 6.01,
+      "kd_aftertax_pct": 4.63,
+      "equity_weight_pct": 77.4,
+      "debt_weight_pct": 22.6,
+      "wacc_pct": 8.35
+    },
+    "industry_notes": "Global Coatings: Mid-cycle 3y avg EBITA margin 14.8% (minimal SBC ~$46M), modest organic growth (3-4.5% fading to 2.5%), cyclical industrial/auto refinish exposure (+35 bps cyclical premium). RONIC 18%->14%."
+  },
+  "projections": [
+    {
+      "year": 1,
+      "revenue_growth_pct": 4.5,
+      "revenue_m": 16589.4,
+      "ebita_margin_pct": 14.57,
+      "ebit_or_ebitda_m": 2848.5,
+      "ebita_m": 2417.2,
+      "nopat_m": 1861.2,
+      "reinvestment_m": 493.2,
+      "reinvestment_rate_pct": 26.5,
+      "roic_pct": 12.1,
+      "fcf_m": 1368.0,
+      "pv_fcf_m": 1262.6,
+      "invested_capital_m": 15820.2,
+      "eva_m": 581.4
+    },
+    {
+      "year": 2,
+      "revenue_growth_pct": 3.0,
+      "revenue_m": 17087.1,
+      "ebita_margin_pct": 14.63,
+      "ebit_or_ebitda_m": 2943.6,
+      "ebita_m": 2499.4,
+      "nopat_m": 1924.5,
+      "reinvestment_m": 360.5,
+      "reinvestment_rate_pct": 18.7,
+      "roic_pct": 12.2,
+      "fcf_m": 1564.0,
+      "pv_fcf_m": 1332.2,
+      "invested_capital_m": 16180.8,
+      "eva_m": 603.5
+    },
+    {
+      "year": 3,
+      "revenue_growth_pct": 2.97,
+      "revenue_m": 17595.0,
+      "ebita_margin_pct": 14.68,
+      "ebit_or_ebitda_m": 3040.4,
+      "ebita_m": 2582.9,
+      "nopat_m": 1988.8,
+      "reinvestment_m": 375.8,
+      "reinvestment_rate_pct": 18.9,
+      "roic_pct": 12.3,
+      "fcf_m": 1613.0,
+      "pv_fcf_m": 1268.1,
+      "invested_capital_m": 16556.6,
+      "eva_m": 637.7
+    },
+    {
+      "year": 4,
+      "revenue_growth_pct": 2.93,
+      "revenue_m": 18110.2,
+      "ebita_margin_pct": 14.73,
+      "ebit_or_ebitda_m": 3138.4,
+      "ebita_m": 2667.5,
+      "nopat_m": 2054.0,
+      "reinvestment_m": 391.1,
+      "reinvestment_rate_pct": 19.0,
+      "roic_pct": 12.4,
+      "fcf_m": 1662.9,
+      "pv_fcf_m": 1206.6,
+      "invested_capital_m": 16947.7,
+      "eva_m": 671.5
+    },
+    {
+      "year": 5,
+      "revenue_growth_pct": 2.87,
+      "revenue_m": 18630.6,
+      "ebita_margin_pct": 14.78,
+      "ebit_or_ebitda_m": 3237.5,
+      "ebita_m": 2753.1,
+      "nopat_m": 2119.9,
+      "reinvestment_m": 406.2,
+      "reinvestment_rate_pct": 19.2,
+      "roic_pct": 12.5,
+      "fcf_m": 1713.7,
+      "pv_fcf_m": 1147.6,
+      "invested_capital_m": 17353.9,
+      "eva_m": 704.8
+    },
+    {
+      "year": 6,
+      "revenue_growth_pct": 2.81,
+      "revenue_m": 19154.2,
+      "ebita_margin_pct": 14.82,
+      "ebit_or_ebitda_m": 3337.4,
+      "ebita_m": 2839.4,
+      "nopat_m": 2186.3,
+      "reinvestment_m": 421.1,
+      "reinvestment_rate_pct": 19.3,
+      "roic_pct": 12.6,
+      "fcf_m": 1765.3,
+      "pv_fcf_m": 1091.0,
+      "invested_capital_m": 17775.0,
+      "eva_m": 737.3
+    },
+    {
+      "year": 7,
+      "revenue_growth_pct": 2.74,
+      "revenue_m": 19679.3,
+      "ebita_margin_pct": 14.87,
+      "ebit_or_ebitda_m": 3437.8,
+      "ebita_m": 2926.2,
+      "nopat_m": 2253.1,
+      "reinvestment_m": 435.7,
+      "reinvestment_rate_pct": 19.3,
+      "roic_pct": 12.7,
+      "fcf_m": 1817.5,
+      "pv_fcf_m": 1036.7,
+      "invested_capital_m": 18210.6,
+      "eva_m": 768.9
+    },
+    {
+      "year": 8,
+      "revenue_growth_pct": 2.67,
+      "revenue_m": 20203.9,
+      "ebita_margin_pct": 14.91,
+      "ebit_or_ebitda_m": 3538.4,
+      "ebita_m": 3013.1,
+      "nopat_m": 2320.1,
+      "reinvestment_m": 449.8,
+      "reinvestment_rate_pct": 19.4,
+      "roic_pct": 12.7,
+      "fcf_m": 1870.3,
+      "pv_fcf_m": 984.7,
+      "invested_capital_m": 18660.4,
+      "eva_m": 799.5
+    },
+    {
+      "year": 9,
+      "revenue_growth_pct": 2.59,
+      "revenue_m": 20726.2,
+      "ebita_margin_pct": 14.96,
+      "ebit_or_ebitda_m": 3638.9,
+      "ebita_m": 3100.0,
+      "nopat_m": 2387.0,
+      "reinvestment_m": 463.4,
+      "reinvestment_rate_pct": 19.4,
+      "roic_pct": 12.8,
+      "fcf_m": 1923.7,
+      "pv_fcf_m": 934.7,
+      "invested_capital_m": 19123.8,
+      "eva_m": 828.9
+    },
+    {
+      "year": 10,
+      "revenue_growth_pct": 2.5,
+      "revenue_m": 21244.3,
+      "ebita_margin_pct": 15.0,
+      "ebit_or_ebitda_m": 3739.0,
+      "ebita_m": 3186.7,
+      "nopat_m": 2453.7,
+      "reinvestment_m": 476.3,
+      "reinvestment_rate_pct": 19.4,
+      "roic_pct": 12.8,
+      "fcf_m": 1977.4,
+      "pv_fcf_m": 886.8,
+      "invested_capital_m": 19600.1,
+      "eva_m": 856.9
+    }
+  ],
+  "valuation": {
+    "pv_explicit_fcf_m": 11150.9,
+    "pv_terminal_value_m": 15837.0,
+    "enterprise_value_m": 26988.0,
+    "equity_value_m": 21156.0,
+    "intrinsic_value_per_share": 95.77,
+    "margin_of_safety_pct": -20.8,
+    "exit_multiple_fv_low": 92.39,
+    "exit_multiple_fv_base": 103.78,
+    "exit_multiple_fv_high": 115.16,
+    "blended_fv": 99.78,
+    "residual_income_fv": 78.31,
+    "reverse_dcf": {
+      "implied_10y_cagr_pct": 6.09,
+      "consensus_growth_pct": 4.25,
+      "hist_3y_cagr_pct": 0.55,
+      "credibility": "Demanding (above sustainable consensus/history)"
+    },
+    "relative_valuation": {
+      "fcf_yield_ex_sbc_pct": 4.37,
+      "norm_fcf_yield_ex_sbc_pct": 4.71,
+      "peer_median_fcf_yield_pct": 3.0,
+      "ev_to_ebitda": 11.43,
+      "peer_median_ev_to_ebitda": 18.2,
+      "forward_pe": 13.34,
+      "peer_median_forward_pe": 18.9,
+      "peers": [
+        "SHW",
+        "RPM",
+        "AXTA",
+        "ECL",
+        "APD"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "wacc_pct": 7.35,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 115.87
+    },
+    {
+      "wacc_pct": 7.35,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 121.44
+    },
+    {
+      "wacc_pct": 7.35,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 128.23
+    },
+    {
+      "wacc_pct": 8.35,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 92.66
+    },
+    {
+      "wacc_pct": 8.35,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 95.77
+    },
+    {
+      "wacc_pct": 8.35,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 99.43
+    },
+    {
+      "wacc_pct": 9.35,
+      "terminal_growth_pct": 2.0,
+      "intrinsic_value": 75.82
+    },
+    {
+      "wacc_pct": 9.35,
+      "terminal_growth_pct": 2.5,
+      "intrinsic_value": 77.62
+    },
+    {
+      "wacc_pct": 9.35,
+      "terminal_growth_pct": 3.0,
+      "intrinsic_value": 79.68
+    }
+  ],
+  "exit_multiple_sensitivity": {
+    "low": {
+      "multiple": 9.0,
+      "tv_m": 33651.0,
+      "pv_tv_m": 15090.7,
+      "ev_m": 26241.6,
+      "intrinsic_value": 92.39
+    },
+    "base": {
+      "multiple": 10.5,
+      "tv_m": 39259.5,
+      "pv_tv_m": 17605.8,
+      "ev_m": 28756.7,
+      "intrinsic_value": 103.78
+    },
+    "high": {
+      "multiple": 12.0,
+      "tv_m": 44868.0,
+      "pv_tv_m": 20120.9,
+      "ev_m": 31271.8,
+      "intrinsic_value": 115.16
+    }
+  },
+  "decision": {
+    "verdict": "PASS",
+    "target_weight_pct": 0.0,
+    "target_usd": 0,
+    "prior_20y_fv": 116.17,
+    "rationale": "10Y ROIC-consistent driver DCF (FCFF_Driver) at 8.35% WACC (Rf 5.01%, beta 0.96, ERP 4.25%, +0.35% risk premium). Gordon FV $95.77 (-20.8% MoS), Exit-EV/EBITDA (10.5x) FV $103.78 (-11.4% MoS), Competitive-Fade Residual Income FV $78.31 (-47.7% MoS). Reverse DCF implies 6.1% 10y CAGR vs 4.2% consensus and 0.6% 3y hist (Demanding (above sustainable consensus/history)). Relative check: FCF-ex-SBC yield 4.4%, EV/EBITDA 11.4x vs peer med 18.2x, Fwd P/E 13.3x vs peer med 18.9x."
+  },
+  "sources": [
+    "https://finance.yahoo.com/quote/PPG",
+    "Yahoo Finance 10Y Treasury (^TNX) & 200-week moving average (as of 2026-12-22 close)"
+  ]
+}
