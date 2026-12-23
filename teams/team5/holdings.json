@@ -1,12 +1,32 @@
 [
   {
+    "ticker": "BKNG",
+    "shares": 98.531874,
+    "cost_basis": 15000.0,
+    "avg_cost": 152.235002,
+    "last_price": 152.23500061035156,
+    "market_value": 15000.0,
+    "price_source": "Yahoo Finance BKNG latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/BKNG/history/)",
+    "weight": 0.059482
+  },
+  {
+    "ticker": "INTU",
+    "shares": 54.190204,
+    "cost_basis": 15000.0,
+    "avg_cost": 276.802796,
+    "last_price": 276.80279541015625,
+    "market_value": 15000.0,
+    "price_source": "Yahoo Finance INTU latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/INTU/history/)",
+    "weight": 0.059482
+  },
+  {
     "ticker": "SPCX",
     "shares": 332.557366,
     "cost_basis": 50000.0,
     "avg_cost": 150.35,
-    "last_price": 150.35,
-    "market_value": 50000.0,
-    "price_source": "SPCX official close (session 2026-12-22) @ 2026-12-22 close 16:00 ET, verified from StockAnalysis historical prices (data: S&P Global Market Intelligence) (https://stockanalysis.com/stocks/spcx/history/) and Gotrade 'Regular-session close on Tuesday, December 22, 2026, 4:00 p.m.' (https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-23-2026/); Yahoo Finance quote header 'At close: December 22 at 4:00:01 PM EST' 150.35 (Yahoo daily Close bar still blank) (https://finance.yahoo.com/quote/SPCX/history/); booked to the 2026-12-23 09:00 ET slot on owner Matt's instruction 'Find the close price and execute it.'",
-    "weight": 0.2
+    "last_price": 156.89999389648438,
+    "market_value": 52178.25,
+    "price_source": "Yahoo Finance SPCX latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/SPCX/history/)",
+    "weight": 0.20691
   }
 ]

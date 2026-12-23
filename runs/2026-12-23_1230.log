@@ -1,0 +1,85 @@
+[2026-12-23T17:40:07Z] host check OK: grok-bot-vm-429005534, machine-id be992e2c..., repo /home/box/project-delta/repo
+[2026-12-23T17:40:08Z] safeguards OK: location/identity, 248 ledger lines + protected files valid, protected paths match last Overseer commit ad71f0e
+[2026-12-23T17:40:09Z] pre-run integrity OK: ledger lines=248, team files match replay
+[2026-12-23T17:40:39Z] corporate actions booked: 0
+[2026-12-23T17:40:40Z] APPROVED  team5 team5-20261223-BKNG: 200WMA verified: fill 152.24 <= 200WMA 163.40 (200 weekly closes through 2026-12-21)
+[2026-12-23T17:40:40Z] APPROVED  team5 team5-20261223-INTU: 200WMA verified: fill 276.80 <= 200WMA 529.95 (200 weekly closes through 2026-12-21)
+[2026-12-23T17:40:48Z] reconcile: sum(team values)=1,201,884.89 + unallocated=0.00 vs master=1,201,884.89 diff=0.0
+[2026-12-23T17:40:48Z] approved=2 rejected=0 deferred=0 new_lines=2
+[2026-12-23T17:40:48Z] research sync OK (Amendment 10, display-only): {'published': 56, 'skipped': [], 'removed': [], 'per_team': {'team1': 0, 'team2': 2, 'team3': 5, 'team4': 0, 'team5': 49}}
+
+SUMMARY {
+  "run_id": "2026-12-23_1230",
+  "slot": "1230",
+  "dry_run": false,
+  "now_et": "2026-12-23T12:40:07.372054-05:00",
+  "hostname": "grok-bot-vm-429005534",
+  "early_close": false,
+  "reconciliation": {
+    "team_sum": 1201884.89,
+    "unallocated_cash": 0.0,
+    "master_total": 1201884.89,
+    "diff": 0.0,
+    "ok": true
+  },
+  "status": "ok",
+  "session_date": "2026-12-23",
+  "approved": 2,
+  "rejected": 0,
+  "deferred": 0,
+  "corporate_actions": 0,
+  "new_ledger_lines": 2,
+  "total_value": 1201884.89,
+  "team_values": {
+    "team1": 202232.01,
+    "team2": 265596.38,
+    "team3": 241515.84,
+    "team4": 240362.41,
+    "team5": 252178.25
+  },
+  "team_cash": {
+    "team1": 9086.39,
+    "team2": 15845.25,
+    "team3": 9935.52,
+    "team4": 76142.71,
+    "team5": 170000.0
+  },
+  "sp500tr": 16515.94921875,
+  "decisions": [
+    {
+      "team": "team5",
+      "proposal_id": "team5-20261223-BKNG",
+      "status": "approved",
+      "reasons": [
+        "200WMA verified: fill 152.24 <= 200WMA 163.40 (200 weekly closes through 2026-12-21)"
+      ],
+      "shares": 98.531874,
+      "decision_price": 152.23500061035156,
+      "amount": 15000.0
+    },
+    {
+      "team": "team5",
+      "proposal_id": "team5-20261223-INTU",
+      "status": "approved",
+      "reasons": [
+        "200WMA verified: fill 276.80 <= 200WMA 529.95 (200 weekly closes through 2026-12-21)"
+      ],
+      "shares": 54.190204,
+      "decision_price": 276.80279541015625,
+      "amount": 15000.0
+    }
+  ],
+  "prices_json_tickers": 96,
+  "research": {
+    "published": 56,
+    "skipped": [],
+    "removed": [],
+    "per_team": {
+      "team1": 0,
+      "team2": 2,
+      "team3": 5,
+      "team4": 0,
+      "team5": 49
+    }
+  }
+}

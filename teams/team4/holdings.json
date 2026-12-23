@@ -4,69 +4,69 @@
     "shares": 52.0,
     "cost_basis": 17387.24,
     "avg_cost": 334.37,
-    "last_price": 388.94000244140625,
-    "market_value": 20224.88,
-    "price_source": "AVGO fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.084573
+    "last_price": 396.114990234375,
+    "market_value": 20597.98,
+    "price_source": "Yahoo Finance AVGO latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/AVGO/history/)",
+    "weight": 0.085696
   },
   {
     "ticker": "NOC",
     "shares": 37.0,
     "cost_basis": 19758.0,
     "avg_cost": 534.0,
-    "last_price": 577.4000244140625,
-    "market_value": 21363.8,
-    "price_source": "NOC fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.089336
+    "last_price": 580.780029296875,
+    "market_value": 21488.86,
+    "price_source": "Yahoo Finance NOC latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/NOC/history/)",
+    "weight": 0.089402
   },
   {
     "ticker": "NVDA",
     "shares": 200.0,
     "cost_basis": 29513.32,
     "avg_cost": 147.5666,
-    "last_price": 134.92999267578125,
-    "market_value": 26986.0,
-    "price_source": "NVDA fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.112846
+    "last_price": 137.1300048828125,
+    "market_value": 27426.0,
+    "price_source": "Yahoo Finance NVDA latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/NVDA/history/)",
+    "weight": 0.114103
   },
   {
     "ticker": "RTX",
     "shares": 155.0,
     "cost_basis": 29967.7,
     "avg_cost": 193.34,
-    "last_price": 206.83999633789062,
-    "market_value": 32060.2,
-    "price_source": "RTX fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.134065
+    "last_price": 208.19000244140625,
+    "market_value": 32269.45,
+    "price_source": "Yahoo Finance RTX latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/RTX/history/)",
+    "weight": 0.134253
   },
   {
     "ticker": "SCHP",
     "shares": 1150.0,
     "cost_basis": 29181.5,
     "avg_cost": 25.375217,
-    "last_price": 25.020000457763672,
-    "market_value": 28773.0,
-    "price_source": "SCHP fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.120319
+    "last_price": 25.0,
+    "market_value": 28750.0,
+    "price_source": "Yahoo Finance SCHP latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/SCHP/history/)",
+    "weight": 0.119611
   },
   {
     "ticker": "VRT",
     "shares": 76.0,
     "cost_basis": 15962.64,
     "avg_cost": 210.034737,
-    "last_price": 181.7100067138672,
-    "market_value": 13809.96,
-    "price_source": "VRT fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.057748
+    "last_price": 182.125,
+    "market_value": 13841.5,
+    "price_source": "Yahoo Finance VRT latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/VRT/history/)",
+    "weight": 0.057586
   },
   {
     "ticker": "XLF",
     "shares": 358.0,
     "cost_basis": 19947.76,
     "avg_cost": 55.72,
-    "last_price": 55.25,
-    "market_value": 19779.5,
-    "price_source": "XLF fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
-    "weight": 0.082711
+    "last_price": 55.43550109863281,
+    "market_value": 19845.91,
+    "price_source": "Yahoo Finance XLF latest regular-session quote (1m bar close) @ 2026-12-23T12:40-0500 ET (https://finance.yahoo.com/quote/XLF/history/)",
+    "weight": 0.082567
   }
 ]
