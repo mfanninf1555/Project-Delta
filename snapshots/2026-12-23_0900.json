@@ -6,7 +6,7 @@
   "early_close": false,
   "inception_date": "2026-10-20",
   "total_value": 1197397.92,
-  "cash": 361009.87,
+  "cash": 311009.87,
   "unallocated_cash": 0.0,
   "positions": [
     {
@@ -1075,6 +1075,17 @@
       "market_value": 19779.5,
       "price_source": "XLF fallback to Overseer-booked 16:30 official close for 2026-12-22 (Yahoo daily Close missing); source snapshots/2026-12-22_1630.json commit d0be557cdb221216a716d9afd1378082f21d3231 @ 2026-12-22 close",
       "weight": 0.082711
+    },
+    {
+      "team": "team5",
+      "ticker": "SPCX",
+      "shares": 332.557366,
+      "cost_basis": 50000.0,
+      "avg_cost": 150.35,
+      "last_price": 150.35,
+      "market_value": 50000.0,
+      "price_source": "SPCX official close (session 2026-12-22) @ 2026-12-22 close 16:00 ET, verified from StockAnalysis historical prices (data: S&P Global Market Intelligence) (https://stockanalysis.com/stocks/spcx/history/) and Gotrade 'Regular-session close on Tuesday, December 22, 2026, 4:00 p.m.' (https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-23-2026/); Yahoo Finance quote header 'At close: December 22 at 4:00:01 PM EST' 150.35 (Yahoo daily Close bar still blank) (https://finance.yahoo.com/quote/SPCX/history/); booked to the 2026-12-23 09:00 ET slot on owner Matt's instruction 'Find the close price and execute it.'",
+      "weight": 0.2
     }
   ],
   "teams": {
@@ -1103,10 +1114,10 @@
       "names": 7
     },
     "team5": {
-      "cash": 250000.0,
-      "holdings_value": 0.0,
+      "cash": 200000.0,
+      "holdings_value": 50000.0,
       "value": 250000.0,
-      "names": 0
+      "names": 1
     }
   },
   "sp500_price": 7318.06982421875,
@@ -1136,5 +1147,5 @@
     "diff": 0.0,
     "ok": true
   },
-  "ledger_lines": 247
+  "ledger_lines": 248
 }
