@@ -4,79 +4,79 @@
     "shares": 124.0,
     "cost_basis": 32566.12,
     "avg_cost": 262.63,
-    "last_price": 273.4549865722656,
-    "market_value": 33908.42,
-    "price_source": "Yahoo Finance AMZN latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/AMZN/history/)",
-    "weight": 0.165762
+    "last_price": 274.2099914550781,
+    "market_value": 34002.04,
+    "price_source": "Yahoo Finance AMZN official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/AMZN/history/)",
+    "weight": 0.16641
   },
   {
     "ticker": "CRDO",
     "shares": 140.0,
     "cost_basis": 20536.73,
     "avg_cost": 146.690929,
-    "last_price": 95.15499877929688,
-    "market_value": 13321.7,
-    "price_source": "Yahoo Finance CRDO latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/CRDO/history/)",
-    "weight": 0.065123
+    "last_price": 94.1500015258789,
+    "market_value": 13181.0,
+    "price_source": "Yahoo Finance CRDO official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/CRDO/history/)",
+    "weight": 0.064509
   },
   {
     "ticker": "DASH",
     "shares": 170.0,
     "cost_basis": 26712.1,
     "avg_cost": 157.13,
-    "last_price": 177.55999755859375,
-    "market_value": 30185.2,
-    "price_source": "Yahoo Finance DASH latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/DASH/history/)",
-    "weight": 0.147561
+    "last_price": 177.33999633789062,
+    "market_value": 30147.8,
+    "price_source": "Yahoo Finance DASH official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/DASH/history/)",
+    "weight": 0.147547
   },
   {
     "ticker": "DDOG",
     "shares": 97.0,
     "cost_basis": 24873.71,
     "avg_cost": 256.43,
-    "last_price": 196.7899932861328,
-    "market_value": 19088.63,
-    "price_source": "Yahoo Finance DDOG latest regular-session quote (1m bar close) @ 2026-12-24T12:32-0500 ET (https://finance.yahoo.com/quote/DDOG/history/)",
-    "weight": 0.093315
+    "last_price": 196.8300018310547,
+    "market_value": 19092.51,
+    "price_source": "Yahoo Finance DDOG official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/DDOG/history/)",
+    "weight": 0.093441
   },
   {
     "ticker": "GOOGL",
     "shares": 48.0,
     "cost_basis": 16333.2,
     "avg_cost": 340.275,
-    "last_price": 292.5199890136719,
-    "market_value": 14040.96,
-    "price_source": "Yahoo Finance GOOGL latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/GOOGL/history/)",
-    "weight": 0.068639
+    "last_price": 292.9100036621094,
+    "market_value": 14059.68,
+    "price_source": "Yahoo Finance GOOGL official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/GOOGL/history/)",
+    "weight": 0.06881
   },
   {
     "ticker": "ISRG",
     "shares": 67.0,
     "cost_basis": 28710.51,
     "avg_cost": 428.515075,
-    "last_price": 438.0,
-    "market_value": 29346.0,
-    "price_source": "Yahoo Finance ISRG latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/ISRG/history/)",
-    "weight": 0.143458
+    "last_price": 438.2799987792969,
+    "market_value": 29364.76,
+    "price_source": "Yahoo Finance ISRG official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/ISRG/history/)",
+    "weight": 0.143714
   },
   {
     "ticker": "NOW",
     "shares": 135.0,
     "cost_basis": 20187.9,
     "avg_cost": 149.54,
-    "last_price": 80.01000213623047,
-    "market_value": 10801.35,
-    "price_source": "Yahoo Finance NOW latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/NOW/history/)",
-    "weight": 0.052802
+    "last_price": 80.26000213623047,
+    "market_value": 10835.1,
+    "price_source": "Yahoo Finance NOW official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/NOW/history/)",
+    "weight": 0.053028
   },
   {
     "ticker": "TSM",
     "shares": 128.0,
     "cost_basis": 51833.02,
     "avg_cost": 404.945469,
-    "last_price": 349.864990234375,
-    "market_value": 44782.72,
-    "price_source": "Yahoo Finance TSM latest regular-session quote (1m bar close) @ 2026-12-24T12:33-0500 ET (https://finance.yahoo.com/quote/TSM/history/)",
-    "weight": 0.218921
+    "last_price": 348.1099853515625,
+    "market_value": 44558.08,
+    "price_source": "Yahoo Finance TSM official close (daily Close, session 2026-12-24, early close) @ 2026-12-24 close 13:00 ET (https://finance.yahoo.com/quote/TSM/history/)",
+    "weight": 0.218072
   }
 ]
