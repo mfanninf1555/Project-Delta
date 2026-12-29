@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:33:56Z",
+  "updated_at": "2026-12-29T21:45:40Z",
   "teams": {
     "team1": [],
     "team2": [
@@ -106,6 +106,20 @@
     ],
     "team4": [],
     "team5": [
+      {
+        "id": "team5/close_review_2026-12-29.md",
+        "team": "team5",
+        "filename": "close_review_2026-12-29.md",
+        "path": "research/team5/close_review_2026-12-29.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 5 close review \u2014 2026-12-29 (16:20 ET)",
+        "ticker": null,
+        "date": "2026-12-29",
+        "author": null,
+        "summary": "- Regular NYSE session. Sleeve unchanged: cash $170,000; SPCX 332.557366 sh (filled); BKNG & INTU $15k starters. Value $252,183.61 (12:30 run). No 12:30 proposals; inbox empty. - Late-session Yahoo prices (~16:19 ET) vs 200WMA: BKNG 149.19\u2026",
+        "updated_at": "2026-12-29T21:18:35Z"
+      },
       {
         "id": "team5/midday_review_2026-12-29.md",
         "team": "team5",
