@@ -6,7 +6,7 @@
     "avg_cost": 152.235002,
     "last_price": 149.19000244140625,
     "market_value": 14699.97,
-    "price_source": "Yahoo Finance BKNG official close (daily Close, session 2026-12-29) @ 2026-12-29 close 16:00 ET (https://finance.yahoo.com/quote/BKNG/history/)",
+    "price_source": "Yahoo Finance BKNG official close (daily Close, session 2026-12-29) @ 2026-12-29 close (https://finance.yahoo.com/quote/BKNG/history/)",
     "weight": 0.058534
   },
   {
@@ -16,7 +16,7 @@
     "avg_cost": 276.802796,
     "last_price": 277.8500061035156,
     "market_value": 15056.75,
-    "price_source": "Yahoo Finance INTU official close (daily Close, session 2026-12-29) @ 2026-12-29 close 16:00 ET (https://finance.yahoo.com/quote/INTU/history/)",
+    "price_source": "Yahoo Finance INTU official close (daily Close, session 2026-12-29) @ 2026-12-29 close (https://finance.yahoo.com/quote/INTU/history/)",
     "weight": 0.059954
   },
   {
@@ -26,7 +26,7 @@
     "avg_cost": 150.35,
     "last_price": 154.5,
     "market_value": 51380.11,
-    "price_source": "Yahoo Finance SPCX official close (daily Close, session 2026-12-29) @ 2026-12-29 close 16:00 ET (https://finance.yahoo.com/quote/SPCX/history/)",
+    "price_source": "Yahoo Finance SPCX official close (daily Close, session 2026-12-29) @ 2026-12-29 close (https://finance.yahoo.com/quote/SPCX/history/)",
     "weight": 0.20459
   }
 ]
