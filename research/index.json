@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:45:40Z",
+  "updated_at": "2026-12-30T17:40:02Z",
   "teams": {
     "team1": [],
     "team2": [
@@ -106,6 +106,20 @@
     ],
     "team4": [],
     "team5": [
+      {
+        "id": "team5/midday_review_2026-12-30.md",
+        "team": "team5",
+        "filename": "midday_review_2026-12-30.md",
+        "path": "research/team5/midday_review_2026-12-30.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 5 midday review \u2014 2026-12-30 (~12:07 ET)",
+        "ticker": null,
+        "date": "2026-12-30",
+        "author": null,
+        "summary": "- Regular NYSE session. Sleeve unchanged: cash $170,000; SPCX filled (332.557366 sh); BKNG & INTU $15k starters. Inbox empty. - Live Yahoo prices (~12:07 ET): SPCX 149.46 (-3.3% vs 12-29 close); BKNG 147.27 vs 200WMA 163.63 (FV 165.98, MoS\u2026",
+        "updated_at": "2026-12-30T17:07:08Z"
+      },
       {
         "id": "team5/close_review_2026-12-29.md",
         "team": "team5",
