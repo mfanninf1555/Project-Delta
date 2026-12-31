@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:40:05Z",
+  "updated_at": "2026-12-31T21:42:21Z",
   "teams": {
     "team1": [],
     "team2": [
@@ -106,6 +106,20 @@
     ],
     "team4": [],
     "team5": [
+      {
+        "id": "team5/close_review_2026-12-31.md",
+        "team": "team5",
+        "filename": "close_review_2026-12-31.md",
+        "path": "research/team5/close_review_2026-12-31.md",
+        "format": "md",
+        "kind": "memo",
+        "title": "Team 5 close review \u2014 2026-12-31 (~16:15 ET)",
+        "ticker": null,
+        "date": "2026-12-31",
+        "author": null,
+        "summary": "- Regular NYSE session (New Year's Eve, full day). Sleeve unchanged after 12:30 run: cash $170,000; SPCX 332.557366 sh (filled); BKNG & INTU $15k starters. Value $248,806.52 (12:30 run). Inbox empty; no proposals today. - Late-session Yaho\u2026",
+        "updated_at": "2026-12-31T21:13:12Z"
+      },
       {
         "id": "team5/midday_review_2026-12-31.md",
         "team": "team5",
