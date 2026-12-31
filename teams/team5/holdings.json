@@ -4,29 +4,29 @@
     "shares": 98.531874,
     "cost_basis": 15000.0,
     "avg_cost": 152.235002,
-    "last_price": 146.77999877929688,
-    "market_value": 14462.51,
-    "price_source": "Yahoo Finance BKNG official close (daily Close, session 2026-12-30) @ 2026-12-30 close (https://finance.yahoo.com/quote/BKNG/history/)",
-    "weight": 0.057938
+    "last_price": 144.5500030517578,
+    "market_value": 14242.78,
+    "price_source": "Yahoo Finance BKNG latest regular-session quote (1m bar close) @ 2026-12-31T12:39-0500 ET (https://finance.yahoo.com/quote/BKNG/history/)",
+    "weight": 0.057244
   },
   {
     "ticker": "INTU",
     "shares": 54.190204,
     "cost_basis": 15000.0,
     "avg_cost": 276.802796,
-    "last_price": 275.70001220703125,
-    "market_value": 14940.24,
-    "price_source": "Yahoo Finance INTU official close (daily Close, session 2026-12-30) @ 2026-12-30 close (https://finance.yahoo.com/quote/INTU/history/)",
-    "weight": 0.059852
+    "last_price": 272.0199890136719,
+    "market_value": 14740.82,
+    "price_source": "Yahoo Finance INTU latest regular-session quote (1m bar close) @ 2026-12-31T12:39-0500 ET (https://finance.yahoo.com/quote/INTU/history/)",
+    "weight": 0.059246
   },
   {
     "ticker": "SPCX",
     "shares": 332.557366,
     "cost_basis": 50000.0,
     "avg_cost": 150.35,
-    "last_price": 151.0,
-    "market_value": 50216.16,
-    "price_source": "Yahoo Finance SPCX official close (daily Close, session 2026-12-30) @ 2026-12-30 close (https://finance.yahoo.com/quote/SPCX/history/)",
-    "weight": 0.201171
+    "last_price": 149.8175048828125,
+    "market_value": 49822.91,
+    "price_source": "Yahoo Finance SPCX latest regular-session quote (1m bar close) @ 2026-12-31T12:39-0500 ET (https://finance.yahoo.com/quote/SPCX/history/)",
+    "weight": 0.200248
   }
 ]
